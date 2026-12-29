@@ -1,6 +1,19 @@
 # CR1000
 
-For the static release, see [Deployment and the zero-cost limit](DEPLOY.md). The source repository excludes all MP4s. Restore the numbered files under `clips/` before building from a fresh clone.
+An interactive archive of Cristiano Ronaldo’s goals, with individual clips, a calendar, career statistics, a trophy cabinet and arcade games.
+
+## Running a fresh clone
+
+Use Node.js 22.19 or later. The repository contains the site, goal records, clip manifest and artwork. Keep a separate backup of the videos. Copy the numbered MP4 files listed in `clips.json` into `clips/` before building. The current set runs from `0001.mp4` through `0992.mp4`.
+
+From the project root, run these commands to generate the browser files and start the local server.
+
+```sh
+node scripts/build.cjs
+node serve.cjs
+```
+
+The local server needs no package installation. For the static release and Firebase tooling, see [Deployment and the zero-cost limit](DEPLOY.md).
 
 Open [the local archive](http://127.0.0.1:4992/). To start it again on Windows, double-click **Open CR1000.cmd** and leave the server window open. Alternatively, run `node serve.cjs` from this folder. Node.js is the only runtime dependency. All fonts and media are local.
 

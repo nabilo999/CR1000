@@ -1,6 +1,7 @@
 # Only track source files. Never include the working archive or deployment output.
 /*
 !/.gitignore
+!/.gitattributes
 !/package.json
 !/package-lock.json
 !/README.md
@@ -40,13 +41,39 @@
 !/scripts/
 /scripts/*
 !/scripts/build.cjs
+!/scripts/die.cjs
+!/scripts/digits.cjs
+!/scripts/*.py
 !/scripts/fixtures.cjs
 !/scripts/hosting.cjs
 !/scripts/hosting.test.cjs
+
+# Local media, generated output and tool state stay out of Git.
+/clips/
+/dist/
+/archive.js
+/archive.css
+/work/
+/sources/
+/node_modules/
+/.firebase/
+/.firebaserc
+/.cr1000-hosting.json
+/.deploy-tools/
+/.tools/
+__pycache__/
 *.mp4
+*.mov
+*.mkv
+*.webm
+
+# Credentials and local configuration
 *.env*
+*.log
 *.pem
 *.key
+*.p12
+*.pfx
 *credentials*.json
 *service-account*.json
 *firebase-adminsdk*.json
