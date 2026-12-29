@@ -1,0 +1,7127 @@
+[
+  {
+    "number": 1,
+    "file": "clips/0001.mp4",
+    "startFrame": 12,
+    "endFrameExclusive": 487,
+    "durationSeconds": 15.833
+  },
+  {
+    "number": 2,
+    "file": "clips/0002.mp4",
+    "startFrame": 495,
+    "endFrameExclusive": 745,
+    "durationSeconds": 8.333
+  },
+  {
+    "number": 3,
+    "file": "clips/0003.mp4",
+    "startFrame": 754,
+    "endFrameExclusive": 998,
+    "durationSeconds": 8.133
+  },
+  {
+    "number": 4,
+    "file": "clips/0004.mp4",
+    "startFrame": 1006,
+    "endFrameExclusive": 1319,
+    "durationSeconds": 10.433
+  },
+  {
+    "number": 5,
+    "file": "clips/0005.mp4",
+    "startFrame": 1328,
+    "endFrameExclusive": 1493,
+    "durationSeconds": 5.5
+  },
+  {
+    "number": 6,
+    "file": "clips/0006.mp4",
+    "startFrame": 1502,
+    "endFrameExclusive": 1701,
+    "durationSeconds": 6.633
+  },
+  {
+    "number": 7,
+    "file": "clips/0007.mp4",
+    "startFrame": 1709,
+    "endFrameExclusive": 1925,
+    "durationSeconds": 7.2
+  },
+  {
+    "number": 8,
+    "file": "clips/0008.mp4",
+    "startFrame": 1933,
+    "endFrameExclusive": 2138,
+    "durationSeconds": 6.833
+  },
+  {
+    "number": 9,
+    "file": "clips/0009.mp4",
+    "startFrame": 2146,
+    "endFrameExclusive": 2343,
+    "durationSeconds": 6.567
+  },
+  {
+    "number": 10,
+    "file": "clips/0010.mp4",
+    "startFrame": 2351,
+    "endFrameExclusive": 2524,
+    "durationSeconds": 5.767
+  },
+  {
+    "number": 11,
+    "file": "clips/0011.mp4",
+    "startFrame": 2532,
+    "endFrameExclusive": 2694,
+    "durationSeconds": 5.4
+  },
+  {
+    "number": 12,
+    "file": "clips/0012.mp4",
+    "startFrame": 2703,
+    "endFrameExclusive": 2826,
+    "durationSeconds": 4.1
+  },
+  {
+    "number": 13,
+    "file": "clips/0013.mp4",
+    "startFrame": 2834,
+    "endFrameExclusive": 2986,
+    "durationSeconds": 5.067
+  },
+  {
+    "number": 14,
+    "file": "clips/0014.mp4",
+    "startFrame": 2994,
+    "endFrameExclusive": 3177,
+    "durationSeconds": 6.1
+  },
+  {
+    "number": 15,
+    "file": "clips/0015.mp4",
+    "startFrame": 3185,
+    "endFrameExclusive": 3383,
+    "durationSeconds": 6.6
+  },
+  {
+    "number": 16,
+    "file": "clips/0016.mp4",
+    "startFrame": 3392,
+    "endFrameExclusive": 3605,
+    "durationSeconds": 7.1
+  },
+  {
+    "number": 17,
+    "file": "clips/0017.mp4",
+    "startFrame": 3613,
+    "endFrameExclusive": 3875,
+    "durationSeconds": 8.733
+  },
+  {
+    "number": 18,
+    "file": "clips/0018.mp4",
+    "startFrame": 3883,
+    "endFrameExclusive": 4126,
+    "durationSeconds": 8.1
+  },
+  {
+    "number": 19,
+    "file": "clips/0019.mp4",
+    "startFrame": 4135,
+    "endFrameExclusive": 4444,
+    "durationSeconds": 10.3
+  },
+  {
+    "number": 20,
+    "file": "clips/0020.mp4",
+    "startFrame": 4452,
+    "endFrameExclusive": 4751,
+    "durationSeconds": 9.967
+  },
+  {
+    "number": 21,
+    "file": "clips/0021.mp4",
+    "startFrame": 4759,
+    "endFrameExclusive": 4993,
+    "durationSeconds": 7.8
+  },
+  {
+    "number": 22,
+    "file": "clips/0022.mp4",
+    "startFrame": 5001,
+    "endFrameExclusive": 5222,
+    "durationSeconds": 7.367
+  },
+  {
+    "number": 23,
+    "file": "clips/0023.mp4",
+    "startFrame": 5230,
+    "endFrameExclusive": 5379,
+    "durationSeconds": 4.967
+  },
+  {
+    "number": 24,
+    "file": "clips/0024.mp4",
+    "startFrame": 5387,
+    "endFrameExclusive": 5654,
+    "durationSeconds": 8.9
+  },
+  {
+    "number": 25,
+    "file": "clips/0025.mp4",
+    "startFrame": 5662,
+    "endFrameExclusive": 5921,
+    "durationSeconds": 8.633
+  },
+  {
+    "number": 26,
+    "file": "clips/0026.mp4",
+    "startFrame": 5929,
+    "endFrameExclusive": 6154,
+    "durationSeconds": 7.5
+  },
+  {
+    "number": 27,
+    "file": "clips/0027.mp4",
+    "startFrame": 6163,
+    "endFrameExclusive": 6427,
+    "durationSeconds": 8.8
+  },
+  {
+    "number": 28,
+    "file": "clips/0028.mp4",
+    "startFrame": 6435,
+    "endFrameExclusive": 6664,
+    "durationSeconds": 7.633
+  },
+  {
+    "number": 29,
+    "file": "clips/0029.mp4",
+    "startFrame": 6672,
+    "endFrameExclusive": 6877,
+    "durationSeconds": 6.833
+  },
+  {
+    "number": 30,
+    "file": "clips/0030.mp4",
+    "startFrame": 6886,
+    "endFrameExclusive": 7050,
+    "durationSeconds": 5.467
+  },
+  {
+    "number": 31,
+    "file": "clips/0031.mp4",
+    "startFrame": 7058,
+    "endFrameExclusive": 7254,
+    "durationSeconds": 6.533
+  },
+  {
+    "number": 32,
+    "file": "clips/0032.mp4",
+    "startFrame": 7262,
+    "endFrameExclusive": 7413,
+    "durationSeconds": 5.033
+  },
+  {
+    "number": 33,
+    "file": "clips/0033.mp4",
+    "startFrame": 7421,
+    "endFrameExclusive": 7588,
+    "durationSeconds": 5.567
+  },
+  {
+    "number": 34,
+    "file": "clips/0034.mp4",
+    "startFrame": 7596,
+    "endFrameExclusive": 7956,
+    "durationSeconds": 12.0
+  },
+  {
+    "number": 35,
+    "file": "clips/0035.mp4",
+    "startFrame": 7964,
+    "endFrameExclusive": 8154,
+    "durationSeconds": 6.333
+  },
+  {
+    "number": 36,
+    "file": "clips/0036.mp4",
+    "startFrame": 8162,
+    "endFrameExclusive": 8422,
+    "durationSeconds": 8.667
+  },
+  {
+    "number": 37,
+    "file": "clips/0037.mp4",
+    "startFrame": 8430,
+    "endFrameExclusive": 8657,
+    "durationSeconds": 7.567
+  },
+  {
+    "number": 38,
+    "file": "clips/0038.mp4",
+    "startFrame": 8665,
+    "endFrameExclusive": 8897,
+    "durationSeconds": 7.733
+  },
+  {
+    "number": 39,
+    "file": "clips/0039.mp4",
+    "startFrame": 8905,
+    "endFrameExclusive": 9171,
+    "durationSeconds": 8.867
+  },
+  {
+    "number": 40,
+    "file": "clips/0040.mp4",
+    "startFrame": 9179,
+    "endFrameExclusive": 9363,
+    "durationSeconds": 6.133
+  },
+  {
+    "number": 41,
+    "file": "clips/0041.mp4",
+    "startFrame": 9371,
+    "endFrameExclusive": 9635,
+    "durationSeconds": 8.8
+  },
+  {
+    "number": 42,
+    "file": "clips/0042.mp4",
+    "startFrame": 9643,
+    "endFrameExclusive": 9811,
+    "durationSeconds": 5.6
+  },
+  {
+    "number": 43,
+    "file": "clips/0043.mp4",
+    "startFrame": 9820,
+    "endFrameExclusive": 10002,
+    "durationSeconds": 6.067
+  },
+  {
+    "number": 44,
+    "file": "clips/0044.mp4",
+    "startFrame": 10010,
+    "endFrameExclusive": 10128,
+    "durationSeconds": 3.933
+  },
+  {
+    "number": 45,
+    "file": "clips/0045.mp4",
+    "startFrame": 10136,
+    "endFrameExclusive": 10378,
+    "durationSeconds": 8.067
+  },
+  {
+    "number": 46,
+    "file": "clips/0046.mp4",
+    "startFrame": 10386,
+    "endFrameExclusive": 10662,
+    "durationSeconds": 9.2
+  },
+  {
+    "number": 47,
+    "file": "clips/0047.mp4",
+    "startFrame": 10671,
+    "endFrameExclusive": 10934,
+    "durationSeconds": 8.767
+  },
+  {
+    "number": 48,
+    "file": "clips/0048.mp4",
+    "startFrame": 10943,
+    "endFrameExclusive": 11182,
+    "durationSeconds": 7.967
+  },
+  {
+    "number": 49,
+    "file": "clips/0049.mp4",
+    "startFrame": 11191,
+    "endFrameExclusive": 11404,
+    "durationSeconds": 7.1
+  },
+  {
+    "number": 50,
+    "file": "clips/0050.mp4",
+    "startFrame": 11412,
+    "endFrameExclusive": 11616,
+    "durationSeconds": 6.8
+  },
+  {
+    "number": 51,
+    "file": "clips/0051.mp4",
+    "startFrame": 11625,
+    "endFrameExclusive": 11978,
+    "durationSeconds": 11.767
+  },
+  {
+    "number": 52,
+    "file": "clips/0052.mp4",
+    "startFrame": 11987,
+    "endFrameExclusive": 12189,
+    "durationSeconds": 6.733
+  },
+  {
+    "number": 53,
+    "file": "clips/0053.mp4",
+    "startFrame": 12197,
+    "endFrameExclusive": 12451,
+    "durationSeconds": 8.467
+  },
+  {
+    "number": 54,
+    "file": "clips/0054.mp4",
+    "startFrame": 12459,
+    "endFrameExclusive": 13260,
+    "durationSeconds": 26.7
+  },
+  {
+    "number": 55,
+    "file": "clips/0055.mp4",
+    "startFrame": 13268,
+    "endFrameExclusive": 13467,
+    "durationSeconds": 6.633
+  },
+  {
+    "number": 56,
+    "file": "clips/0056.mp4",
+    "startFrame": 13475,
+    "endFrameExclusive": 13679,
+    "durationSeconds": 6.8
+  },
+  {
+    "number": 57,
+    "file": "clips/0057.mp4",
+    "startFrame": 13687,
+    "endFrameExclusive": 13932,
+    "durationSeconds": 8.167
+  },
+  {
+    "number": 58,
+    "file": "clips/0058.mp4",
+    "startFrame": 13940,
+    "endFrameExclusive": 14234,
+    "durationSeconds": 9.8
+  },
+  {
+    "number": 59,
+    "file": "clips/0059.mp4",
+    "startFrame": 14242,
+    "endFrameExclusive": 14474,
+    "durationSeconds": 7.733
+  },
+  {
+    "number": 60,
+    "file": "clips/0060.mp4",
+    "startFrame": 14482,
+    "endFrameExclusive": 14703,
+    "durationSeconds": 7.367
+  },
+  {
+    "number": 61,
+    "file": "clips/0061.mp4",
+    "startFrame": 14711,
+    "endFrameExclusive": 14879,
+    "durationSeconds": 5.6
+  },
+  {
+    "number": 62,
+    "file": "clips/0062.mp4",
+    "startFrame": 14887,
+    "endFrameExclusive": 15067,
+    "durationSeconds": 6.0
+  },
+  {
+    "number": 63,
+    "file": "clips/0063.mp4",
+    "startFrame": 15075,
+    "endFrameExclusive": 15659,
+    "durationSeconds": 19.467
+  },
+  {
+    "number": 64,
+    "file": "clips/0064.mp4",
+    "startFrame": 15667,
+    "endFrameExclusive": 15870,
+    "durationSeconds": 6.767
+  },
+  {
+    "number": 65,
+    "file": "clips/0065.mp4",
+    "startFrame": 15878,
+    "endFrameExclusive": 16034,
+    "durationSeconds": 5.2
+  },
+  {
+    "number": 66,
+    "file": "clips/0066.mp4",
+    "startFrame": 16042,
+    "endFrameExclusive": 16244,
+    "durationSeconds": 6.733
+  },
+  {
+    "number": 67,
+    "file": "clips/0067.mp4",
+    "startFrame": 16252,
+    "endFrameExclusive": 16665,
+    "durationSeconds": 13.767
+  },
+  {
+    "number": 68,
+    "file": "clips/0068.mp4",
+    "startFrame": 16673,
+    "endFrameExclusive": 16975,
+    "durationSeconds": 10.067
+  },
+  {
+    "number": 69,
+    "file": "clips/0069.mp4",
+    "startFrame": 16983,
+    "endFrameExclusive": 17163,
+    "durationSeconds": 6.0
+  },
+  {
+    "number": 70,
+    "file": "clips/0070.mp4",
+    "startFrame": 17171,
+    "endFrameExclusive": 17353,
+    "durationSeconds": 6.067
+  },
+  {
+    "number": 71,
+    "file": "clips/0071.mp4",
+    "startFrame": 17361,
+    "endFrameExclusive": 17642,
+    "durationSeconds": 9.367
+  },
+  {
+    "number": 72,
+    "file": "clips/0072.mp4",
+    "startFrame": 17650,
+    "endFrameExclusive": 17857,
+    "durationSeconds": 6.9
+  },
+  {
+    "number": 73,
+    "file": "clips/0073.mp4",
+    "startFrame": 17866,
+    "endFrameExclusive": 18158,
+    "durationSeconds": 9.733
+  },
+  {
+    "number": 74,
+    "file": "clips/0074.mp4",
+    "startFrame": 18166,
+    "endFrameExclusive": 18442,
+    "durationSeconds": 9.2
+  },
+  {
+    "number": 75,
+    "file": "clips/0075.mp4",
+    "startFrame": 18450,
+    "endFrameExclusive": 18626,
+    "durationSeconds": 5.867
+  },
+  {
+    "number": 76,
+    "file": "clips/0076.mp4",
+    "startFrame": 18634,
+    "endFrameExclusive": 19082,
+    "durationSeconds": 14.933
+  },
+  {
+    "number": 77,
+    "file": "clips/0077.mp4",
+    "startFrame": 19090,
+    "endFrameExclusive": 19352,
+    "durationSeconds": 8.733
+  },
+  {
+    "number": 78,
+    "file": "clips/0078.mp4",
+    "startFrame": 19360,
+    "endFrameExclusive": 19583,
+    "durationSeconds": 7.433
+  },
+  {
+    "number": 79,
+    "file": "clips/0079.mp4",
+    "startFrame": 19591,
+    "endFrameExclusive": 19836,
+    "durationSeconds": 8.167
+  },
+  {
+    "number": 80,
+    "file": "clips/0080.mp4",
+    "startFrame": 19844,
+    "endFrameExclusive": 20040,
+    "durationSeconds": 6.533
+  },
+  {
+    "number": 81,
+    "file": "clips/0081.mp4",
+    "startFrame": 20048,
+    "endFrameExclusive": 20179,
+    "durationSeconds": 4.367
+  },
+  {
+    "number": 82,
+    "file": "clips/0082.mp4",
+    "startFrame": 20187,
+    "endFrameExclusive": 20354,
+    "durationSeconds": 5.567
+  },
+  {
+    "number": 83,
+    "file": "clips/0083.mp4",
+    "startFrame": 20362,
+    "endFrameExclusive": 20648,
+    "durationSeconds": 9.533
+  },
+  {
+    "number": 84,
+    "file": "clips/0084.mp4",
+    "startFrame": 20656,
+    "endFrameExclusive": 20893,
+    "durationSeconds": 7.9
+  },
+  {
+    "number": 85,
+    "file": "clips/0085.mp4",
+    "startFrame": 20902,
+    "endFrameExclusive": 21308,
+    "durationSeconds": 13.533
+  },
+  {
+    "number": 86,
+    "file": "clips/0086.mp4",
+    "startFrame": 21316,
+    "endFrameExclusive": 21479,
+    "durationSeconds": 5.433
+  },
+  {
+    "number": 87,
+    "file": "clips/0087.mp4",
+    "startFrame": 21488,
+    "endFrameExclusive": 21754,
+    "durationSeconds": 8.867
+  },
+  {
+    "number": 88,
+    "file": "clips/0088.mp4",
+    "startFrame": 21762,
+    "endFrameExclusive": 21989,
+    "durationSeconds": 7.567
+  },
+  {
+    "number": 89,
+    "file": "clips/0089.mp4",
+    "startFrame": 21997,
+    "endFrameExclusive": 22192,
+    "durationSeconds": 6.5
+  },
+  {
+    "number": 90,
+    "file": "clips/0090.mp4",
+    "startFrame": 22201,
+    "endFrameExclusive": 22498,
+    "durationSeconds": 9.9
+  },
+  {
+    "number": 91,
+    "file": "clips/0091.mp4",
+    "startFrame": 22506,
+    "endFrameExclusive": 22690,
+    "durationSeconds": 6.133
+  },
+  {
+    "number": 92,
+    "file": "clips/0092.mp4",
+    "startFrame": 22698,
+    "endFrameExclusive": 22900,
+    "durationSeconds": 6.733
+  },
+  {
+    "number": 93,
+    "file": "clips/0093.mp4",
+    "startFrame": 22908,
+    "endFrameExclusive": 23101,
+    "durationSeconds": 6.433
+  },
+  {
+    "number": 94,
+    "file": "clips/0094.mp4",
+    "startFrame": 23109,
+    "endFrameExclusive": 23305,
+    "durationSeconds": 6.533
+  },
+  {
+    "number": 95,
+    "file": "clips/0095.mp4",
+    "startFrame": 23313,
+    "endFrameExclusive": 23548,
+    "durationSeconds": 7.833
+  },
+  {
+    "number": 96,
+    "file": "clips/0096.mp4",
+    "startFrame": 23556,
+    "endFrameExclusive": 23854,
+    "durationSeconds": 9.933
+  },
+  {
+    "number": 97,
+    "file": "clips/0097.mp4",
+    "startFrame": 23862,
+    "endFrameExclusive": 24309,
+    "durationSeconds": 14.9
+  },
+  {
+    "number": 98,
+    "file": "clips/0098.mp4",
+    "startFrame": 24317,
+    "endFrameExclusive": 24883,
+    "durationSeconds": 18.867
+  },
+  {
+    "number": 99,
+    "file": "clips/0099.mp4",
+    "startFrame": 24892,
+    "endFrameExclusive": 25094,
+    "durationSeconds": 6.733
+  },
+  {
+    "number": 100,
+    "file": "clips/0100.mp4",
+    "startFrame": 25102,
+    "endFrameExclusive": 25371,
+    "durationSeconds": 8.967
+  },
+  {
+    "number": 101,
+    "file": "clips/0101.mp4",
+    "startFrame": 25379,
+    "endFrameExclusive": 25629,
+    "durationSeconds": 8.333
+  },
+  {
+    "number": 102,
+    "file": "clips/0102.mp4",
+    "startFrame": 25637,
+    "endFrameExclusive": 25937,
+    "durationSeconds": 10.0
+  },
+  {
+    "number": 103,
+    "file": "clips/0103.mp4",
+    "startFrame": 25945,
+    "endFrameExclusive": 26230,
+    "durationSeconds": 9.5
+  },
+  {
+    "number": 104,
+    "file": "clips/0104.mp4",
+    "startFrame": 26239,
+    "endFrameExclusive": 26615,
+    "durationSeconds": 12.533
+  },
+  {
+    "number": 105,
+    "file": "clips/0105.mp4",
+    "startFrame": 26623,
+    "endFrameExclusive": 26896,
+    "durationSeconds": 9.1
+  },
+  {
+    "number": 106,
+    "file": "clips/0106.mp4",
+    "startFrame": 26904,
+    "endFrameExclusive": 27166,
+    "durationSeconds": 8.733
+  },
+  {
+    "number": 107,
+    "file": "clips/0107.mp4",
+    "startFrame": 27175,
+    "endFrameExclusive": 27483,
+    "durationSeconds": 10.267
+  },
+  {
+    "number": 108,
+    "file": "clips/0108.mp4",
+    "startFrame": 27491,
+    "endFrameExclusive": 27716,
+    "durationSeconds": 7.5
+  },
+  {
+    "number": 109,
+    "file": "clips/0109.mp4",
+    "startFrame": 27724,
+    "endFrameExclusive": 27942,
+    "durationSeconds": 7.267
+  },
+  {
+    "number": 110,
+    "file": "clips/0110.mp4",
+    "startFrame": 27950,
+    "endFrameExclusive": 28207,
+    "durationSeconds": 8.567
+  },
+  {
+    "number": 111,
+    "file": "clips/0111.mp4",
+    "startFrame": 28215,
+    "endFrameExclusive": 28450,
+    "durationSeconds": 7.833
+  },
+  {
+    "number": 112,
+    "file": "clips/0112.mp4",
+    "startFrame": 28458,
+    "endFrameExclusive": 28647,
+    "durationSeconds": 6.3
+  },
+  {
+    "number": 113,
+    "file": "clips/0113.mp4",
+    "startFrame": 28655,
+    "endFrameExclusive": 28774,
+    "durationSeconds": 3.967
+  },
+  {
+    "number": 114,
+    "file": "clips/0114.mp4",
+    "startFrame": 28782,
+    "endFrameExclusive": 29226,
+    "durationSeconds": 14.8
+  },
+  {
+    "number": 115,
+    "file": "clips/0115.mp4",
+    "startFrame": 29234,
+    "endFrameExclusive": 29449,
+    "durationSeconds": 7.167
+  },
+  {
+    "number": 116,
+    "file": "clips/0116.mp4",
+    "startFrame": 29457,
+    "endFrameExclusive": 29612,
+    "durationSeconds": 5.167
+  },
+  {
+    "number": 117,
+    "file": "clips/0117.mp4",
+    "startFrame": 29620,
+    "endFrameExclusive": 29827,
+    "durationSeconds": 6.9
+  },
+  {
+    "number": 118,
+    "file": "clips/0118.mp4",
+    "startFrame": 29836,
+    "endFrameExclusive": 30047,
+    "durationSeconds": 7.033
+  },
+  {
+    "number": 119,
+    "file": "clips/0119.mp4",
+    "startFrame": 30055,
+    "endFrameExclusive": 30271,
+    "durationSeconds": 7.2
+  },
+  {
+    "number": 120,
+    "file": "clips/0120.mp4",
+    "startFrame": 30279,
+    "endFrameExclusive": 30457,
+    "durationSeconds": 5.933
+  },
+  {
+    "number": 121,
+    "file": "clips/0121.mp4",
+    "startFrame": 30465,
+    "endFrameExclusive": 30765,
+    "durationSeconds": 10.0
+  },
+  {
+    "number": 122,
+    "file": "clips/0122.mp4",
+    "startFrame": 30773,
+    "endFrameExclusive": 30956,
+    "durationSeconds": 6.1
+  },
+  {
+    "number": 123,
+    "file": "clips/0123.mp4",
+    "startFrame": 30965,
+    "endFrameExclusive": 31308,
+    "durationSeconds": 11.433
+  },
+  {
+    "number": 124,
+    "file": "clips/0124.mp4",
+    "startFrame": 31316,
+    "endFrameExclusive": 31576,
+    "durationSeconds": 8.667
+  },
+  {
+    "number": 125,
+    "file": "clips/0125.mp4",
+    "startFrame": 31584,
+    "endFrameExclusive": 31837,
+    "durationSeconds": 8.433
+  },
+  {
+    "number": 126,
+    "file": "clips/0126.mp4",
+    "startFrame": 31846,
+    "endFrameExclusive": 32103,
+    "durationSeconds": 8.567
+  },
+  {
+    "number": 127,
+    "file": "clips/0127.mp4",
+    "startFrame": 32112,
+    "endFrameExclusive": 32347,
+    "durationSeconds": 7.833
+  },
+  {
+    "number": 128,
+    "file": "clips/0128.mp4",
+    "startFrame": 32355,
+    "endFrameExclusive": 32517,
+    "durationSeconds": 5.4
+  },
+  {
+    "number": 129,
+    "file": "clips/0129.mp4",
+    "startFrame": 32525,
+    "endFrameExclusive": 32675,
+    "durationSeconds": 5.0
+  },
+  {
+    "number": 130,
+    "file": "clips/0130.mp4",
+    "startFrame": 32683,
+    "endFrameExclusive": 32987,
+    "durationSeconds": 10.133
+  },
+  {
+    "number": 131,
+    "file": "clips/0131.mp4",
+    "startFrame": 32995,
+    "endFrameExclusive": 33259,
+    "durationSeconds": 8.8
+  },
+  {
+    "number": 132,
+    "file": "clips/0132.mp4",
+    "startFrame": 33267,
+    "endFrameExclusive": 33439,
+    "durationSeconds": 5.733
+  },
+  {
+    "number": 133,
+    "file": "clips/0133.mp4",
+    "startFrame": 33447,
+    "endFrameExclusive": 33599,
+    "durationSeconds": 5.067
+  },
+  {
+    "number": 134,
+    "file": "clips/0134.mp4",
+    "startFrame": 33607,
+    "endFrameExclusive": 33857,
+    "durationSeconds": 8.333
+  },
+  {
+    "number": 135,
+    "file": "clips/0135.mp4",
+    "startFrame": 33865,
+    "endFrameExclusive": 34077,
+    "durationSeconds": 7.067
+  },
+  {
+    "number": 136,
+    "file": "clips/0136.mp4",
+    "startFrame": 34086,
+    "endFrameExclusive": 34233,
+    "durationSeconds": 4.9
+  },
+  {
+    "number": 137,
+    "file": "clips/0137.mp4",
+    "startFrame": 34241,
+    "endFrameExclusive": 34365,
+    "durationSeconds": 4.133
+  },
+  {
+    "number": 138,
+    "file": "clips/0138.mp4",
+    "startFrame": 34373,
+    "endFrameExclusive": 34547,
+    "durationSeconds": 5.8
+  },
+  {
+    "number": 139,
+    "file": "clips/0139.mp4",
+    "startFrame": 34555,
+    "endFrameExclusive": 34804,
+    "durationSeconds": 8.3
+  },
+  {
+    "number": 140,
+    "file": "clips/0140.mp4",
+    "startFrame": 34812,
+    "endFrameExclusive": 35042,
+    "durationSeconds": 7.667
+  },
+  {
+    "number": 141,
+    "file": "clips/0141.mp4",
+    "startFrame": 35050,
+    "endFrameExclusive": 35226,
+    "durationSeconds": 5.867
+  },
+  {
+    "number": 142,
+    "file": "clips/0142.mp4",
+    "startFrame": 35234,
+    "endFrameExclusive": 35477,
+    "durationSeconds": 8.1
+  },
+  {
+    "number": 143,
+    "file": "clips/0143.mp4",
+    "startFrame": 35486,
+    "endFrameExclusive": 35734,
+    "durationSeconds": 8.267
+  },
+  {
+    "number": 144,
+    "file": "clips/0144.mp4",
+    "startFrame": 35742,
+    "endFrameExclusive": 36172,
+    "durationSeconds": 14.333
+  },
+  {
+    "number": 145,
+    "file": "clips/0145.mp4",
+    "startFrame": 36181,
+    "endFrameExclusive": 36418,
+    "durationSeconds": 7.9
+  },
+  {
+    "number": 146,
+    "file": "clips/0146.mp4",
+    "startFrame": 36426,
+    "endFrameExclusive": 36568,
+    "durationSeconds": 4.733
+  },
+  {
+    "number": 147,
+    "file": "clips/0147.mp4",
+    "startFrame": 36576,
+    "endFrameExclusive": 36885,
+    "durationSeconds": 10.3
+  },
+  {
+    "number": 148,
+    "file": "clips/0148.mp4",
+    "startFrame": 36893,
+    "endFrameExclusive": 37087,
+    "durationSeconds": 6.467
+  },
+  {
+    "number": 149,
+    "file": "clips/0149.mp4",
+    "startFrame": 37095,
+    "endFrameExclusive": 37316,
+    "durationSeconds": 7.367
+  },
+  {
+    "number": 150,
+    "file": "clips/0150.mp4",
+    "startFrame": 37324,
+    "endFrameExclusive": 37682,
+    "durationSeconds": 11.933
+  },
+  {
+    "number": 151,
+    "file": "clips/0151.mp4",
+    "startFrame": 37690,
+    "endFrameExclusive": 37970,
+    "durationSeconds": 9.333
+  },
+  {
+    "number": 152,
+    "file": "clips/0152.mp4",
+    "startFrame": 37979,
+    "endFrameExclusive": 38391,
+    "durationSeconds": 13.733
+  },
+  {
+    "number": 153,
+    "file": "clips/0153.mp4",
+    "startFrame": 38399,
+    "endFrameExclusive": 38687,
+    "durationSeconds": 9.6
+  },
+  {
+    "number": 154,
+    "file": "clips/0154.mp4",
+    "startFrame": 38695,
+    "endFrameExclusive": 38928,
+    "durationSeconds": 7.767
+  },
+  {
+    "number": 155,
+    "file": "clips/0155.mp4",
+    "startFrame": 38936,
+    "endFrameExclusive": 39121,
+    "durationSeconds": 6.167
+  },
+  {
+    "number": 156,
+    "file": "clips/0156.mp4",
+    "startFrame": 39129,
+    "endFrameExclusive": 39316,
+    "durationSeconds": 6.233
+  },
+  {
+    "number": 157,
+    "file": "clips/0157.mp4",
+    "startFrame": 39325,
+    "endFrameExclusive": 39789,
+    "durationSeconds": 15.467
+  },
+  {
+    "number": 158,
+    "file": "clips/0158.mp4",
+    "startFrame": 39797,
+    "endFrameExclusive": 40147,
+    "durationSeconds": 11.667
+  },
+  {
+    "number": 159,
+    "file": "clips/0159.mp4",
+    "startFrame": 40155,
+    "endFrameExclusive": 40377,
+    "durationSeconds": 7.4
+  },
+  {
+    "number": 160,
+    "file": "clips/0160.mp4",
+    "startFrame": 40385,
+    "endFrameExclusive": 40628,
+    "durationSeconds": 8.1
+  },
+  {
+    "number": 161,
+    "file": "clips/0161.mp4",
+    "startFrame": 40636,
+    "endFrameExclusive": 40800,
+    "durationSeconds": 5.467
+  },
+  {
+    "number": 162,
+    "file": "clips/0162.mp4",
+    "startFrame": 40808,
+    "endFrameExclusive": 40911,
+    "durationSeconds": 3.433
+  },
+  {
+    "number": 163,
+    "file": "clips/0163.mp4",
+    "startFrame": 40919,
+    "endFrameExclusive": 41161,
+    "durationSeconds": 8.067
+  },
+  {
+    "number": 164,
+    "file": "clips/0164.mp4",
+    "startFrame": 41169,
+    "endFrameExclusive": 41284,
+    "durationSeconds": 3.833
+  },
+  {
+    "number": 165,
+    "file": "clips/0165.mp4",
+    "startFrame": 41293,
+    "endFrameExclusive": 41455,
+    "durationSeconds": 5.4
+  },
+  {
+    "number": 166,
+    "file": "clips/0166.mp4",
+    "startFrame": 41463,
+    "endFrameExclusive": 41749,
+    "durationSeconds": 9.533
+  },
+  {
+    "number": 167,
+    "file": "clips/0167.mp4",
+    "startFrame": 41758,
+    "endFrameExclusive": 42000,
+    "durationSeconds": 8.067
+  },
+  {
+    "number": 168,
+    "file": "clips/0168.mp4",
+    "startFrame": 42008,
+    "endFrameExclusive": 42212,
+    "durationSeconds": 6.8
+  },
+  {
+    "number": 169,
+    "file": "clips/0169.mp4",
+    "startFrame": 42220,
+    "endFrameExclusive": 42567,
+    "durationSeconds": 11.567
+  },
+  {
+    "number": 170,
+    "file": "clips/0170.mp4",
+    "startFrame": 42575,
+    "endFrameExclusive": 42704,
+    "durationSeconds": 4.3
+  },
+  {
+    "number": 171,
+    "file": "clips/0171.mp4",
+    "startFrame": 42712,
+    "endFrameExclusive": 43074,
+    "durationSeconds": 12.067
+  },
+  {
+    "number": 172,
+    "file": "clips/0172.mp4",
+    "startFrame": 43082,
+    "endFrameExclusive": 43226,
+    "durationSeconds": 4.8
+  },
+  {
+    "number": 173,
+    "file": "clips/0173.mp4",
+    "startFrame": 43234,
+    "endFrameExclusive": 43557,
+    "durationSeconds": 10.767
+  },
+  {
+    "number": 174,
+    "file": "clips/0174.mp4",
+    "startFrame": 43565,
+    "endFrameExclusive": 43724,
+    "durationSeconds": 5.3
+  },
+  {
+    "number": 175,
+    "file": "clips/0175.mp4",
+    "startFrame": 43732,
+    "endFrameExclusive": 44012,
+    "durationSeconds": 9.333
+  },
+  {
+    "number": 176,
+    "file": "clips/0176.mp4",
+    "startFrame": 44021,
+    "endFrameExclusive": 44263,
+    "durationSeconds": 8.067
+  },
+  {
+    "number": 177,
+    "file": "clips/0177.mp4",
+    "startFrame": 44271,
+    "endFrameExclusive": 44610,
+    "durationSeconds": 11.3
+  },
+  {
+    "number": 178,
+    "file": "clips/0178.mp4",
+    "startFrame": 44619,
+    "endFrameExclusive": 44734,
+    "durationSeconds": 3.833
+  },
+  {
+    "number": 179,
+    "file": "clips/0179.mp4",
+    "startFrame": 44742,
+    "endFrameExclusive": 45127,
+    "durationSeconds": 12.833
+  },
+  {
+    "number": 180,
+    "file": "clips/0180.mp4",
+    "startFrame": 45135,
+    "endFrameExclusive": 45252,
+    "durationSeconds": 3.9
+  },
+  {
+    "number": 181,
+    "file": "clips/0181.mp4",
+    "startFrame": 45260,
+    "endFrameExclusive": 45437,
+    "durationSeconds": 5.9
+  },
+  {
+    "number": 182,
+    "file": "clips/0182.mp4",
+    "startFrame": 45446,
+    "endFrameExclusive": 45918,
+    "durationSeconds": 15.733
+  },
+  {
+    "number": 183,
+    "file": "clips/0183.mp4",
+    "startFrame": 45926,
+    "endFrameExclusive": 46216,
+    "durationSeconds": 9.667
+  },
+  {
+    "number": 184,
+    "file": "clips/0184.mp4",
+    "startFrame": 46225,
+    "endFrameExclusive": 46433,
+    "durationSeconds": 6.933
+  },
+  {
+    "number": 185,
+    "file": "clips/0185.mp4",
+    "startFrame": 46442,
+    "endFrameExclusive": 46674,
+    "durationSeconds": 7.733
+  },
+  {
+    "number": 186,
+    "file": "clips/0186.mp4",
+    "startFrame": 46683,
+    "endFrameExclusive": 46842,
+    "durationSeconds": 5.3
+  },
+  {
+    "number": 187,
+    "file": "clips/0187.mp4",
+    "startFrame": 46850,
+    "endFrameExclusive": 47054,
+    "durationSeconds": 6.8
+  },
+  {
+    "number": 188,
+    "file": "clips/0188.mp4",
+    "startFrame": 47062,
+    "endFrameExclusive": 47199,
+    "durationSeconds": 4.567
+  },
+  {
+    "number": 189,
+    "file": "clips/0189.mp4",
+    "startFrame": 47207,
+    "endFrameExclusive": 47354,
+    "durationSeconds": 4.9
+  },
+  {
+    "number": 190,
+    "file": "clips/0190.mp4",
+    "startFrame": 47362,
+    "endFrameExclusive": 47564,
+    "durationSeconds": 6.733
+  },
+  {
+    "number": 191,
+    "file": "clips/0191.mp4",
+    "startFrame": 47572,
+    "endFrameExclusive": 47687,
+    "durationSeconds": 3.833
+  },
+  {
+    "number": 192,
+    "file": "clips/0192.mp4",
+    "startFrame": 47695,
+    "endFrameExclusive": 47904,
+    "durationSeconds": 6.967
+  },
+  {
+    "number": 193,
+    "file": "clips/0193.mp4",
+    "startFrame": 47912,
+    "endFrameExclusive": 48062,
+    "durationSeconds": 5.0
+  },
+  {
+    "number": 194,
+    "file": "clips/0194.mp4",
+    "startFrame": 48070,
+    "endFrameExclusive": 48279,
+    "durationSeconds": 6.967
+  },
+  {
+    "number": 195,
+    "file": "clips/0195.mp4",
+    "startFrame": 48287,
+    "endFrameExclusive": 48469,
+    "durationSeconds": 6.067
+  },
+  {
+    "number": 196,
+    "file": "clips/0196.mp4",
+    "startFrame": 48477,
+    "endFrameExclusive": 48606,
+    "durationSeconds": 4.3
+  },
+  {
+    "number": 197,
+    "file": "clips/0197.mp4",
+    "startFrame": 48615,
+    "endFrameExclusive": 48722,
+    "durationSeconds": 3.567
+  },
+  {
+    "number": 198,
+    "file": "clips/0198.mp4",
+    "startFrame": 48730,
+    "endFrameExclusive": 48983,
+    "durationSeconds": 8.433
+  },
+  {
+    "number": 199,
+    "file": "clips/0199.mp4",
+    "startFrame": 48991,
+    "endFrameExclusive": 49130,
+    "durationSeconds": 4.633
+  },
+  {
+    "number": 200,
+    "file": "clips/0200.mp4",
+    "startFrame": 49138,
+    "endFrameExclusive": 49320,
+    "durationSeconds": 6.067
+  },
+  {
+    "number": 201,
+    "file": "clips/0201.mp4",
+    "startFrame": 49328,
+    "endFrameExclusive": 49658,
+    "durationSeconds": 11.0
+  },
+  {
+    "number": 202,
+    "file": "clips/0202.mp4",
+    "startFrame": 49666,
+    "endFrameExclusive": 49854,
+    "durationSeconds": 6.267
+  },
+  {
+    "number": 203,
+    "file": "clips/0203.mp4",
+    "startFrame": 49862,
+    "endFrameExclusive": 50064,
+    "durationSeconds": 6.733
+  },
+  {
+    "number": 204,
+    "file": "clips/0204.mp4",
+    "startFrame": 50072,
+    "endFrameExclusive": 50216,
+    "durationSeconds": 4.8
+  },
+  {
+    "number": 205,
+    "file": "clips/0205.mp4",
+    "startFrame": 50224,
+    "endFrameExclusive": 50379,
+    "durationSeconds": 5.167
+  },
+  {
+    "number": 206,
+    "file": "clips/0206.mp4",
+    "startFrame": 50387,
+    "endFrameExclusive": 50546,
+    "durationSeconds": 5.3
+  },
+  {
+    "number": 207,
+    "file": "clips/0207.mp4",
+    "startFrame": 50554,
+    "endFrameExclusive": 50706,
+    "durationSeconds": 5.067
+  },
+  {
+    "number": 208,
+    "file": "clips/0208.mp4",
+    "startFrame": 50715,
+    "endFrameExclusive": 50913,
+    "durationSeconds": 6.6
+  },
+  {
+    "number": 209,
+    "file": "clips/0209.mp4",
+    "startFrame": 50921,
+    "endFrameExclusive": 51065,
+    "durationSeconds": 4.8
+  },
+  {
+    "number": 210,
+    "file": "clips/0210.mp4",
+    "startFrame": 51073,
+    "endFrameExclusive": 51225,
+    "durationSeconds": 5.067
+  },
+  {
+    "number": 211,
+    "file": "clips/0211.mp4",
+    "startFrame": 51233,
+    "endFrameExclusive": 51696,
+    "durationSeconds": 15.433
+  },
+  {
+    "number": 212,
+    "file": "clips/0212.mp4",
+    "startFrame": 51705,
+    "endFrameExclusive": 51917,
+    "durationSeconds": 7.067
+  },
+  {
+    "number": 213,
+    "file": "clips/0213.mp4",
+    "startFrame": 51925,
+    "endFrameExclusive": 52113,
+    "durationSeconds": 6.267
+  },
+  {
+    "number": 214,
+    "file": "clips/0214.mp4",
+    "startFrame": 52122,
+    "endFrameExclusive": 52443,
+    "durationSeconds": 10.7
+  },
+  {
+    "number": 215,
+    "file": "clips/0215.mp4",
+    "startFrame": 52451,
+    "endFrameExclusive": 52650,
+    "durationSeconds": 6.633
+  },
+  {
+    "number": 216,
+    "file": "clips/0216.mp4",
+    "startFrame": 52659,
+    "endFrameExclusive": 52891,
+    "durationSeconds": 7.733
+  },
+  {
+    "number": 217,
+    "file": "clips/0217.mp4",
+    "startFrame": 52900,
+    "endFrameExclusive": 53090,
+    "durationSeconds": 6.333
+  },
+  {
+    "number": 218,
+    "file": "clips/0218.mp4",
+    "startFrame": 53098,
+    "endFrameExclusive": 53203,
+    "durationSeconds": 3.5
+  },
+  {
+    "number": 219,
+    "file": "clips/0219.mp4",
+    "startFrame": 53211,
+    "endFrameExclusive": 53318,
+    "durationSeconds": 3.567
+  },
+  {
+    "number": 220,
+    "file": "clips/0220.mp4",
+    "startFrame": 53326,
+    "endFrameExclusive": 53525,
+    "durationSeconds": 6.633
+  },
+  {
+    "number": 221,
+    "file": "clips/0221.mp4",
+    "startFrame": 53534,
+    "endFrameExclusive": 53857,
+    "durationSeconds": 10.767
+  },
+  {
+    "number": 222,
+    "file": "clips/0222.mp4",
+    "startFrame": 53866,
+    "endFrameExclusive": 54158,
+    "durationSeconds": 9.733
+  },
+  {
+    "number": 223,
+    "file": "clips/0223.mp4",
+    "startFrame": 54166,
+    "endFrameExclusive": 54314,
+    "durationSeconds": 4.933
+  },
+  {
+    "number": 224,
+    "file": "clips/0224.mp4",
+    "startFrame": 54322,
+    "endFrameExclusive": 54506,
+    "durationSeconds": 6.133
+  },
+  {
+    "number": 225,
+    "file": "clips/0225.mp4",
+    "startFrame": 54514,
+    "endFrameExclusive": 54669,
+    "durationSeconds": 5.167
+  },
+  {
+    "number": 226,
+    "file": "clips/0226.mp4",
+    "startFrame": 54677,
+    "endFrameExclusive": 54834,
+    "durationSeconds": 5.233
+  },
+  {
+    "number": 227,
+    "file": "clips/0227.mp4",
+    "startFrame": 54842,
+    "endFrameExclusive": 55039,
+    "durationSeconds": 6.567
+  },
+  {
+    "number": 228,
+    "file": "clips/0228.mp4",
+    "startFrame": 55047,
+    "endFrameExclusive": 55183,
+    "durationSeconds": 4.533
+  },
+  {
+    "number": 229,
+    "file": "clips/0229.mp4",
+    "startFrame": 55191,
+    "endFrameExclusive": 55383,
+    "durationSeconds": 6.4
+  },
+  {
+    "number": 230,
+    "file": "clips/0230.mp4",
+    "startFrame": 55391,
+    "endFrameExclusive": 55575,
+    "durationSeconds": 6.133
+  },
+  {
+    "number": 231,
+    "file": "clips/0231.mp4",
+    "startFrame": 55583,
+    "endFrameExclusive": 55718,
+    "durationSeconds": 4.5
+  },
+  {
+    "number": 232,
+    "file": "clips/0232.mp4",
+    "startFrame": 55726,
+    "endFrameExclusive": 55888,
+    "durationSeconds": 5.4
+  },
+  {
+    "number": 233,
+    "file": "clips/0233.mp4",
+    "startFrame": 55896,
+    "endFrameExclusive": 56075,
+    "durationSeconds": 5.967
+  },
+  {
+    "number": 234,
+    "file": "clips/0234.mp4",
+    "startFrame": 56083,
+    "endFrameExclusive": 56299,
+    "durationSeconds": 7.2
+  },
+  {
+    "number": 235,
+    "file": "clips/0235.mp4",
+    "startFrame": 56307,
+    "endFrameExclusive": 56567,
+    "durationSeconds": 8.667
+  },
+  {
+    "number": 236,
+    "file": "clips/0236.mp4",
+    "startFrame": 56575,
+    "endFrameExclusive": 56769,
+    "durationSeconds": 6.467
+  },
+  {
+    "number": 237,
+    "file": "clips/0237.mp4",
+    "startFrame": 56777,
+    "endFrameExclusive": 56972,
+    "durationSeconds": 6.5
+  },
+  {
+    "number": 238,
+    "file": "clips/0238.mp4",
+    "startFrame": 56981,
+    "endFrameExclusive": 57138,
+    "durationSeconds": 5.233
+  },
+  {
+    "number": 239,
+    "file": "clips/0239.mp4",
+    "startFrame": 57146,
+    "endFrameExclusive": 57252,
+    "durationSeconds": 3.533
+  },
+  {
+    "number": 240,
+    "file": "clips/0240.mp4",
+    "startFrame": 57260,
+    "endFrameExclusive": 57393,
+    "durationSeconds": 4.433
+  },
+  {
+    "number": 241,
+    "file": "clips/0241.mp4",
+    "startFrame": 57401,
+    "endFrameExclusive": 57561,
+    "durationSeconds": 5.333
+  },
+  {
+    "number": 242,
+    "file": "clips/0242.mp4",
+    "startFrame": 57569,
+    "endFrameExclusive": 57857,
+    "durationSeconds": 9.6
+  },
+  {
+    "number": 243,
+    "file": "clips/0243.mp4",
+    "startFrame": 57865,
+    "endFrameExclusive": 57982,
+    "durationSeconds": 3.9
+  },
+  {
+    "number": 244,
+    "file": "clips/0244.mp4",
+    "startFrame": 57990,
+    "endFrameExclusive": 58197,
+    "durationSeconds": 6.9
+  },
+  {
+    "number": 245,
+    "file": "clips/0245.mp4",
+    "startFrame": 58205,
+    "endFrameExclusive": 58338,
+    "durationSeconds": 4.433
+  },
+  {
+    "number": 246,
+    "file": "clips/0246.mp4",
+    "startFrame": 58346,
+    "endFrameExclusive": 58460,
+    "durationSeconds": 3.8
+  },
+  {
+    "number": 247,
+    "file": "clips/0247.mp4",
+    "startFrame": 58468,
+    "endFrameExclusive": 59030,
+    "durationSeconds": 18.733
+  },
+  {
+    "number": 248,
+    "file": "clips/0248.mp4",
+    "startFrame": 59039,
+    "endFrameExclusive": 59272,
+    "durationSeconds": 7.767
+  },
+  {
+    "number": 249,
+    "file": "clips/0249.mp4",
+    "startFrame": 59281,
+    "endFrameExclusive": 59515,
+    "durationSeconds": 7.8
+  },
+  {
+    "number": 250,
+    "file": "clips/0250.mp4",
+    "startFrame": 59523,
+    "endFrameExclusive": 59711,
+    "durationSeconds": 6.267
+  },
+  {
+    "number": 251,
+    "file": "clips/0251.mp4",
+    "startFrame": 59719,
+    "endFrameExclusive": 59946,
+    "durationSeconds": 7.567
+  },
+  {
+    "number": 252,
+    "file": "clips/0252.mp4",
+    "startFrame": 59954,
+    "endFrameExclusive": 60113,
+    "durationSeconds": 5.3
+  },
+  {
+    "number": 253,
+    "file": "clips/0253.mp4",
+    "startFrame": 60121,
+    "endFrameExclusive": 60242,
+    "durationSeconds": 4.033
+  },
+  {
+    "number": 254,
+    "file": "clips/0254.mp4",
+    "startFrame": 60250,
+    "endFrameExclusive": 60440,
+    "durationSeconds": 6.333
+  },
+  {
+    "number": 255,
+    "file": "clips/0255.mp4",
+    "startFrame": 60448,
+    "endFrameExclusive": 60550,
+    "durationSeconds": 3.4
+  },
+  {
+    "number": 256,
+    "file": "clips/0256.mp4",
+    "startFrame": 60558,
+    "endFrameExclusive": 60773,
+    "durationSeconds": 7.167
+  },
+  {
+    "number": 257,
+    "file": "clips/0257.mp4",
+    "startFrame": 60781,
+    "endFrameExclusive": 61020,
+    "durationSeconds": 7.967
+  },
+  {
+    "number": 258,
+    "file": "clips/0258.mp4",
+    "startFrame": 61028,
+    "endFrameExclusive": 61366,
+    "durationSeconds": 11.267
+  },
+  {
+    "number": 259,
+    "file": "clips/0259.mp4",
+    "startFrame": 61374,
+    "endFrameExclusive": 61749,
+    "durationSeconds": 12.5
+  },
+  {
+    "number": 260,
+    "file": "clips/0260.mp4",
+    "startFrame": 61757,
+    "endFrameExclusive": 61885,
+    "durationSeconds": 4.267
+  },
+  {
+    "number": 261,
+    "file": "clips/0261.mp4",
+    "startFrame": 61894,
+    "endFrameExclusive": 62014,
+    "durationSeconds": 4.0
+  },
+  {
+    "number": 262,
+    "file": "clips/0262.mp4",
+    "startFrame": 62022,
+    "endFrameExclusive": 62224,
+    "durationSeconds": 6.733
+  },
+  {
+    "number": 263,
+    "file": "clips/0263.mp4",
+    "startFrame": 62233,
+    "endFrameExclusive": 62453,
+    "durationSeconds": 7.333
+  },
+  {
+    "number": 264,
+    "file": "clips/0264.mp4",
+    "startFrame": 62462,
+    "endFrameExclusive": 62688,
+    "durationSeconds": 7.533
+  },
+  {
+    "number": 265,
+    "file": "clips/0265.mp4",
+    "startFrame": 62697,
+    "endFrameExclusive": 63001,
+    "durationSeconds": 10.133
+  },
+  {
+    "number": 266,
+    "file": "clips/0266.mp4",
+    "startFrame": 63009,
+    "endFrameExclusive": 63133,
+    "durationSeconds": 4.133
+  },
+  {
+    "number": 267,
+    "file": "clips/0267.mp4",
+    "startFrame": 63141,
+    "endFrameExclusive": 63312,
+    "durationSeconds": 5.7
+  },
+  {
+    "number": 268,
+    "file": "clips/0268.mp4",
+    "startFrame": 63320,
+    "endFrameExclusive": 63598,
+    "durationSeconds": 9.267
+  },
+  {
+    "number": 269,
+    "file": "clips/0269.mp4",
+    "startFrame": 63606,
+    "endFrameExclusive": 63742,
+    "durationSeconds": 4.533
+  },
+  {
+    "number": 270,
+    "file": "clips/0270.mp4",
+    "startFrame": 63750,
+    "endFrameExclusive": 63873,
+    "durationSeconds": 4.1
+  },
+  {
+    "number": 271,
+    "file": "clips/0271.mp4",
+    "startFrame": 63881,
+    "endFrameExclusive": 64176,
+    "durationSeconds": 9.833
+  },
+  {
+    "number": 272,
+    "file": "clips/0272.mp4",
+    "startFrame": 64184,
+    "endFrameExclusive": 64311,
+    "durationSeconds": 4.233
+  },
+  {
+    "number": 273,
+    "file": "clips/0273.mp4",
+    "startFrame": 64319,
+    "endFrameExclusive": 64456,
+    "durationSeconds": 4.567
+  },
+  {
+    "number": 274,
+    "file": "clips/0274.mp4",
+    "startFrame": 64464,
+    "endFrameExclusive": 64611,
+    "durationSeconds": 4.9
+  },
+  {
+    "number": 275,
+    "file": "clips/0275.mp4",
+    "startFrame": 64619,
+    "endFrameExclusive": 64870,
+    "durationSeconds": 8.367
+  },
+  {
+    "number": 276,
+    "file": "clips/0276.mp4",
+    "startFrame": 64878,
+    "endFrameExclusive": 65085,
+    "durationSeconds": 6.9
+  },
+  {
+    "number": 277,
+    "file": "clips/0277.mp4",
+    "startFrame": 65094,
+    "endFrameExclusive": 65318,
+    "durationSeconds": 7.467
+  },
+  {
+    "number": 278,
+    "file": "clips/0278.mp4",
+    "startFrame": 65326,
+    "endFrameExclusive": 65600,
+    "durationSeconds": 9.133
+  },
+  {
+    "number": 279,
+    "file": "clips/0279.mp4",
+    "startFrame": 65608,
+    "endFrameExclusive": 65752,
+    "durationSeconds": 4.8
+  },
+  {
+    "number": 280,
+    "file": "clips/0280.mp4",
+    "startFrame": 65760,
+    "endFrameExclusive": 65934,
+    "durationSeconds": 5.8
+  },
+  {
+    "number": 281,
+    "file": "clips/0281.mp4",
+    "startFrame": 65942,
+    "endFrameExclusive": 66097,
+    "durationSeconds": 5.167
+  },
+  {
+    "number": 282,
+    "file": "clips/0282.mp4",
+    "startFrame": 66105,
+    "endFrameExclusive": 66398,
+    "durationSeconds": 9.767
+  },
+  {
+    "number": 283,
+    "file": "clips/0283.mp4",
+    "startFrame": 66406,
+    "endFrameExclusive": 66576,
+    "durationSeconds": 5.667
+  },
+  {
+    "number": 284,
+    "file": "clips/0284.mp4",
+    "startFrame": 66585,
+    "endFrameExclusive": 66904,
+    "durationSeconds": 10.633
+  },
+  {
+    "number": 285,
+    "file": "clips/0285.mp4",
+    "startFrame": 66912,
+    "endFrameExclusive": 67176,
+    "durationSeconds": 8.8
+  },
+  {
+    "number": 286,
+    "file": "clips/0286.mp4",
+    "startFrame": 67184,
+    "endFrameExclusive": 67344,
+    "durationSeconds": 5.333
+  },
+  {
+    "number": 287,
+    "file": "clips/0287.mp4",
+    "startFrame": 67352,
+    "endFrameExclusive": 67616,
+    "durationSeconds": 8.8
+  },
+  {
+    "number": 288,
+    "file": "clips/0288.mp4",
+    "startFrame": 67624,
+    "endFrameExclusive": 67785,
+    "durationSeconds": 5.367
+  },
+  {
+    "number": 289,
+    "file": "clips/0289.mp4",
+    "startFrame": 67793,
+    "endFrameExclusive": 67963,
+    "durationSeconds": 5.667
+  },
+  {
+    "number": 290,
+    "file": "clips/0290.mp4",
+    "startFrame": 67971,
+    "endFrameExclusive": 68178,
+    "durationSeconds": 6.9
+  },
+  {
+    "number": 291,
+    "file": "clips/0291.mp4",
+    "startFrame": 68186,
+    "endFrameExclusive": 68423,
+    "durationSeconds": 7.9
+  },
+  {
+    "number": 292,
+    "file": "clips/0292.mp4",
+    "startFrame": 68432,
+    "endFrameExclusive": 68732,
+    "durationSeconds": 10.0
+  },
+  {
+    "number": 293,
+    "file": "clips/0293.mp4",
+    "startFrame": 68740,
+    "endFrameExclusive": 68896,
+    "durationSeconds": 5.2
+  },
+  {
+    "number": 294,
+    "file": "clips/0294.mp4",
+    "startFrame": 68904,
+    "endFrameExclusive": 69119,
+    "durationSeconds": 7.167
+  },
+  {
+    "number": 295,
+    "file": "clips/0295.mp4",
+    "startFrame": 69127,
+    "endFrameExclusive": 69371,
+    "durationSeconds": 8.133
+  },
+  {
+    "number": 296,
+    "file": "clips/0296.mp4",
+    "startFrame": 69380,
+    "endFrameExclusive": 69482,
+    "durationSeconds": 3.4
+  },
+  {
+    "number": 297,
+    "file": "clips/0297.mp4",
+    "startFrame": 69490,
+    "endFrameExclusive": 69734,
+    "durationSeconds": 8.133
+  },
+  {
+    "number": 298,
+    "file": "clips/0298.mp4",
+    "startFrame": 69742,
+    "endFrameExclusive": 69994,
+    "durationSeconds": 8.4
+  },
+  {
+    "number": 299,
+    "file": "clips/0299.mp4",
+    "startFrame": 70002,
+    "endFrameExclusive": 70163,
+    "durationSeconds": 5.367
+  },
+  {
+    "number": 300,
+    "file": "clips/0300.mp4",
+    "startFrame": 70171,
+    "endFrameExclusive": 70290,
+    "durationSeconds": 3.967
+  },
+  {
+    "number": 301,
+    "file": "clips/0301.mp4",
+    "startFrame": 70298,
+    "endFrameExclusive": 70459,
+    "durationSeconds": 5.367
+  },
+  {
+    "number": 302,
+    "file": "clips/0302.mp4",
+    "startFrame": 70467,
+    "endFrameExclusive": 70637,
+    "durationSeconds": 5.667
+  },
+  {
+    "number": 303,
+    "file": "clips/0303.mp4",
+    "startFrame": 70645,
+    "endFrameExclusive": 70957,
+    "durationSeconds": 10.4
+  },
+  {
+    "number": 304,
+    "file": "clips/0304.mp4",
+    "startFrame": 70966,
+    "endFrameExclusive": 71136,
+    "durationSeconds": 5.667
+  },
+  {
+    "number": 305,
+    "file": "clips/0305.mp4",
+    "startFrame": 71144,
+    "endFrameExclusive": 71350,
+    "durationSeconds": 6.867
+  },
+  {
+    "number": 306,
+    "file": "clips/0306.mp4",
+    "startFrame": 71359,
+    "endFrameExclusive": 71535,
+    "durationSeconds": 5.867
+  },
+  {
+    "number": 307,
+    "file": "clips/0307.mp4",
+    "startFrame": 71543,
+    "endFrameExclusive": 72152,
+    "durationSeconds": 20.3
+  },
+  {
+    "number": 308,
+    "file": "clips/0308.mp4",
+    "startFrame": 72160,
+    "endFrameExclusive": 72338,
+    "durationSeconds": 5.933
+  },
+  {
+    "number": 309,
+    "file": "clips/0309.mp4",
+    "startFrame": 72346,
+    "endFrameExclusive": 72538,
+    "durationSeconds": 6.4
+  },
+  {
+    "number": 310,
+    "file": "clips/0310.mp4",
+    "startFrame": 72546,
+    "endFrameExclusive": 72775,
+    "durationSeconds": 7.633
+  },
+  {
+    "number": 311,
+    "file": "clips/0311.mp4",
+    "startFrame": 72784,
+    "endFrameExclusive": 72994,
+    "durationSeconds": 7.0
+  },
+  {
+    "number": 312,
+    "file": "clips/0312.mp4",
+    "startFrame": 73002,
+    "endFrameExclusive": 73118,
+    "durationSeconds": 3.867
+  },
+  {
+    "number": 313,
+    "file": "clips/0313.mp4",
+    "startFrame": 73126,
+    "endFrameExclusive": 73237,
+    "durationSeconds": 3.7
+  },
+  {
+    "number": 314,
+    "file": "clips/0314.mp4",
+    "startFrame": 73245,
+    "endFrameExclusive": 73418,
+    "durationSeconds": 5.767
+  },
+  {
+    "number": 315,
+    "file": "clips/0315.mp4",
+    "startFrame": 73426,
+    "endFrameExclusive": 73546,
+    "durationSeconds": 4.0
+  },
+  {
+    "number": 316,
+    "file": "clips/0316.mp4",
+    "startFrame": 73554,
+    "endFrameExclusive": 73712,
+    "durationSeconds": 5.267
+  },
+  {
+    "number": 317,
+    "file": "clips/0317.mp4",
+    "startFrame": 73720,
+    "endFrameExclusive": 73951,
+    "durationSeconds": 7.7
+  },
+  {
+    "number": 318,
+    "file": "clips/0318.mp4",
+    "startFrame": 73960,
+    "endFrameExclusive": 74206,
+    "durationSeconds": 8.2
+  },
+  {
+    "number": 319,
+    "file": "clips/0319.mp4",
+    "startFrame": 74215,
+    "endFrameExclusive": 74366,
+    "durationSeconds": 5.033
+  },
+  {
+    "number": 320,
+    "file": "clips/0320.mp4",
+    "startFrame": 74374,
+    "endFrameExclusive": 74534,
+    "durationSeconds": 5.333
+  },
+  {
+    "number": 321,
+    "file": "clips/0321.mp4",
+    "startFrame": 74542,
+    "endFrameExclusive": 74669,
+    "durationSeconds": 4.233
+  },
+  {
+    "number": 322,
+    "file": "clips/0322.mp4",
+    "startFrame": 74677,
+    "endFrameExclusive": 75020,
+    "durationSeconds": 11.433
+  },
+  {
+    "number": 323,
+    "file": "clips/0323.mp4",
+    "startFrame": 75029,
+    "endFrameExclusive": 75207,
+    "durationSeconds": 5.933
+  },
+  {
+    "number": 324,
+    "file": "clips/0324.mp4",
+    "startFrame": 75215,
+    "endFrameExclusive": 75428,
+    "durationSeconds": 7.1
+  },
+  {
+    "number": 325,
+    "file": "clips/0325.mp4",
+    "startFrame": 75436,
+    "endFrameExclusive": 75602,
+    "durationSeconds": 5.533
+  },
+  {
+    "number": 326,
+    "file": "clips/0326.mp4",
+    "startFrame": 75610,
+    "endFrameExclusive": 75827,
+    "durationSeconds": 7.233
+  },
+  {
+    "number": 327,
+    "file": "clips/0327.mp4",
+    "startFrame": 75835,
+    "endFrameExclusive": 75980,
+    "durationSeconds": 4.833
+  },
+  {
+    "number": 328,
+    "file": "clips/0328.mp4",
+    "startFrame": 75989,
+    "endFrameExclusive": 76175,
+    "durationSeconds": 6.2
+  },
+  {
+    "number": 329,
+    "file": "clips/0329.mp4",
+    "startFrame": 76183,
+    "endFrameExclusive": 76350,
+    "durationSeconds": 5.567
+  },
+  {
+    "number": 330,
+    "file": "clips/0330.mp4",
+    "startFrame": 76358,
+    "endFrameExclusive": 76587,
+    "durationSeconds": 7.633
+  },
+  {
+    "number": 331,
+    "file": "clips/0331.mp4",
+    "startFrame": 76595,
+    "endFrameExclusive": 76829,
+    "durationSeconds": 7.8
+  },
+  {
+    "number": 332,
+    "file": "clips/0332.mp4",
+    "startFrame": 76837,
+    "endFrameExclusive": 77045,
+    "durationSeconds": 6.933
+  },
+  {
+    "number": 333,
+    "file": "clips/0333.mp4",
+    "startFrame": 77053,
+    "endFrameExclusive": 77215,
+    "durationSeconds": 5.4
+  },
+  {
+    "number": 334,
+    "file": "clips/0334.mp4",
+    "startFrame": 77223,
+    "endFrameExclusive": 77463,
+    "durationSeconds": 8.0
+  },
+  {
+    "number": 335,
+    "file": "clips/0335.mp4",
+    "startFrame": 77471,
+    "endFrameExclusive": 77823,
+    "durationSeconds": 11.733
+  },
+  {
+    "number": 336,
+    "file": "clips/0336.mp4",
+    "startFrame": 77831,
+    "endFrameExclusive": 78077,
+    "durationSeconds": 8.2
+  },
+  {
+    "number": 337,
+    "file": "clips/0337.mp4",
+    "startFrame": 78085,
+    "endFrameExclusive": 78372,
+    "durationSeconds": 9.567
+  },
+  {
+    "number": 338,
+    "file": "clips/0338.mp4",
+    "startFrame": 78380,
+    "endFrameExclusive": 78588,
+    "durationSeconds": 6.933
+  },
+  {
+    "number": 339,
+    "file": "clips/0339.mp4",
+    "startFrame": 78597,
+    "endFrameExclusive": 78735,
+    "durationSeconds": 4.6
+  },
+  {
+    "number": 340,
+    "file": "clips/0340.mp4",
+    "startFrame": 78743,
+    "endFrameExclusive": 79004,
+    "durationSeconds": 8.7
+  },
+  {
+    "number": 341,
+    "file": "clips/0341.mp4",
+    "startFrame": 79013,
+    "endFrameExclusive": 79298,
+    "durationSeconds": 9.5
+  },
+  {
+    "number": 342,
+    "file": "clips/0342.mp4",
+    "startFrame": 79306,
+    "endFrameExclusive": 79646,
+    "durationSeconds": 11.333
+  },
+  {
+    "number": 343,
+    "file": "clips/0343.mp4",
+    "startFrame": 79654,
+    "endFrameExclusive": 80471,
+    "durationSeconds": 27.233
+  },
+  {
+    "number": 344,
+    "file": "clips/0344.mp4",
+    "startFrame": 80480,
+    "endFrameExclusive": 80656,
+    "durationSeconds": 5.867
+  },
+  {
+    "number": 345,
+    "file": "clips/0345.mp4",
+    "startFrame": 80664,
+    "endFrameExclusive": 80803,
+    "durationSeconds": 4.633
+  },
+  {
+    "number": 346,
+    "file": "clips/0346.mp4",
+    "startFrame": 80812,
+    "endFrameExclusive": 81093,
+    "durationSeconds": 9.367
+  },
+  {
+    "number": 347,
+    "file": "clips/0347.mp4",
+    "startFrame": 81102,
+    "endFrameExclusive": 81336,
+    "durationSeconds": 7.8
+  },
+  {
+    "number": 348,
+    "file": "clips/0348.mp4",
+    "startFrame": 81344,
+    "endFrameExclusive": 81499,
+    "durationSeconds": 5.167
+  },
+  {
+    "number": 349,
+    "file": "clips/0349.mp4",
+    "startFrame": 81507,
+    "endFrameExclusive": 81635,
+    "durationSeconds": 4.267
+  },
+  {
+    "number": 350,
+    "file": "clips/0350.mp4",
+    "startFrame": 81643,
+    "endFrameExclusive": 81828,
+    "durationSeconds": 6.167
+  },
+  {
+    "number": 351,
+    "file": "clips/0351.mp4",
+    "startFrame": 81836,
+    "endFrameExclusive": 82085,
+    "durationSeconds": 8.3
+  },
+  {
+    "number": 352,
+    "file": "clips/0352.mp4",
+    "startFrame": 82093,
+    "endFrameExclusive": 82394,
+    "durationSeconds": 10.033
+  },
+  {
+    "number": 353,
+    "file": "clips/0353.mp4",
+    "startFrame": 82402,
+    "endFrameExclusive": 82568,
+    "durationSeconds": 5.533
+  },
+  {
+    "number": 354,
+    "file": "clips/0354.mp4",
+    "startFrame": 82576,
+    "endFrameExclusive": 82728,
+    "durationSeconds": 5.067
+  },
+  {
+    "number": 355,
+    "file": "clips/0355.mp4",
+    "startFrame": 82737,
+    "endFrameExclusive": 82889,
+    "durationSeconds": 5.067
+  },
+  {
+    "number": 356,
+    "file": "clips/0356.mp4",
+    "startFrame": 82897,
+    "endFrameExclusive": 83148,
+    "durationSeconds": 8.367
+  },
+  {
+    "number": 357,
+    "file": "clips/0357.mp4",
+    "startFrame": 83156,
+    "endFrameExclusive": 83385,
+    "durationSeconds": 7.633
+  },
+  {
+    "number": 358,
+    "file": "clips/0358.mp4",
+    "startFrame": 83393,
+    "endFrameExclusive": 83640,
+    "durationSeconds": 8.233
+  },
+  {
+    "number": 359,
+    "file": "clips/0359.mp4",
+    "startFrame": 83649,
+    "endFrameExclusive": 83809,
+    "durationSeconds": 5.333
+  },
+  {
+    "number": 360,
+    "file": "clips/0360.mp4",
+    "startFrame": 83818,
+    "endFrameExclusive": 84004,
+    "durationSeconds": 6.2
+  },
+  {
+    "number": 361,
+    "file": "clips/0361.mp4",
+    "startFrame": 84012,
+    "endFrameExclusive": 84170,
+    "durationSeconds": 5.267
+  },
+  {
+    "number": 362,
+    "file": "clips/0362.mp4",
+    "startFrame": 84178,
+    "endFrameExclusive": 84356,
+    "durationSeconds": 5.933
+  },
+  {
+    "number": 363,
+    "file": "clips/0363.mp4",
+    "startFrame": 84364,
+    "endFrameExclusive": 84639,
+    "durationSeconds": 9.167
+  },
+  {
+    "number": 364,
+    "file": "clips/0364.mp4",
+    "startFrame": 84647,
+    "endFrameExclusive": 84873,
+    "durationSeconds": 7.533
+  },
+  {
+    "number": 365,
+    "file": "clips/0365.mp4",
+    "startFrame": 84881,
+    "endFrameExclusive": 85052,
+    "durationSeconds": 5.7
+  },
+  {
+    "number": 366,
+    "file": "clips/0366.mp4",
+    "startFrame": 85061,
+    "endFrameExclusive": 85280,
+    "durationSeconds": 7.3
+  },
+  {
+    "number": 367,
+    "file": "clips/0367.mp4",
+    "startFrame": 85288,
+    "endFrameExclusive": 85484,
+    "durationSeconds": 6.533
+  },
+  {
+    "number": 368,
+    "file": "clips/0368.mp4",
+    "startFrame": 85492,
+    "endFrameExclusive": 85684,
+    "durationSeconds": 6.4
+  },
+  {
+    "number": 369,
+    "file": "clips/0369.mp4",
+    "startFrame": 85692,
+    "endFrameExclusive": 85942,
+    "durationSeconds": 8.333
+  },
+  {
+    "number": 370,
+    "file": "clips/0370.mp4",
+    "startFrame": 85950,
+    "endFrameExclusive": 86144,
+    "durationSeconds": 6.467
+  },
+  {
+    "number": 371,
+    "file": "clips/0371.mp4",
+    "startFrame": 86152,
+    "endFrameExclusive": 86342,
+    "durationSeconds": 6.333
+  },
+  {
+    "number": 372,
+    "file": "clips/0372.mp4",
+    "startFrame": 86350,
+    "endFrameExclusive": 86644,
+    "durationSeconds": 9.8
+  },
+  {
+    "number": 373,
+    "file": "clips/0373.mp4",
+    "startFrame": 86652,
+    "endFrameExclusive": 86771,
+    "durationSeconds": 3.967
+  },
+  {
+    "number": 374,
+    "file": "clips/0374.mp4",
+    "startFrame": 86779,
+    "endFrameExclusive": 86945,
+    "durationSeconds": 5.533
+  },
+  {
+    "number": 375,
+    "file": "clips/0375.mp4",
+    "startFrame": 86953,
+    "endFrameExclusive": 87156,
+    "durationSeconds": 6.767
+  },
+  {
+    "number": 376,
+    "file": "clips/0376.mp4",
+    "startFrame": 87164,
+    "endFrameExclusive": 87285,
+    "durationSeconds": 4.033
+  },
+  {
+    "number": 377,
+    "file": "clips/0377.mp4",
+    "startFrame": 87293,
+    "endFrameExclusive": 87454,
+    "durationSeconds": 5.367
+  },
+  {
+    "number": 378,
+    "file": "clips/0378.mp4",
+    "startFrame": 87462,
+    "endFrameExclusive": 87694,
+    "durationSeconds": 7.733
+  },
+  {
+    "number": 379,
+    "file": "clips/0379.mp4",
+    "startFrame": 87702,
+    "endFrameExclusive": 87925,
+    "durationSeconds": 7.433
+  },
+  {
+    "number": 380,
+    "file": "clips/0380.mp4",
+    "startFrame": 87934,
+    "endFrameExclusive": 88051,
+    "durationSeconds": 3.9
+  },
+  {
+    "number": 381,
+    "file": "clips/0381.mp4",
+    "startFrame": 88059,
+    "endFrameExclusive": 88285,
+    "durationSeconds": 7.533
+  },
+  {
+    "number": 382,
+    "file": "clips/0382.mp4",
+    "startFrame": 88293,
+    "endFrameExclusive": 88399,
+    "durationSeconds": 3.533
+  },
+  {
+    "number": 383,
+    "file": "clips/0383.mp4",
+    "startFrame": 88407,
+    "endFrameExclusive": 88526,
+    "durationSeconds": 3.967
+  },
+  {
+    "number": 384,
+    "file": "clips/0384.mp4",
+    "startFrame": 88534,
+    "endFrameExclusive": 88785,
+    "durationSeconds": 8.367
+  },
+  {
+    "number": 385,
+    "file": "clips/0385.mp4",
+    "startFrame": 88793,
+    "endFrameExclusive": 89045,
+    "durationSeconds": 8.4
+  },
+  {
+    "number": 386,
+    "file": "clips/0386.mp4",
+    "startFrame": 89053,
+    "endFrameExclusive": 89513,
+    "durationSeconds": 15.333
+  },
+  {
+    "number": 387,
+    "file": "clips/0387.mp4",
+    "startFrame": 89522,
+    "endFrameExclusive": 89642,
+    "durationSeconds": 4.0
+  },
+  {
+    "number": 388,
+    "file": "clips/0388.mp4",
+    "startFrame": 89650,
+    "endFrameExclusive": 89851,
+    "durationSeconds": 6.7
+  },
+  {
+    "number": 389,
+    "file": "clips/0389.mp4",
+    "startFrame": 89860,
+    "endFrameExclusive": 90032,
+    "durationSeconds": 5.733
+  },
+  {
+    "number": 390,
+    "file": "clips/0390.mp4",
+    "startFrame": 90041,
+    "endFrameExclusive": 90152,
+    "durationSeconds": 3.7
+  },
+  {
+    "number": 391,
+    "file": "clips/0391.mp4",
+    "startFrame": 90160,
+    "endFrameExclusive": 90354,
+    "durationSeconds": 6.467
+  },
+  {
+    "number": 392,
+    "file": "clips/0392.mp4",
+    "startFrame": 90362,
+    "endFrameExclusive": 90544,
+    "durationSeconds": 6.067
+  },
+  {
+    "number": 393,
+    "file": "clips/0393.mp4",
+    "startFrame": 90552,
+    "endFrameExclusive": 90958,
+    "durationSeconds": 13.533
+  },
+  {
+    "number": 394,
+    "file": "clips/0394.mp4",
+    "startFrame": 90966,
+    "endFrameExclusive": 91224,
+    "durationSeconds": 8.6
+  },
+  {
+    "number": 395,
+    "file": "clips/0395.mp4",
+    "startFrame": 91232,
+    "endFrameExclusive": 91527,
+    "durationSeconds": 9.833
+  },
+  {
+    "number": 396,
+    "file": "clips/0396.mp4",
+    "startFrame": 91535,
+    "endFrameExclusive": 91727,
+    "durationSeconds": 6.4
+  },
+  {
+    "number": 397,
+    "file": "clips/0397.mp4",
+    "startFrame": 91735,
+    "endFrameExclusive": 91972,
+    "durationSeconds": 7.9
+  },
+  {
+    "number": 398,
+    "file": "clips/0398.mp4",
+    "startFrame": 91980,
+    "endFrameExclusive": 92166,
+    "durationSeconds": 6.2
+  },
+  {
+    "number": 399,
+    "file": "clips/0399.mp4",
+    "startFrame": 92174,
+    "endFrameExclusive": 92346,
+    "durationSeconds": 5.733
+  },
+  {
+    "number": 400,
+    "file": "clips/0400.mp4",
+    "startFrame": 92354,
+    "endFrameExclusive": 92488,
+    "durationSeconds": 4.467
+  },
+  {
+    "number": 401,
+    "file": "clips/0401.mp4",
+    "startFrame": 92496,
+    "endFrameExclusive": 92730,
+    "durationSeconds": 7.8
+  },
+  {
+    "number": 402,
+    "file": "clips/0402.mp4",
+    "startFrame": 92739,
+    "endFrameExclusive": 92875,
+    "durationSeconds": 4.533
+  },
+  {
+    "number": 403,
+    "file": "clips/0403.mp4",
+    "startFrame": 92884,
+    "endFrameExclusive": 93119,
+    "durationSeconds": 7.833
+  },
+  {
+    "number": 404,
+    "file": "clips/0404.mp4",
+    "startFrame": 93127,
+    "endFrameExclusive": 93247,
+    "durationSeconds": 4.0
+  },
+  {
+    "number": 405,
+    "file": "clips/0405.mp4",
+    "startFrame": 93255,
+    "endFrameExclusive": 93356,
+    "durationSeconds": 3.367
+  },
+  {
+    "number": 406,
+    "file": "clips/0406.mp4",
+    "startFrame": 93364,
+    "endFrameExclusive": 93632,
+    "durationSeconds": 8.933
+  },
+  {
+    "number": 407,
+    "file": "clips/0407.mp4",
+    "startFrame": 93640,
+    "endFrameExclusive": 93942,
+    "durationSeconds": 10.067
+  },
+  {
+    "number": 408,
+    "file": "clips/0408.mp4",
+    "startFrame": 93950,
+    "endFrameExclusive": 94196,
+    "durationSeconds": 8.2
+  },
+  {
+    "number": 409,
+    "file": "clips/0409.mp4",
+    "startFrame": 94204,
+    "endFrameExclusive": 94472,
+    "durationSeconds": 8.933
+  },
+  {
+    "number": 410,
+    "file": "clips/0410.mp4",
+    "startFrame": 94480,
+    "endFrameExclusive": 94751,
+    "durationSeconds": 9.033
+  },
+  {
+    "number": 411,
+    "file": "clips/0411.mp4",
+    "startFrame": 94759,
+    "endFrameExclusive": 95041,
+    "durationSeconds": 9.4
+  },
+  {
+    "number": 412,
+    "file": "clips/0412.mp4",
+    "startFrame": 95049,
+    "endFrameExclusive": 95318,
+    "durationSeconds": 8.967
+  },
+  {
+    "number": 413,
+    "file": "clips/0413.mp4",
+    "startFrame": 95326,
+    "endFrameExclusive": 95464,
+    "durationSeconds": 4.6
+  },
+  {
+    "number": 414,
+    "file": "clips/0414.mp4",
+    "startFrame": 95472,
+    "endFrameExclusive": 95907,
+    "durationSeconds": 14.5
+  },
+  {
+    "number": 415,
+    "file": "clips/0415.mp4",
+    "startFrame": 95915,
+    "endFrameExclusive": 96074,
+    "durationSeconds": 5.3
+  },
+  {
+    "number": 416,
+    "file": "clips/0416.mp4",
+    "startFrame": 96083,
+    "endFrameExclusive": 96292,
+    "durationSeconds": 6.967
+  },
+  {
+    "number": 417,
+    "file": "clips/0417.mp4",
+    "startFrame": 96301,
+    "endFrameExclusive": 96532,
+    "durationSeconds": 7.7
+  },
+  {
+    "number": 418,
+    "file": "clips/0418.mp4",
+    "startFrame": 96540,
+    "endFrameExclusive": 96795,
+    "durationSeconds": 8.5
+  },
+  {
+    "number": 419,
+    "file": "clips/0419.mp4",
+    "startFrame": 96803,
+    "endFrameExclusive": 97014,
+    "durationSeconds": 7.033
+  },
+  {
+    "number": 420,
+    "file": "clips/0420.mp4",
+    "startFrame": 97022,
+    "endFrameExclusive": 97262,
+    "durationSeconds": 8.0
+  },
+  {
+    "number": 421,
+    "file": "clips/0421.mp4",
+    "startFrame": 97270,
+    "endFrameExclusive": 97625,
+    "durationSeconds": 11.833
+  },
+  {
+    "number": 422,
+    "file": "clips/0422.mp4",
+    "startFrame": 97633,
+    "endFrameExclusive": 97800,
+    "durationSeconds": 5.567
+  },
+  {
+    "number": 423,
+    "file": "clips/0423.mp4",
+    "startFrame": 97808,
+    "endFrameExclusive": 98010,
+    "durationSeconds": 6.733
+  },
+  {
+    "number": 424,
+    "file": "clips/0424.mp4",
+    "startFrame": 98018,
+    "endFrameExclusive": 98139,
+    "durationSeconds": 4.033
+  },
+  {
+    "number": 425,
+    "file": "clips/0425.mp4",
+    "startFrame": 98148,
+    "endFrameExclusive": 98311,
+    "durationSeconds": 5.433
+  },
+  {
+    "number": 426,
+    "file": "clips/0426.mp4",
+    "startFrame": 98319,
+    "endFrameExclusive": 98506,
+    "durationSeconds": 6.233
+  },
+  {
+    "number": 427,
+    "file": "clips/0427.mp4",
+    "startFrame": 98514,
+    "endFrameExclusive": 98710,
+    "durationSeconds": 6.533
+  },
+  {
+    "number": 428,
+    "file": "clips/0428.mp4",
+    "startFrame": 98718,
+    "endFrameExclusive": 98850,
+    "durationSeconds": 4.4
+  },
+  {
+    "number": 429,
+    "file": "clips/0429.mp4",
+    "startFrame": 98858,
+    "endFrameExclusive": 99013,
+    "durationSeconds": 5.167
+  },
+  {
+    "number": 430,
+    "file": "clips/0430.mp4",
+    "startFrame": 99021,
+    "endFrameExclusive": 99164,
+    "durationSeconds": 4.767
+  },
+  {
+    "number": 431,
+    "file": "clips/0431.mp4",
+    "startFrame": 99172,
+    "endFrameExclusive": 99463,
+    "durationSeconds": 9.7
+  },
+  {
+    "number": 432,
+    "file": "clips/0432.mp4",
+    "startFrame": 99471,
+    "endFrameExclusive": 99747,
+    "durationSeconds": 9.2
+  },
+  {
+    "number": 433,
+    "file": "clips/0433.mp4",
+    "startFrame": 99755,
+    "endFrameExclusive": 99969,
+    "durationSeconds": 7.133
+  },
+  {
+    "number": 434,
+    "file": "clips/0434.mp4",
+    "startFrame": 99977,
+    "endFrameExclusive": 100084,
+    "durationSeconds": 3.567
+  },
+  {
+    "number": 435,
+    "file": "clips/0435.mp4",
+    "startFrame": 100092,
+    "endFrameExclusive": 100254,
+    "durationSeconds": 5.4
+  },
+  {
+    "number": 436,
+    "file": "clips/0436.mp4",
+    "startFrame": 100262,
+    "endFrameExclusive": 100377,
+    "durationSeconds": 3.833
+  },
+  {
+    "number": 437,
+    "file": "clips/0437.mp4",
+    "startFrame": 100385,
+    "endFrameExclusive": 100555,
+    "durationSeconds": 5.667
+  },
+  {
+    "number": 438,
+    "file": "clips/0438.mp4",
+    "startFrame": 100563,
+    "endFrameExclusive": 100782,
+    "durationSeconds": 7.3
+  },
+  {
+    "number": 439,
+    "file": "clips/0439.mp4",
+    "startFrame": 100791,
+    "endFrameExclusive": 100936,
+    "durationSeconds": 4.833
+  },
+  {
+    "number": 440,
+    "file": "clips/0440.mp4",
+    "startFrame": 100944,
+    "endFrameExclusive": 101125,
+    "durationSeconds": 6.033
+  },
+  {
+    "number": 441,
+    "file": "clips/0441.mp4",
+    "startFrame": 101133,
+    "endFrameExclusive": 101256,
+    "durationSeconds": 4.1
+  },
+  {
+    "number": 442,
+    "file": "clips/0442.mp4",
+    "startFrame": 101264,
+    "endFrameExclusive": 101431,
+    "durationSeconds": 5.567
+  },
+  {
+    "number": 443,
+    "file": "clips/0443.mp4",
+    "startFrame": 101439,
+    "endFrameExclusive": 101645,
+    "durationSeconds": 6.867
+  },
+  {
+    "number": 444,
+    "file": "clips/0444.mp4",
+    "startFrame": 101653,
+    "endFrameExclusive": 101758,
+    "durationSeconds": 3.5
+  },
+  {
+    "number": 445,
+    "file": "clips/0445.mp4",
+    "startFrame": 101766,
+    "endFrameExclusive": 102048,
+    "durationSeconds": 9.4
+  },
+  {
+    "number": 446,
+    "file": "clips/0446.mp4",
+    "startFrame": 102056,
+    "endFrameExclusive": 102352,
+    "durationSeconds": 9.867
+  },
+  {
+    "number": 447,
+    "file": "clips/0447.mp4",
+    "startFrame": 102361,
+    "endFrameExclusive": 102476,
+    "durationSeconds": 3.833
+  },
+  {
+    "number": 448,
+    "file": "clips/0448.mp4",
+    "startFrame": 102484,
+    "endFrameExclusive": 102664,
+    "durationSeconds": 6.0
+  },
+  {
+    "number": 449,
+    "file": "clips/0449.mp4",
+    "startFrame": 102672,
+    "endFrameExclusive": 102907,
+    "durationSeconds": 7.833
+  },
+  {
+    "number": 450,
+    "file": "clips/0450.mp4",
+    "startFrame": 102916,
+    "endFrameExclusive": 103068,
+    "durationSeconds": 5.067
+  },
+  {
+    "number": 451,
+    "file": "clips/0451.mp4",
+    "startFrame": 103076,
+    "endFrameExclusive": 103234,
+    "durationSeconds": 5.267
+  },
+  {
+    "number": 452,
+    "file": "clips/0452.mp4",
+    "startFrame": 103243,
+    "endFrameExclusive": 103360,
+    "durationSeconds": 3.9
+  },
+  {
+    "number": 453,
+    "file": "clips/0453.mp4",
+    "startFrame": 103369,
+    "endFrameExclusive": 103580,
+    "durationSeconds": 7.033
+  },
+  {
+    "number": 454,
+    "file": "clips/0454.mp4",
+    "startFrame": 103588,
+    "endFrameExclusive": 103691,
+    "durationSeconds": 3.433
+  },
+  {
+    "number": 455,
+    "file": "clips/0455.mp4",
+    "startFrame": 103699,
+    "endFrameExclusive": 103870,
+    "durationSeconds": 5.7
+  },
+  {
+    "number": 456,
+    "file": "clips/0456.mp4",
+    "startFrame": 103878,
+    "endFrameExclusive": 104081,
+    "durationSeconds": 6.767
+  },
+  {
+    "number": 457,
+    "file": "clips/0457.mp4",
+    "startFrame": 104089,
+    "endFrameExclusive": 104196,
+    "durationSeconds": 3.567
+  },
+  {
+    "number": 458,
+    "file": "clips/0458.mp4",
+    "startFrame": 104204,
+    "endFrameExclusive": 104438,
+    "durationSeconds": 7.8
+  },
+  {
+    "number": 459,
+    "file": "clips/0459.mp4",
+    "startFrame": 104446,
+    "endFrameExclusive": 104599,
+    "durationSeconds": 5.1
+  },
+  {
+    "number": 460,
+    "file": "clips/0460.mp4",
+    "startFrame": 104607,
+    "endFrameExclusive": 104730,
+    "durationSeconds": 4.1
+  },
+  {
+    "number": 461,
+    "file": "clips/0461.mp4",
+    "startFrame": 104739,
+    "endFrameExclusive": 104917,
+    "durationSeconds": 5.933
+  },
+  {
+    "number": 462,
+    "file": "clips/0462.mp4",
+    "startFrame": 104926,
+    "endFrameExclusive": 105091,
+    "durationSeconds": 5.5
+  },
+  {
+    "number": 463,
+    "file": "clips/0463.mp4",
+    "startFrame": 105099,
+    "endFrameExclusive": 105259,
+    "durationSeconds": 5.333
+  },
+  {
+    "number": 464,
+    "file": "clips/0464.mp4",
+    "startFrame": 105267,
+    "endFrameExclusive": 105505,
+    "durationSeconds": 7.933
+  },
+  {
+    "number": 465,
+    "file": "clips/0465.mp4",
+    "startFrame": 105513,
+    "endFrameExclusive": 105714,
+    "durationSeconds": 6.7
+  },
+  {
+    "number": 466,
+    "file": "clips/0466.mp4",
+    "startFrame": 105723,
+    "endFrameExclusive": 105844,
+    "durationSeconds": 4.033
+  },
+  {
+    "number": 467,
+    "file": "clips/0467.mp4",
+    "startFrame": 105852,
+    "endFrameExclusive": 106009,
+    "durationSeconds": 5.233
+  },
+  {
+    "number": 468,
+    "file": "clips/0468.mp4",
+    "startFrame": 106017,
+    "endFrameExclusive": 106193,
+    "durationSeconds": 5.867
+  },
+  {
+    "number": 469,
+    "file": "clips/0469.mp4",
+    "startFrame": 106201,
+    "endFrameExclusive": 106374,
+    "durationSeconds": 5.767
+  },
+  {
+    "number": 470,
+    "file": "clips/0470.mp4",
+    "startFrame": 106382,
+    "endFrameExclusive": 106697,
+    "durationSeconds": 10.5
+  },
+  {
+    "number": 471,
+    "file": "clips/0471.mp4",
+    "startFrame": 106705,
+    "endFrameExclusive": 106896,
+    "durationSeconds": 6.367
+  },
+  {
+    "number": 472,
+    "file": "clips/0472.mp4",
+    "startFrame": 106904,
+    "endFrameExclusive": 107117,
+    "durationSeconds": 7.1
+  },
+  {
+    "number": 473,
+    "file": "clips/0473.mp4",
+    "startFrame": 107125,
+    "endFrameExclusive": 107275,
+    "durationSeconds": 5.0
+  },
+  {
+    "number": 474,
+    "file": "clips/0474.mp4",
+    "startFrame": 107283,
+    "endFrameExclusive": 107507,
+    "durationSeconds": 7.467
+  },
+  {
+    "number": 475,
+    "file": "clips/0475.mp4",
+    "startFrame": 107516,
+    "endFrameExclusive": 107655,
+    "durationSeconds": 4.633
+  },
+  {
+    "number": 476,
+    "file": "clips/0476.mp4",
+    "startFrame": 107663,
+    "endFrameExclusive": 107813,
+    "durationSeconds": 5.0
+  },
+  {
+    "number": 477,
+    "file": "clips/0477.mp4",
+    "startFrame": 107821,
+    "endFrameExclusive": 107947,
+    "durationSeconds": 4.2
+  },
+  {
+    "number": 478,
+    "file": "clips/0478.mp4",
+    "startFrame": 107956,
+    "endFrameExclusive": 108153,
+    "durationSeconds": 6.567
+  },
+  {
+    "number": 479,
+    "file": "clips/0479.mp4",
+    "startFrame": 108162,
+    "endFrameExclusive": 108332,
+    "durationSeconds": 5.667
+  },
+  {
+    "number": 480,
+    "file": "clips/0480.mp4",
+    "startFrame": 108340,
+    "endFrameExclusive": 108604,
+    "durationSeconds": 8.8
+  },
+  {
+    "number": 481,
+    "file": "clips/0481.mp4",
+    "startFrame": 108612,
+    "endFrameExclusive": 108755,
+    "durationSeconds": 4.767
+  },
+  {
+    "number": 482,
+    "file": "clips/0482.mp4",
+    "startFrame": 108763,
+    "endFrameExclusive": 108873,
+    "durationSeconds": 3.667
+  },
+  {
+    "number": 483,
+    "file": "clips/0483.mp4",
+    "startFrame": 108881,
+    "endFrameExclusive": 109054,
+    "durationSeconds": 5.767
+  },
+  {
+    "number": 484,
+    "file": "clips/0484.mp4",
+    "startFrame": 109062,
+    "endFrameExclusive": 109224,
+    "durationSeconds": 5.4
+  },
+  {
+    "number": 485,
+    "file": "clips/0485.mp4",
+    "startFrame": 109232,
+    "endFrameExclusive": 109400,
+    "durationSeconds": 5.6
+  },
+  {
+    "number": 486,
+    "file": "clips/0486.mp4",
+    "startFrame": 109408,
+    "endFrameExclusive": 109575,
+    "durationSeconds": 5.567
+  },
+  {
+    "number": 487,
+    "file": "clips/0487.mp4",
+    "startFrame": 109583,
+    "endFrameExclusive": 109733,
+    "durationSeconds": 5.0
+  },
+  {
+    "number": 488,
+    "file": "clips/0488.mp4",
+    "startFrame": 109741,
+    "endFrameExclusive": 109857,
+    "durationSeconds": 3.867
+  },
+  {
+    "number": 489,
+    "file": "clips/0489.mp4",
+    "startFrame": 109865,
+    "endFrameExclusive": 109972,
+    "durationSeconds": 3.567
+  },
+  {
+    "number": 490,
+    "file": "clips/0490.mp4",
+    "startFrame": 109980,
+    "endFrameExclusive": 110191,
+    "durationSeconds": 7.033
+  },
+  {
+    "number": 491,
+    "file": "clips/0491.mp4",
+    "startFrame": 110199,
+    "endFrameExclusive": 110431,
+    "durationSeconds": 7.733
+  },
+  {
+    "number": 492,
+    "file": "clips/0492.mp4",
+    "startFrame": 110439,
+    "endFrameExclusive": 110626,
+    "durationSeconds": 6.233
+  },
+  {
+    "number": 493,
+    "file": "clips/0493.mp4",
+    "startFrame": 110634,
+    "endFrameExclusive": 110736,
+    "durationSeconds": 3.4
+  },
+  {
+    "number": 494,
+    "file": "clips/0494.mp4",
+    "startFrame": 110745,
+    "endFrameExclusive": 110983,
+    "durationSeconds": 7.933
+  },
+  {
+    "number": 495,
+    "file": "clips/0495.mp4",
+    "startFrame": 110992,
+    "endFrameExclusive": 111169,
+    "durationSeconds": 5.9
+  },
+  {
+    "number": 496,
+    "file": "clips/0496.mp4",
+    "startFrame": 111177,
+    "endFrameExclusive": 111348,
+    "durationSeconds": 5.7
+  },
+  {
+    "number": 497,
+    "file": "clips/0497.mp4",
+    "startFrame": 111356,
+    "endFrameExclusive": 111460,
+    "durationSeconds": 3.467
+  },
+  {
+    "number": 498,
+    "file": "clips/0498.mp4",
+    "startFrame": 111468,
+    "endFrameExclusive": 111565,
+    "durationSeconds": 3.233
+  },
+  {
+    "number": 499,
+    "file": "clips/0499.mp4",
+    "startFrame": 111573,
+    "endFrameExclusive": 111756,
+    "durationSeconds": 6.1
+  },
+  {
+    "number": 500,
+    "file": "clips/0500.mp4",
+    "startFrame": 111765,
+    "endFrameExclusive": 111997,
+    "durationSeconds": 7.733
+  },
+  {
+    "number": 501,
+    "file": "clips/0501.mp4",
+    "startFrame": 112006,
+    "endFrameExclusive": 112143,
+    "durationSeconds": 4.567
+  },
+  {
+    "number": 502,
+    "file": "clips/0502.mp4",
+    "startFrame": 112152,
+    "endFrameExclusive": 112369,
+    "durationSeconds": 7.233
+  },
+  {
+    "number": 503,
+    "file": "clips/0503.mp4",
+    "startFrame": 112377,
+    "endFrameExclusive": 112567,
+    "durationSeconds": 6.333
+  },
+  {
+    "number": 504,
+    "file": "clips/0504.mp4",
+    "startFrame": 112575,
+    "endFrameExclusive": 112740,
+    "durationSeconds": 5.5
+  },
+  {
+    "number": 505,
+    "file": "clips/0505.mp4",
+    "startFrame": 112749,
+    "endFrameExclusive": 112979,
+    "durationSeconds": 7.667
+  },
+  {
+    "number": 506,
+    "file": "clips/0506.mp4",
+    "startFrame": 112987,
+    "endFrameExclusive": 113172,
+    "durationSeconds": 6.167
+  },
+  {
+    "number": 507,
+    "file": "clips/0507.mp4",
+    "startFrame": 113180,
+    "endFrameExclusive": 113296,
+    "durationSeconds": 3.867
+  },
+  {
+    "number": 508,
+    "file": "clips/0508.mp4",
+    "startFrame": 113305,
+    "endFrameExclusive": 113566,
+    "durationSeconds": 8.7
+  },
+  {
+    "number": 509,
+    "file": "clips/0509.mp4",
+    "startFrame": 113574,
+    "endFrameExclusive": 113734,
+    "durationSeconds": 5.333
+  },
+  {
+    "number": 510,
+    "file": "clips/0510.mp4",
+    "startFrame": 113742,
+    "endFrameExclusive": 113897,
+    "durationSeconds": 5.167
+  },
+  {
+    "number": 511,
+    "file": "clips/0511.mp4",
+    "startFrame": 113905,
+    "endFrameExclusive": 114092,
+    "durationSeconds": 6.233
+  },
+  {
+    "number": 512,
+    "file": "clips/0512.mp4",
+    "startFrame": 114101,
+    "endFrameExclusive": 114304,
+    "durationSeconds": 6.767
+  },
+  {
+    "number": 513,
+    "file": "clips/0513.mp4",
+    "startFrame": 114313,
+    "endFrameExclusive": 114442,
+    "durationSeconds": 4.3
+  },
+  {
+    "number": 514,
+    "file": "clips/0514.mp4",
+    "startFrame": 114450,
+    "endFrameExclusive": 114622,
+    "durationSeconds": 5.733
+  },
+  {
+    "number": 515,
+    "file": "clips/0515.mp4",
+    "startFrame": 114630,
+    "endFrameExclusive": 114765,
+    "durationSeconds": 4.5
+  },
+  {
+    "number": 516,
+    "file": "clips/0516.mp4",
+    "startFrame": 114773,
+    "endFrameExclusive": 114995,
+    "durationSeconds": 7.4
+  },
+  {
+    "number": 517,
+    "file": "clips/0517.mp4",
+    "startFrame": 115003,
+    "endFrameExclusive": 115199,
+    "durationSeconds": 6.533
+  },
+  {
+    "number": 518,
+    "file": "clips/0518.mp4",
+    "startFrame": 115207,
+    "endFrameExclusive": 115352,
+    "durationSeconds": 4.833
+  },
+  {
+    "number": 519,
+    "file": "clips/0519.mp4",
+    "startFrame": 115360,
+    "endFrameExclusive": 115462,
+    "durationSeconds": 3.4
+  },
+  {
+    "number": 520,
+    "file": "clips/0520.mp4",
+    "startFrame": 115470,
+    "endFrameExclusive": 115883,
+    "durationSeconds": 13.767
+  },
+  {
+    "number": 521,
+    "file": "clips/0521.mp4",
+    "startFrame": 115891,
+    "endFrameExclusive": 116040,
+    "durationSeconds": 4.967
+  },
+  {
+    "number": 522,
+    "file": "clips/0522.mp4",
+    "startFrame": 116048,
+    "endFrameExclusive": 116254,
+    "durationSeconds": 6.867
+  },
+  {
+    "number": 523,
+    "file": "clips/0523.mp4",
+    "startFrame": 116263,
+    "endFrameExclusive": 116476,
+    "durationSeconds": 7.1
+  },
+  {
+    "number": 524,
+    "file": "clips/0524.mp4",
+    "startFrame": 116484,
+    "endFrameExclusive": 116742,
+    "durationSeconds": 8.6
+  },
+  {
+    "number": 525,
+    "file": "clips/0525.mp4",
+    "startFrame": 116751,
+    "endFrameExclusive": 116979,
+    "durationSeconds": 7.6
+  },
+  {
+    "number": 526,
+    "file": "clips/0526.mp4",
+    "startFrame": 116987,
+    "endFrameExclusive": 117097,
+    "durationSeconds": 3.667
+  },
+  {
+    "number": 527,
+    "file": "clips/0527.mp4",
+    "startFrame": 117105,
+    "endFrameExclusive": 117350,
+    "durationSeconds": 8.167
+  },
+  {
+    "number": 528,
+    "file": "clips/0528.mp4",
+    "startFrame": 117358,
+    "endFrameExclusive": 117621,
+    "durationSeconds": 8.767
+  },
+  {
+    "number": 529,
+    "file": "clips/0529.mp4",
+    "startFrame": 117629,
+    "endFrameExclusive": 117826,
+    "durationSeconds": 6.567
+  },
+  {
+    "number": 530,
+    "file": "clips/0530.mp4",
+    "startFrame": 117834,
+    "endFrameExclusive": 118008,
+    "durationSeconds": 5.8
+  },
+  {
+    "number": 531,
+    "file": "clips/0531.mp4",
+    "startFrame": 118016,
+    "endFrameExclusive": 118201,
+    "durationSeconds": 6.167
+  },
+  {
+    "number": 532,
+    "file": "clips/0532.mp4",
+    "startFrame": 118209,
+    "endFrameExclusive": 118383,
+    "durationSeconds": 5.8
+  },
+  {
+    "number": 533,
+    "file": "clips/0533.mp4",
+    "startFrame": 118391,
+    "endFrameExclusive": 118540,
+    "durationSeconds": 4.967
+  },
+  {
+    "number": 534,
+    "file": "clips/0534.mp4",
+    "startFrame": 118548,
+    "endFrameExclusive": 118805,
+    "durationSeconds": 8.567
+  },
+  {
+    "number": 535,
+    "file": "clips/0535.mp4",
+    "startFrame": 118813,
+    "endFrameExclusive": 119010,
+    "durationSeconds": 6.567
+  },
+  {
+    "number": 536,
+    "file": "clips/0536.mp4",
+    "startFrame": 119018,
+    "endFrameExclusive": 119187,
+    "durationSeconds": 5.633
+  },
+  {
+    "number": 537,
+    "file": "clips/0537.mp4",
+    "startFrame": 119196,
+    "endFrameExclusive": 119443,
+    "durationSeconds": 8.233
+  },
+  {
+    "number": 538,
+    "file": "clips/0538.mp4",
+    "startFrame": 119451,
+    "endFrameExclusive": 119688,
+    "durationSeconds": 7.9
+  },
+  {
+    "number": 539,
+    "file": "clips/0539.mp4",
+    "startFrame": 119697,
+    "endFrameExclusive": 119961,
+    "durationSeconds": 8.8
+  },
+  {
+    "number": 540,
+    "file": "clips/0540.mp4",
+    "startFrame": 119969,
+    "endFrameExclusive": 120185,
+    "durationSeconds": 7.2
+  },
+  {
+    "number": 541,
+    "file": "clips/0541.mp4",
+    "startFrame": 120193,
+    "endFrameExclusive": 120375,
+    "durationSeconds": 6.067
+  },
+  {
+    "number": 542,
+    "file": "clips/0542.mp4",
+    "startFrame": 120383,
+    "endFrameExclusive": 120541,
+    "durationSeconds": 5.267
+  },
+  {
+    "number": 543,
+    "file": "clips/0543.mp4",
+    "startFrame": 120549,
+    "endFrameExclusive": 120784,
+    "durationSeconds": 7.833
+  },
+  {
+    "number": 544,
+    "file": "clips/0544.mp4",
+    "startFrame": 120792,
+    "endFrameExclusive": 120975,
+    "durationSeconds": 6.1
+  },
+  {
+    "number": 545,
+    "file": "clips/0545.mp4",
+    "startFrame": 120983,
+    "endFrameExclusive": 121242,
+    "durationSeconds": 8.633
+  },
+  {
+    "number": 546,
+    "file": "clips/0546.mp4",
+    "startFrame": 121250,
+    "endFrameExclusive": 121447,
+    "durationSeconds": 6.567
+  },
+  {
+    "number": 547,
+    "file": "clips/0547.mp4",
+    "startFrame": 121455,
+    "endFrameExclusive": 121604,
+    "durationSeconds": 4.967
+  },
+  {
+    "number": 548,
+    "file": "clips/0548.mp4",
+    "startFrame": 121612,
+    "endFrameExclusive": 121833,
+    "durationSeconds": 7.367
+  },
+  {
+    "number": 549,
+    "file": "clips/0549.mp4",
+    "startFrame": 121841,
+    "endFrameExclusive": 122047,
+    "durationSeconds": 6.867
+  },
+  {
+    "number": 550,
+    "file": "clips/0550.mp4",
+    "startFrame": 122055,
+    "endFrameExclusive": 122280,
+    "durationSeconds": 7.5
+  },
+  {
+    "number": 551,
+    "file": "clips/0551.mp4",
+    "startFrame": 122288,
+    "endFrameExclusive": 122543,
+    "durationSeconds": 8.5
+  },
+  {
+    "number": 552,
+    "file": "clips/0552.mp4",
+    "startFrame": 122552,
+    "endFrameExclusive": 122760,
+    "durationSeconds": 6.933
+  },
+  {
+    "number": 553,
+    "file": "clips/0553.mp4",
+    "startFrame": 122769,
+    "endFrameExclusive": 122952,
+    "durationSeconds": 6.1
+  },
+  {
+    "number": 554,
+    "file": "clips/0554.mp4",
+    "startFrame": 122960,
+    "endFrameExclusive": 123110,
+    "durationSeconds": 5.0
+  },
+  {
+    "number": 555,
+    "file": "clips/0555.mp4",
+    "startFrame": 123119,
+    "endFrameExclusive": 123286,
+    "durationSeconds": 5.567
+  },
+  {
+    "number": 556,
+    "file": "clips/0556.mp4",
+    "startFrame": 123295,
+    "endFrameExclusive": 123514,
+    "durationSeconds": 7.3
+  },
+  {
+    "number": 557,
+    "file": "clips/0557.mp4",
+    "startFrame": 123522,
+    "endFrameExclusive": 123713,
+    "durationSeconds": 6.367
+  },
+  {
+    "number": 558,
+    "file": "clips/0558.mp4",
+    "startFrame": 123721,
+    "endFrameExclusive": 123876,
+    "durationSeconds": 5.167
+  },
+  {
+    "number": 559,
+    "file": "clips/0559.mp4",
+    "startFrame": 123884,
+    "endFrameExclusive": 124061,
+    "durationSeconds": 5.9
+  },
+  {
+    "number": 560,
+    "file": "clips/0560.mp4",
+    "startFrame": 124069,
+    "endFrameExclusive": 124272,
+    "durationSeconds": 6.767
+  },
+  {
+    "number": 561,
+    "file": "clips/0561.mp4",
+    "startFrame": 124280,
+    "endFrameExclusive": 124401,
+    "durationSeconds": 4.033
+  },
+  {
+    "number": 562,
+    "file": "clips/0562.mp4",
+    "startFrame": 124409,
+    "endFrameExclusive": 124577,
+    "durationSeconds": 5.6
+  },
+  {
+    "number": 563,
+    "file": "clips/0563.mp4",
+    "startFrame": 124586,
+    "endFrameExclusive": 124763,
+    "durationSeconds": 5.9
+  },
+  {
+    "number": 564,
+    "file": "clips/0564.mp4",
+    "startFrame": 124771,
+    "endFrameExclusive": 124870,
+    "durationSeconds": 3.3
+  },
+  {
+    "number": 565,
+    "file": "clips/0565.mp4",
+    "startFrame": 124878,
+    "endFrameExclusive": 125030,
+    "durationSeconds": 5.067
+  },
+  {
+    "number": 566,
+    "file": "clips/0566.mp4",
+    "startFrame": 125039,
+    "endFrameExclusive": 125137,
+    "durationSeconds": 3.267
+  },
+  {
+    "number": 567,
+    "file": "clips/0567.mp4",
+    "startFrame": 125145,
+    "endFrameExclusive": 125296,
+    "durationSeconds": 5.033
+  },
+  {
+    "number": 568,
+    "file": "clips/0568.mp4",
+    "startFrame": 125305,
+    "endFrameExclusive": 125543,
+    "durationSeconds": 7.933
+  },
+  {
+    "number": 569,
+    "file": "clips/0569.mp4",
+    "startFrame": 125552,
+    "endFrameExclusive": 125650,
+    "durationSeconds": 3.267
+  },
+  {
+    "number": 570,
+    "file": "clips/0570.mp4",
+    "startFrame": 125658,
+    "endFrameExclusive": 125832,
+    "durationSeconds": 5.8
+  },
+  {
+    "number": 571,
+    "file": "clips/0571.mp4",
+    "startFrame": 125840,
+    "endFrameExclusive": 126024,
+    "durationSeconds": 6.133
+  },
+  {
+    "number": 572,
+    "file": "clips/0572.mp4",
+    "startFrame": 126032,
+    "endFrameExclusive": 126213,
+    "durationSeconds": 6.033
+  },
+  {
+    "number": 573,
+    "file": "clips/0573.mp4",
+    "startFrame": 126222,
+    "endFrameExclusive": 126351,
+    "durationSeconds": 4.3
+  },
+  {
+    "number": 574,
+    "file": "clips/0574.mp4",
+    "startFrame": 126359,
+    "endFrameExclusive": 126519,
+    "durationSeconds": 5.333
+  },
+  {
+    "number": 575,
+    "file": "clips/0575.mp4",
+    "startFrame": 126527,
+    "endFrameExclusive": 126736,
+    "durationSeconds": 6.967
+  },
+  {
+    "number": 576,
+    "file": "clips/0576.mp4",
+    "startFrame": 126744,
+    "endFrameExclusive": 126953,
+    "durationSeconds": 6.967
+  },
+  {
+    "number": 577,
+    "file": "clips/0577.mp4",
+    "startFrame": 126961,
+    "endFrameExclusive": 127136,
+    "durationSeconds": 5.833
+  },
+  {
+    "number": 578,
+    "file": "clips/0578.mp4",
+    "startFrame": 127144,
+    "endFrameExclusive": 127255,
+    "durationSeconds": 3.7
+  },
+  {
+    "number": 579,
+    "file": "clips/0579.mp4",
+    "startFrame": 127263,
+    "endFrameExclusive": 127392,
+    "durationSeconds": 4.3
+  },
+  {
+    "number": 580,
+    "file": "clips/0580.mp4",
+    "startFrame": 127400,
+    "endFrameExclusive": 127612,
+    "durationSeconds": 7.067
+  },
+  {
+    "number": 581,
+    "file": "clips/0581.mp4",
+    "startFrame": 127620,
+    "endFrameExclusive": 127780,
+    "durationSeconds": 5.333
+  },
+  {
+    "number": 582,
+    "file": "clips/0582.mp4",
+    "startFrame": 127788,
+    "endFrameExclusive": 127981,
+    "durationSeconds": 6.433
+  },
+  {
+    "number": 583,
+    "file": "clips/0583.mp4",
+    "startFrame": 127990,
+    "endFrameExclusive": 128171,
+    "durationSeconds": 6.033
+  },
+  {
+    "number": 584,
+    "file": "clips/0584.mp4",
+    "startFrame": 128179,
+    "endFrameExclusive": 128427,
+    "durationSeconds": 8.267
+  },
+  {
+    "number": 585,
+    "file": "clips/0585.mp4",
+    "startFrame": 128435,
+    "endFrameExclusive": 128648,
+    "durationSeconds": 7.1
+  },
+  {
+    "number": 586,
+    "file": "clips/0586.mp4",
+    "startFrame": 128656,
+    "endFrameExclusive": 128818,
+    "durationSeconds": 5.4
+  },
+  {
+    "number": 587,
+    "file": "clips/0587.mp4",
+    "startFrame": 128826,
+    "endFrameExclusive": 129018,
+    "durationSeconds": 6.4
+  },
+  {
+    "number": 588,
+    "file": "clips/0588.mp4",
+    "startFrame": 129026,
+    "endFrameExclusive": 129213,
+    "durationSeconds": 6.233
+  },
+  {
+    "number": 589,
+    "file": "clips/0589.mp4",
+    "startFrame": 129222,
+    "endFrameExclusive": 129520,
+    "durationSeconds": 9.933
+  },
+  {
+    "number": 590,
+    "file": "clips/0590.mp4",
+    "startFrame": 129528,
+    "endFrameExclusive": 129779,
+    "durationSeconds": 8.367
+  },
+  {
+    "number": 591,
+    "file": "clips/0591.mp4",
+    "startFrame": 129787,
+    "endFrameExclusive": 129942,
+    "durationSeconds": 5.167
+  },
+  {
+    "number": 592,
+    "file": "clips/0592.mp4",
+    "startFrame": 129950,
+    "endFrameExclusive": 130183,
+    "durationSeconds": 7.767
+  },
+  {
+    "number": 593,
+    "file": "clips/0593.mp4",
+    "startFrame": 130191,
+    "endFrameExclusive": 130380,
+    "durationSeconds": 6.3
+  },
+  {
+    "number": 594,
+    "file": "clips/0594.mp4",
+    "startFrame": 130388,
+    "endFrameExclusive": 130541,
+    "durationSeconds": 5.1
+  },
+  {
+    "number": 595,
+    "file": "clips/0595.mp4",
+    "startFrame": 130550,
+    "endFrameExclusive": 130721,
+    "durationSeconds": 5.7
+  },
+  {
+    "number": 596,
+    "file": "clips/0596.mp4",
+    "startFrame": 130729,
+    "endFrameExclusive": 131009,
+    "durationSeconds": 9.333
+  },
+  {
+    "number": 597,
+    "file": "clips/0597.mp4",
+    "startFrame": 131017,
+    "endFrameExclusive": 131220,
+    "durationSeconds": 6.767
+  },
+  {
+    "number": 598,
+    "file": "clips/0598.mp4",
+    "startFrame": 131228,
+    "endFrameExclusive": 131505,
+    "durationSeconds": 9.233
+  },
+  {
+    "number": 599,
+    "file": "clips/0599.mp4",
+    "startFrame": 131513,
+    "endFrameExclusive": 131811,
+    "durationSeconds": 9.933
+  },
+  {
+    "number": 600,
+    "file": "clips/0600.mp4",
+    "startFrame": 131819,
+    "endFrameExclusive": 132145,
+    "durationSeconds": 10.867
+  },
+  {
+    "number": 601,
+    "file": "clips/0601.mp4",
+    "startFrame": 132153,
+    "endFrameExclusive": 132307,
+    "durationSeconds": 5.133
+  },
+  {
+    "number": 602,
+    "file": "clips/0602.mp4",
+    "startFrame": 132315,
+    "endFrameExclusive": 132469,
+    "durationSeconds": 5.133
+  },
+  {
+    "number": 603,
+    "file": "clips/0603.mp4",
+    "startFrame": 132477,
+    "endFrameExclusive": 132680,
+    "durationSeconds": 6.767
+  },
+  {
+    "number": 604,
+    "file": "clips/0604.mp4",
+    "startFrame": 132688,
+    "endFrameExclusive": 132812,
+    "durationSeconds": 4.133
+  },
+  {
+    "number": 605,
+    "file": "clips/0605.mp4",
+    "startFrame": 132820,
+    "endFrameExclusive": 133063,
+    "durationSeconds": 8.1
+  },
+  {
+    "number": 606,
+    "file": "clips/0606.mp4",
+    "startFrame": 133071,
+    "endFrameExclusive": 133248,
+    "durationSeconds": 5.9
+  },
+  {
+    "number": 607,
+    "file": "clips/0607.mp4",
+    "startFrame": 133256,
+    "endFrameExclusive": 133382,
+    "durationSeconds": 4.2
+  },
+  {
+    "number": 608,
+    "file": "clips/0608.mp4",
+    "startFrame": 133390,
+    "endFrameExclusive": 133595,
+    "durationSeconds": 6.833
+  },
+  {
+    "number": 609,
+    "file": "clips/0609.mp4",
+    "startFrame": 133604,
+    "endFrameExclusive": 133796,
+    "durationSeconds": 6.4
+  },
+  {
+    "number": 610,
+    "file": "clips/0610.mp4",
+    "startFrame": 133804,
+    "endFrameExclusive": 133924,
+    "durationSeconds": 4.0
+  },
+  {
+    "number": 611,
+    "file": "clips/0611.mp4",
+    "startFrame": 133932,
+    "endFrameExclusive": 134183,
+    "durationSeconds": 8.367
+  },
+  {
+    "number": 612,
+    "file": "clips/0612.mp4",
+    "startFrame": 134191,
+    "endFrameExclusive": 134402,
+    "durationSeconds": 7.033
+  },
+  {
+    "number": 613,
+    "file": "clips/0613.mp4",
+    "startFrame": 134410,
+    "endFrameExclusive": 134595,
+    "durationSeconds": 6.167
+  },
+  {
+    "number": 614,
+    "file": "clips/0614.mp4",
+    "startFrame": 134603,
+    "endFrameExclusive": 134830,
+    "durationSeconds": 7.567
+  },
+  {
+    "number": 615,
+    "file": "clips/0615.mp4",
+    "startFrame": 134838,
+    "endFrameExclusive": 134962,
+    "durationSeconds": 4.133
+  },
+  {
+    "number": 616,
+    "file": "clips/0616.mp4",
+    "startFrame": 134970,
+    "endFrameExclusive": 135165,
+    "durationSeconds": 6.5
+  },
+  {
+    "number": 617,
+    "file": "clips/0617.mp4",
+    "startFrame": 135174,
+    "endFrameExclusive": 135352,
+    "durationSeconds": 5.933
+  },
+  {
+    "number": 618,
+    "file": "clips/0618.mp4",
+    "startFrame": 135361,
+    "endFrameExclusive": 135639,
+    "durationSeconds": 9.267
+  },
+  {
+    "number": 619,
+    "file": "clips/0619.mp4",
+    "startFrame": 135647,
+    "endFrameExclusive": 135807,
+    "durationSeconds": 5.333
+  },
+  {
+    "number": 620,
+    "file": "clips/0620.mp4",
+    "startFrame": 135815,
+    "endFrameExclusive": 136056,
+    "durationSeconds": 8.033
+  },
+  {
+    "number": 621,
+    "file": "clips/0621.mp4",
+    "startFrame": 136064,
+    "endFrameExclusive": 136273,
+    "durationSeconds": 6.967
+  },
+  {
+    "number": 622,
+    "file": "clips/0622.mp4",
+    "startFrame": 136281,
+    "endFrameExclusive": 136418,
+    "durationSeconds": 4.567
+  },
+  {
+    "number": 623,
+    "file": "clips/0623.mp4",
+    "startFrame": 136426,
+    "endFrameExclusive": 136616,
+    "durationSeconds": 6.333
+  },
+  {
+    "number": 624,
+    "file": "clips/0624.mp4",
+    "startFrame": 136624,
+    "endFrameExclusive": 136791,
+    "durationSeconds": 5.567
+  },
+  {
+    "number": 625,
+    "file": "clips/0625.mp4",
+    "startFrame": 136799,
+    "endFrameExclusive": 136972,
+    "durationSeconds": 5.767
+  },
+  {
+    "number": 626,
+    "file": "clips/0626.mp4",
+    "startFrame": 136980,
+    "endFrameExclusive": 137183,
+    "durationSeconds": 6.767
+  },
+  {
+    "number": 627,
+    "file": "clips/0627.mp4",
+    "startFrame": 137191,
+    "endFrameExclusive": 137328,
+    "durationSeconds": 4.567
+  },
+  {
+    "number": 628,
+    "file": "clips/0628.mp4",
+    "startFrame": 137336,
+    "endFrameExclusive": 137470,
+    "durationSeconds": 4.467
+  },
+  {
+    "number": 629,
+    "file": "clips/0629.mp4",
+    "startFrame": 137478,
+    "endFrameExclusive": 137678,
+    "durationSeconds": 6.667
+  },
+  {
+    "number": 630,
+    "file": "clips/0630.mp4",
+    "startFrame": 137686,
+    "endFrameExclusive": 137859,
+    "durationSeconds": 5.767
+  },
+  {
+    "number": 631,
+    "file": "clips/0631.mp4",
+    "startFrame": 137867,
+    "endFrameExclusive": 138074,
+    "durationSeconds": 6.9
+  },
+  {
+    "number": 632,
+    "file": "clips/0632.mp4",
+    "startFrame": 138083,
+    "endFrameExclusive": 138219,
+    "durationSeconds": 4.533
+  },
+  {
+    "number": 633,
+    "file": "clips/0633.mp4",
+    "startFrame": 138228,
+    "endFrameExclusive": 138416,
+    "durationSeconds": 6.267
+  },
+  {
+    "number": 634,
+    "file": "clips/0634.mp4",
+    "startFrame": 138424,
+    "endFrameExclusive": 138671,
+    "durationSeconds": 8.233
+  },
+  {
+    "number": 635,
+    "file": "clips/0635.mp4",
+    "startFrame": 138679,
+    "endFrameExclusive": 138859,
+    "durationSeconds": 6.0
+  },
+  {
+    "number": 636,
+    "file": "clips/0636.mp4",
+    "startFrame": 138868,
+    "endFrameExclusive": 139037,
+    "durationSeconds": 5.633
+  },
+  {
+    "number": 637,
+    "file": "clips/0637.mp4",
+    "startFrame": 139045,
+    "endFrameExclusive": 139314,
+    "durationSeconds": 8.967
+  },
+  {
+    "number": 638,
+    "file": "clips/0638.mp4",
+    "startFrame": 139322,
+    "endFrameExclusive": 139515,
+    "durationSeconds": 6.433
+  },
+  {
+    "number": 639,
+    "file": "clips/0639.mp4",
+    "startFrame": 139523,
+    "endFrameExclusive": 139715,
+    "durationSeconds": 6.4
+  },
+  {
+    "number": 640,
+    "file": "clips/0640.mp4",
+    "startFrame": 139723,
+    "endFrameExclusive": 139953,
+    "durationSeconds": 7.667
+  },
+  {
+    "number": 641,
+    "file": "clips/0641.mp4",
+    "startFrame": 139961,
+    "endFrameExclusive": 140096,
+    "durationSeconds": 4.5
+  },
+  {
+    "number": 642,
+    "file": "clips/0642.mp4",
+    "startFrame": 140105,
+    "endFrameExclusive": 140270,
+    "durationSeconds": 5.5
+  },
+  {
+    "number": 643,
+    "file": "clips/0643.mp4",
+    "startFrame": 140278,
+    "endFrameExclusive": 140436,
+    "durationSeconds": 5.267
+  },
+  {
+    "number": 644,
+    "file": "clips/0644.mp4",
+    "startFrame": 140444,
+    "endFrameExclusive": 140607,
+    "durationSeconds": 5.433
+  },
+  {
+    "number": 645,
+    "file": "clips/0645.mp4",
+    "startFrame": 140615,
+    "endFrameExclusive": 140763,
+    "durationSeconds": 4.933
+  },
+  {
+    "number": 646,
+    "file": "clips/0646.mp4",
+    "startFrame": 140771,
+    "endFrameExclusive": 140970,
+    "durationSeconds": 6.633
+  },
+  {
+    "number": 647,
+    "file": "clips/0647.mp4",
+    "startFrame": 140978,
+    "endFrameExclusive": 141173,
+    "durationSeconds": 6.5
+  },
+  {
+    "number": 648,
+    "file": "clips/0648.mp4",
+    "startFrame": 141181,
+    "endFrameExclusive": 141362,
+    "durationSeconds": 6.033
+  },
+  {
+    "number": 649,
+    "file": "clips/0649.mp4",
+    "startFrame": 141370,
+    "endFrameExclusive": 141607,
+    "durationSeconds": 7.9
+  },
+  {
+    "number": 650,
+    "file": "clips/0650.mp4",
+    "startFrame": 141615,
+    "endFrameExclusive": 141820,
+    "durationSeconds": 6.833
+  },
+  {
+    "number": 651,
+    "file": "clips/0651.mp4",
+    "startFrame": 141828,
+    "endFrameExclusive": 141943,
+    "durationSeconds": 3.833
+  },
+  {
+    "number": 652,
+    "file": "clips/0652.mp4",
+    "startFrame": 141952,
+    "endFrameExclusive": 142130,
+    "durationSeconds": 5.933
+  },
+  {
+    "number": 653,
+    "file": "clips/0653.mp4",
+    "startFrame": 142139,
+    "endFrameExclusive": 142285,
+    "durationSeconds": 4.867
+  },
+  {
+    "number": 654,
+    "file": "clips/0654.mp4",
+    "startFrame": 142293,
+    "endFrameExclusive": 142491,
+    "durationSeconds": 6.6
+  },
+  {
+    "number": 655,
+    "file": "clips/0655.mp4",
+    "startFrame": 142499,
+    "endFrameExclusive": 142585,
+    "durationSeconds": 2.867
+  },
+  {
+    "number": 656,
+    "file": "clips/0656.mp4",
+    "startFrame": 142593,
+    "endFrameExclusive": 142794,
+    "durationSeconds": 6.7
+  },
+  {
+    "number": 657,
+    "file": "clips/0657.mp4",
+    "startFrame": 142803,
+    "endFrameExclusive": 143048,
+    "durationSeconds": 8.167
+  },
+  {
+    "number": 658,
+    "file": "clips/0658.mp4",
+    "startFrame": 143057,
+    "endFrameExclusive": 143332,
+    "durationSeconds": 9.167
+  },
+  {
+    "number": 659,
+    "file": "clips/0659.mp4",
+    "startFrame": 143341,
+    "endFrameExclusive": 143560,
+    "durationSeconds": 7.3
+  },
+  {
+    "number": 660,
+    "file": "clips/0660.mp4",
+    "startFrame": 143568,
+    "endFrameExclusive": 143790,
+    "durationSeconds": 7.4
+  },
+  {
+    "number": 661,
+    "file": "clips/0661.mp4",
+    "startFrame": 143799,
+    "endFrameExclusive": 143959,
+    "durationSeconds": 5.333
+  },
+  {
+    "number": 662,
+    "file": "clips/0662.mp4",
+    "startFrame": 143968,
+    "endFrameExclusive": 144144,
+    "durationSeconds": 5.867
+  },
+  {
+    "number": 663,
+    "file": "clips/0663.mp4",
+    "startFrame": 144152,
+    "endFrameExclusive": 144361,
+    "durationSeconds": 6.967
+  },
+  {
+    "number": 664,
+    "file": "clips/0664.mp4",
+    "startFrame": 144369,
+    "endFrameExclusive": 144490,
+    "durationSeconds": 4.033
+  },
+  {
+    "number": 665,
+    "file": "clips/0665.mp4",
+    "startFrame": 144498,
+    "endFrameExclusive": 144668,
+    "durationSeconds": 5.667
+  },
+  {
+    "number": 666,
+    "file": "clips/0666.mp4",
+    "startFrame": 144676,
+    "endFrameExclusive": 144838,
+    "durationSeconds": 5.4
+  },
+  {
+    "number": 667,
+    "file": "clips/0667.mp4",
+    "startFrame": 144846,
+    "endFrameExclusive": 144995,
+    "durationSeconds": 4.967
+  },
+  {
+    "number": 668,
+    "file": "clips/0668.mp4",
+    "startFrame": 145003,
+    "endFrameExclusive": 145169,
+    "durationSeconds": 5.533
+  },
+  {
+    "number": 669,
+    "file": "clips/0669.mp4",
+    "startFrame": 145177,
+    "endFrameExclusive": 145334,
+    "durationSeconds": 5.233
+  },
+  {
+    "number": 670,
+    "file": "clips/0670.mp4",
+    "startFrame": 145342,
+    "endFrameExclusive": 145449,
+    "durationSeconds": 3.567
+  },
+  {
+    "number": 671,
+    "file": "clips/0671.mp4",
+    "startFrame": 145457,
+    "endFrameExclusive": 145623,
+    "durationSeconds": 5.533
+  },
+  {
+    "number": 672,
+    "file": "clips/0672.mp4",
+    "startFrame": 145631,
+    "endFrameExclusive": 145791,
+    "durationSeconds": 5.333
+  },
+  {
+    "number": 673,
+    "file": "clips/0673.mp4",
+    "startFrame": 145799,
+    "endFrameExclusive": 145923,
+    "durationSeconds": 4.133
+  },
+  {
+    "number": 674,
+    "file": "clips/0674.mp4",
+    "startFrame": 145931,
+    "endFrameExclusive": 146137,
+    "durationSeconds": 6.867
+  },
+  {
+    "number": 675,
+    "file": "clips/0675.mp4",
+    "startFrame": 146145,
+    "endFrameExclusive": 146253,
+    "durationSeconds": 3.6
+  },
+  {
+    "number": 676,
+    "file": "clips/0676.mp4",
+    "startFrame": 146261,
+    "endFrameExclusive": 146483,
+    "durationSeconds": 7.4
+  },
+  {
+    "number": 677,
+    "file": "clips/0677.mp4",
+    "startFrame": 146492,
+    "endFrameExclusive": 146675,
+    "durationSeconds": 6.1
+  },
+  {
+    "number": 678,
+    "file": "clips/0678.mp4",
+    "startFrame": 146683,
+    "endFrameExclusive": 146838,
+    "durationSeconds": 5.167
+  },
+  {
+    "number": 679,
+    "file": "clips/0679.mp4",
+    "startFrame": 146847,
+    "endFrameExclusive": 147011,
+    "durationSeconds": 5.467
+  },
+  {
+    "number": 680,
+    "file": "clips/0680.mp4",
+    "startFrame": 147019,
+    "endFrameExclusive": 147163,
+    "durationSeconds": 4.8
+  },
+  {
+    "number": 681,
+    "file": "clips/0681.mp4",
+    "startFrame": 147171,
+    "endFrameExclusive": 147381,
+    "durationSeconds": 7.0
+  },
+  {
+    "number": 682,
+    "file": "clips/0682.mp4",
+    "startFrame": 147389,
+    "endFrameExclusive": 147530,
+    "durationSeconds": 4.7
+  },
+  {
+    "number": 683,
+    "file": "clips/0683.mp4",
+    "startFrame": 147538,
+    "endFrameExclusive": 147713,
+    "durationSeconds": 5.833
+  },
+  {
+    "number": 684,
+    "file": "clips/0684.mp4",
+    "startFrame": 147721,
+    "endFrameExclusive": 147930,
+    "durationSeconds": 6.967
+  },
+  {
+    "number": 685,
+    "file": "clips/0685.mp4",
+    "startFrame": 147938,
+    "endFrameExclusive": 148094,
+    "durationSeconds": 5.2
+  },
+  {
+    "number": 686,
+    "file": "clips/0686.mp4",
+    "startFrame": 148103,
+    "endFrameExclusive": 148280,
+    "durationSeconds": 5.9
+  },
+  {
+    "number": 687,
+    "file": "clips/0687.mp4",
+    "startFrame": 148288,
+    "endFrameExclusive": 148489,
+    "durationSeconds": 6.7
+  },
+  {
+    "number": 688,
+    "file": "clips/0688.mp4",
+    "startFrame": 148497,
+    "endFrameExclusive": 148637,
+    "durationSeconds": 4.667
+  },
+  {
+    "number": 689,
+    "file": "clips/0689.mp4",
+    "startFrame": 148646,
+    "endFrameExclusive": 148861,
+    "durationSeconds": 7.167
+  },
+  {
+    "number": 690,
+    "file": "clips/0690.mp4",
+    "startFrame": 148870,
+    "endFrameExclusive": 149118,
+    "durationSeconds": 8.267
+  },
+  {
+    "number": 691,
+    "file": "clips/0691.mp4",
+    "startFrame": 149126,
+    "endFrameExclusive": 149310,
+    "durationSeconds": 6.133
+  },
+  {
+    "number": 692,
+    "file": "clips/0692.mp4",
+    "startFrame": 149318,
+    "endFrameExclusive": 149436,
+    "durationSeconds": 3.933
+  },
+  {
+    "number": 693,
+    "file": "clips/0693.mp4",
+    "startFrame": 149444,
+    "endFrameExclusive": 149710,
+    "durationSeconds": 8.867
+  },
+  {
+    "number": 694,
+    "file": "clips/0694.mp4",
+    "startFrame": 149718,
+    "endFrameExclusive": 149880,
+    "durationSeconds": 5.4
+  },
+  {
+    "number": 695,
+    "file": "clips/0695.mp4",
+    "startFrame": 149888,
+    "endFrameExclusive": 150046,
+    "durationSeconds": 5.267
+  },
+  {
+    "number": 696,
+    "file": "clips/0696.mp4",
+    "startFrame": 150054,
+    "endFrameExclusive": 150170,
+    "durationSeconds": 3.867
+  },
+  {
+    "number": 697,
+    "file": "clips/0697.mp4",
+    "startFrame": 150178,
+    "endFrameExclusive": 150366,
+    "durationSeconds": 6.267
+  },
+  {
+    "number": 698,
+    "file": "clips/0698.mp4",
+    "startFrame": 150374,
+    "endFrameExclusive": 150598,
+    "durationSeconds": 7.467
+  },
+  {
+    "number": 699,
+    "file": "clips/0699.mp4",
+    "startFrame": 150606,
+    "endFrameExclusive": 150917,
+    "durationSeconds": 10.367
+  },
+  {
+    "number": 700,
+    "file": "clips/0700.mp4",
+    "startFrame": 150925,
+    "endFrameExclusive": 151044,
+    "durationSeconds": 3.967
+  },
+  {
+    "number": 701,
+    "file": "clips/0701.mp4",
+    "startFrame": 151052,
+    "endFrameExclusive": 151293,
+    "durationSeconds": 8.033
+  },
+  {
+    "number": 702,
+    "file": "clips/0702.mp4",
+    "startFrame": 151301,
+    "endFrameExclusive": 151410,
+    "durationSeconds": 3.633
+  },
+  {
+    "number": 703,
+    "file": "clips/0703.mp4",
+    "startFrame": 151418,
+    "endFrameExclusive": 151561,
+    "durationSeconds": 4.767
+  },
+  {
+    "number": 704,
+    "file": "clips/0704.mp4",
+    "startFrame": 151569,
+    "endFrameExclusive": 151751,
+    "durationSeconds": 6.067
+  },
+  {
+    "number": 705,
+    "file": "clips/0705.mp4",
+    "startFrame": 151759,
+    "endFrameExclusive": 151956,
+    "durationSeconds": 6.567
+  },
+  {
+    "number": 706,
+    "file": "clips/0706.mp4",
+    "startFrame": 151964,
+    "endFrameExclusive": 152130,
+    "durationSeconds": 5.533
+  },
+  {
+    "number": 707,
+    "file": "clips/0707.mp4",
+    "startFrame": 152138,
+    "endFrameExclusive": 152266,
+    "durationSeconds": 4.267
+  },
+  {
+    "number": 708,
+    "file": "clips/0708.mp4",
+    "startFrame": 152275,
+    "endFrameExclusive": 152488,
+    "durationSeconds": 7.1
+  },
+  {
+    "number": 709,
+    "file": "clips/0709.mp4",
+    "startFrame": 152496,
+    "endFrameExclusive": 152653,
+    "durationSeconds": 5.233
+  },
+  {
+    "number": 710,
+    "file": "clips/0710.mp4",
+    "startFrame": 152661,
+    "endFrameExclusive": 152825,
+    "durationSeconds": 5.467
+  },
+  {
+    "number": 711,
+    "file": "clips/0711.mp4",
+    "startFrame": 152833,
+    "endFrameExclusive": 152993,
+    "durationSeconds": 5.333
+  },
+  {
+    "number": 712,
+    "file": "clips/0712.mp4",
+    "startFrame": 153001,
+    "endFrameExclusive": 153265,
+    "durationSeconds": 8.8
+  },
+  {
+    "number": 713,
+    "file": "clips/0713.mp4",
+    "startFrame": 153273,
+    "endFrameExclusive": 153499,
+    "durationSeconds": 7.533
+  },
+  {
+    "number": 714,
+    "file": "clips/0714.mp4",
+    "startFrame": 153507,
+    "endFrameExclusive": 153610,
+    "durationSeconds": 3.433
+  },
+  {
+    "number": 715,
+    "file": "clips/0715.mp4",
+    "startFrame": 153618,
+    "endFrameExclusive": 153833,
+    "durationSeconds": 7.167
+  },
+  {
+    "number": 716,
+    "file": "clips/0716.mp4",
+    "startFrame": 153841,
+    "endFrameExclusive": 153952,
+    "durationSeconds": 3.7
+  },
+  {
+    "number": 717,
+    "file": "clips/0717.mp4",
+    "startFrame": 153960,
+    "endFrameExclusive": 154182,
+    "durationSeconds": 7.4
+  },
+  {
+    "number": 718,
+    "file": "clips/0718.mp4",
+    "startFrame": 154190,
+    "endFrameExclusive": 154358,
+    "durationSeconds": 5.6
+  },
+  {
+    "number": 719,
+    "file": "clips/0719.mp4",
+    "startFrame": 154366,
+    "endFrameExclusive": 154595,
+    "durationSeconds": 7.633
+  },
+  {
+    "number": 720,
+    "file": "clips/0720.mp4",
+    "startFrame": 154604,
+    "endFrameExclusive": 154796,
+    "durationSeconds": 6.4
+  },
+  {
+    "number": 721,
+    "file": "clips/0721.mp4",
+    "startFrame": 154804,
+    "endFrameExclusive": 154925,
+    "durationSeconds": 4.033
+  },
+  {
+    "number": 722,
+    "file": "clips/0722.mp4",
+    "startFrame": 154933,
+    "endFrameExclusive": 155047,
+    "durationSeconds": 3.8
+  },
+  {
+    "number": 723,
+    "file": "clips/0723.mp4",
+    "startFrame": 155056,
+    "endFrameExclusive": 155434,
+    "durationSeconds": 12.6
+  },
+  {
+    "number": 724,
+    "file": "clips/0724.mp4",
+    "startFrame": 155443,
+    "endFrameExclusive": 155563,
+    "durationSeconds": 4.0
+  },
+  {
+    "number": 725,
+    "file": "clips/0725.mp4",
+    "startFrame": 155571,
+    "endFrameExclusive": 155739,
+    "durationSeconds": 5.6
+  },
+  {
+    "number": 726,
+    "file": "clips/0726.mp4",
+    "startFrame": 155747,
+    "endFrameExclusive": 155872,
+    "durationSeconds": 4.167
+  },
+  {
+    "number": 727,
+    "file": "clips/0727.mp4",
+    "startFrame": 155880,
+    "endFrameExclusive": 155994,
+    "durationSeconds": 3.8
+  },
+  {
+    "number": 728,
+    "file": "clips/0728.mp4",
+    "startFrame": 156002,
+    "endFrameExclusive": 156187,
+    "durationSeconds": 6.167
+  },
+  {
+    "number": 729,
+    "file": "clips/0729.mp4",
+    "startFrame": 156195,
+    "endFrameExclusive": 156374,
+    "durationSeconds": 5.967
+  },
+  {
+    "number": 730,
+    "file": "clips/0730.mp4",
+    "startFrame": 156382,
+    "endFrameExclusive": 156545,
+    "durationSeconds": 5.433
+  },
+  {
+    "number": 731,
+    "file": "clips/0731.mp4",
+    "startFrame": 156554,
+    "endFrameExclusive": 156676,
+    "durationSeconds": 4.067
+  },
+  {
+    "number": 732,
+    "file": "clips/0732.mp4",
+    "startFrame": 156684,
+    "endFrameExclusive": 156815,
+    "durationSeconds": 4.367
+  },
+  {
+    "number": 733,
+    "file": "clips/0733.mp4",
+    "startFrame": 156823,
+    "endFrameExclusive": 156967,
+    "durationSeconds": 4.8
+  },
+  {
+    "number": 734,
+    "file": "clips/0734.mp4",
+    "startFrame": 156976,
+    "endFrameExclusive": 157136,
+    "durationSeconds": 5.333
+  },
+  {
+    "number": 735,
+    "file": "clips/0735.mp4",
+    "startFrame": 157145,
+    "endFrameExclusive": 157278,
+    "durationSeconds": 4.433
+  },
+  {
+    "number": 736,
+    "file": "clips/0736.mp4",
+    "startFrame": 157286,
+    "endFrameExclusive": 157424,
+    "durationSeconds": 4.6
+  },
+  {
+    "number": 737,
+    "file": "clips/0737.mp4",
+    "startFrame": 157432,
+    "endFrameExclusive": 157640,
+    "durationSeconds": 6.933
+  },
+  {
+    "number": 738,
+    "file": "clips/0738.mp4",
+    "startFrame": 157648,
+    "endFrameExclusive": 157834,
+    "durationSeconds": 6.2
+  },
+  {
+    "number": 739,
+    "file": "clips/0739.mp4",
+    "startFrame": 157842,
+    "endFrameExclusive": 158035,
+    "durationSeconds": 6.433
+  },
+  {
+    "number": 740,
+    "file": "clips/0740.mp4",
+    "startFrame": 158044,
+    "endFrameExclusive": 158237,
+    "durationSeconds": 6.433
+  },
+  {
+    "number": 741,
+    "file": "clips/0741.mp4",
+    "startFrame": 158245,
+    "endFrameExclusive": 158347,
+    "durationSeconds": 3.4
+  },
+  {
+    "number": 742,
+    "file": "clips/0742.mp4",
+    "startFrame": 158355,
+    "endFrameExclusive": 158513,
+    "durationSeconds": 5.267
+  },
+  {
+    "number": 743,
+    "file": "clips/0743.mp4",
+    "startFrame": 158522,
+    "endFrameExclusive": 158758,
+    "durationSeconds": 7.867
+  },
+  {
+    "number": 744,
+    "file": "clips/0744.mp4",
+    "startFrame": 158766,
+    "endFrameExclusive": 158891,
+    "durationSeconds": 4.167
+  },
+  {
+    "number": 745,
+    "file": "clips/0745.mp4",
+    "startFrame": 158899,
+    "endFrameExclusive": 159067,
+    "durationSeconds": 5.6
+  },
+  {
+    "number": 746,
+    "file": "clips/0746.mp4",
+    "startFrame": 159075,
+    "endFrameExclusive": 159255,
+    "durationSeconds": 6.0
+  },
+  {
+    "number": 747,
+    "file": "clips/0747.mp4",
+    "startFrame": 159263,
+    "endFrameExclusive": 159442,
+    "durationSeconds": 5.967
+  },
+  {
+    "number": 748,
+    "file": "clips/0748.mp4",
+    "startFrame": 159451,
+    "endFrameExclusive": 159628,
+    "durationSeconds": 5.9
+  },
+  {
+    "number": 749,
+    "file": "clips/0749.mp4",
+    "startFrame": 159636,
+    "endFrameExclusive": 159825,
+    "durationSeconds": 6.3
+  },
+  {
+    "number": 750,
+    "file": "clips/0750.mp4",
+    "startFrame": 159833,
+    "endFrameExclusive": 159971,
+    "durationSeconds": 4.6
+  },
+  {
+    "number": 751,
+    "file": "clips/0751.mp4",
+    "startFrame": 159979,
+    "endFrameExclusive": 160091,
+    "durationSeconds": 3.733
+  },
+  {
+    "number": 752,
+    "file": "clips/0752.mp4",
+    "startFrame": 160099,
+    "endFrameExclusive": 160231,
+    "durationSeconds": 4.4
+  },
+  {
+    "number": 753,
+    "file": "clips/0753.mp4",
+    "startFrame": 160239,
+    "endFrameExclusive": 160360,
+    "durationSeconds": 4.033
+  },
+  {
+    "number": 754,
+    "file": "clips/0754.mp4",
+    "startFrame": 160369,
+    "endFrameExclusive": 160496,
+    "durationSeconds": 4.233
+  },
+  {
+    "number": 755,
+    "file": "clips/0755.mp4",
+    "startFrame": 160504,
+    "endFrameExclusive": 160720,
+    "durationSeconds": 7.2
+  },
+  {
+    "number": 756,
+    "file": "clips/0756.mp4",
+    "startFrame": 160728,
+    "endFrameExclusive": 160915,
+    "durationSeconds": 6.233
+  },
+  {
+    "number": 757,
+    "file": "clips/0757.mp4",
+    "startFrame": 160924,
+    "endFrameExclusive": 161199,
+    "durationSeconds": 9.167
+  },
+  {
+    "number": 758,
+    "file": "clips/0758.mp4",
+    "startFrame": 161208,
+    "endFrameExclusive": 161430,
+    "durationSeconds": 7.4
+  },
+  {
+    "number": 759,
+    "file": "clips/0759.mp4",
+    "startFrame": 161438,
+    "endFrameExclusive": 161684,
+    "durationSeconds": 8.2
+  },
+  {
+    "number": 760,
+    "file": "clips/0760.mp4",
+    "startFrame": 161692,
+    "endFrameExclusive": 161854,
+    "durationSeconds": 5.4
+  },
+  {
+    "number": 761,
+    "file": "clips/0761.mp4",
+    "startFrame": 161862,
+    "endFrameExclusive": 161983,
+    "durationSeconds": 4.033
+  },
+  {
+    "number": 762,
+    "file": "clips/0762.mp4",
+    "startFrame": 161992,
+    "endFrameExclusive": 162339,
+    "durationSeconds": 11.567
+  },
+  {
+    "number": 763,
+    "file": "clips/0763.mp4",
+    "startFrame": 162347,
+    "endFrameExclusive": 162537,
+    "durationSeconds": 6.333
+  },
+  {
+    "number": 764,
+    "file": "clips/0764.mp4",
+    "startFrame": 162545,
+    "endFrameExclusive": 162719,
+    "durationSeconds": 5.8
+  },
+  {
+    "number": 765,
+    "file": "clips/0765.mp4",
+    "startFrame": 162727,
+    "endFrameExclusive": 162894,
+    "durationSeconds": 5.567
+  },
+  {
+    "number": 766,
+    "file": "clips/0766.mp4",
+    "startFrame": 162902,
+    "endFrameExclusive": 163159,
+    "durationSeconds": 8.567
+  },
+  {
+    "number": 767,
+    "file": "clips/0767.mp4",
+    "startFrame": 163167,
+    "endFrameExclusive": 163408,
+    "durationSeconds": 8.033
+  },
+  {
+    "number": 768,
+    "file": "clips/0768.mp4",
+    "startFrame": 163417,
+    "endFrameExclusive": 163610,
+    "durationSeconds": 6.433
+  },
+  {
+    "number": 769,
+    "file": "clips/0769.mp4",
+    "startFrame": 163618,
+    "endFrameExclusive": 163756,
+    "durationSeconds": 4.6
+  },
+  {
+    "number": 770,
+    "file": "clips/0770.mp4",
+    "startFrame": 163764,
+    "endFrameExclusive": 164116,
+    "durationSeconds": 11.733
+  },
+  {
+    "number": 771,
+    "file": "clips/0771.mp4",
+    "startFrame": 164124,
+    "endFrameExclusive": 164276,
+    "durationSeconds": 5.067
+  },
+  {
+    "number": 772,
+    "file": "clips/0772.mp4",
+    "startFrame": 164284,
+    "endFrameExclusive": 164493,
+    "durationSeconds": 6.967
+  },
+  {
+    "number": 773,
+    "file": "clips/0773.mp4",
+    "startFrame": 164501,
+    "endFrameExclusive": 164730,
+    "durationSeconds": 7.633
+  },
+  {
+    "number": 774,
+    "file": "clips/0774.mp4",
+    "startFrame": 164739,
+    "endFrameExclusive": 164846,
+    "durationSeconds": 3.567
+  },
+  {
+    "number": 775,
+    "file": "clips/0775.mp4",
+    "startFrame": 164854,
+    "endFrameExclusive": 165124,
+    "durationSeconds": 9.0
+  },
+  {
+    "number": 776,
+    "file": "clips/0776.mp4",
+    "startFrame": 165132,
+    "endFrameExclusive": 165409,
+    "durationSeconds": 9.233
+  },
+  {
+    "number": 777,
+    "file": "clips/0777.mp4",
+    "startFrame": 165417,
+    "endFrameExclusive": 165716,
+    "durationSeconds": 9.967
+  },
+  {
+    "number": 778,
+    "file": "clips/0778.mp4",
+    "startFrame": 165724,
+    "endFrameExclusive": 166018,
+    "durationSeconds": 9.8
+  },
+  {
+    "number": 779,
+    "file": "clips/0779.mp4",
+    "startFrame": 166026,
+    "endFrameExclusive": 166151,
+    "durationSeconds": 4.167
+  },
+  {
+    "number": 780,
+    "file": "clips/0780.mp4",
+    "startFrame": 166159,
+    "endFrameExclusive": 166419,
+    "durationSeconds": 8.667
+  },
+  {
+    "number": 781,
+    "file": "clips/0781.mp4",
+    "startFrame": 166427,
+    "endFrameExclusive": 166641,
+    "durationSeconds": 7.133
+  },
+  {
+    "number": 782,
+    "file": "clips/0782.mp4",
+    "startFrame": 166649,
+    "endFrameExclusive": 166776,
+    "durationSeconds": 4.233
+  },
+  {
+    "number": 783,
+    "file": "clips/0783.mp4",
+    "startFrame": 166785,
+    "endFrameExclusive": 166919,
+    "durationSeconds": 4.467
+  },
+  {
+    "number": 784,
+    "file": "clips/0784.mp4",
+    "startFrame": 166927,
+    "endFrameExclusive": 167163,
+    "durationSeconds": 7.867
+  },
+  {
+    "number": 785,
+    "file": "clips/0785.mp4",
+    "startFrame": 167172,
+    "endFrameExclusive": 167449,
+    "durationSeconds": 9.233
+  },
+  {
+    "number": 786,
+    "file": "clips/0786.mp4",
+    "startFrame": 167457,
+    "endFrameExclusive": 167643,
+    "durationSeconds": 6.2
+  },
+  {
+    "number": 787,
+    "file": "clips/0787.mp4",
+    "startFrame": 167651,
+    "endFrameExclusive": 167853,
+    "durationSeconds": 6.733
+  },
+  {
+    "number": 788,
+    "file": "clips/0788.mp4",
+    "startFrame": 167861,
+    "endFrameExclusive": 168148,
+    "durationSeconds": 9.567
+  },
+  {
+    "number": 789,
+    "file": "clips/0789.mp4",
+    "startFrame": 168156,
+    "endFrameExclusive": 168380,
+    "durationSeconds": 7.467
+  },
+  {
+    "number": 790,
+    "file": "clips/0790.mp4",
+    "startFrame": 168388,
+    "endFrameExclusive": 168597,
+    "durationSeconds": 6.967
+  },
+  {
+    "number": 791,
+    "file": "clips/0791.mp4",
+    "startFrame": 168605,
+    "endFrameExclusive": 168765,
+    "durationSeconds": 5.333
+  },
+  {
+    "number": 792,
+    "file": "clips/0792.mp4",
+    "startFrame": 168773,
+    "endFrameExclusive": 168909,
+    "durationSeconds": 4.533
+  },
+  {
+    "number": 793,
+    "file": "clips/0793.mp4",
+    "startFrame": 168917,
+    "endFrameExclusive": 169061,
+    "durationSeconds": 4.8
+  },
+  {
+    "number": 794,
+    "file": "clips/0794.mp4",
+    "startFrame": 169069,
+    "endFrameExclusive": 169223,
+    "durationSeconds": 5.133
+  },
+  {
+    "number": 795,
+    "file": "clips/0795.mp4",
+    "startFrame": 169231,
+    "endFrameExclusive": 169448,
+    "durationSeconds": 7.233
+  },
+  {
+    "number": 796,
+    "file": "clips/0796.mp4",
+    "startFrame": 169456,
+    "endFrameExclusive": 169669,
+    "durationSeconds": 7.1
+  },
+  {
+    "number": 797,
+    "file": "clips/0797.mp4",
+    "startFrame": 169677,
+    "endFrameExclusive": 169873,
+    "durationSeconds": 6.533
+  },
+  {
+    "number": 798,
+    "file": "clips/0798.mp4",
+    "startFrame": 169882,
+    "endFrameExclusive": 170072,
+    "durationSeconds": 6.333
+  },
+  {
+    "number": 799,
+    "file": "clips/0799.mp4",
+    "startFrame": 170081,
+    "endFrameExclusive": 170378,
+    "durationSeconds": 9.9
+  },
+  {
+    "number": 800,
+    "file": "clips/0800.mp4",
+    "startFrame": 170386,
+    "endFrameExclusive": 170558,
+    "durationSeconds": 5.733
+  },
+  {
+    "number": 801,
+    "file": "clips/0801.mp4",
+    "startFrame": 170566,
+    "endFrameExclusive": 170716,
+    "durationSeconds": 5.0
+  },
+  {
+    "number": 802,
+    "file": "clips/0802.mp4",
+    "startFrame": 170724,
+    "endFrameExclusive": 170850,
+    "durationSeconds": 4.2
+  },
+  {
+    "number": 803,
+    "file": "clips/0803.mp4",
+    "startFrame": 170859,
+    "endFrameExclusive": 171052,
+    "durationSeconds": 6.433
+  },
+  {
+    "number": 804,
+    "file": "clips/0804.mp4",
+    "startFrame": 171060,
+    "endFrameExclusive": 171245,
+    "durationSeconds": 6.167
+  },
+  {
+    "number": 805,
+    "file": "clips/0805.mp4",
+    "startFrame": 171253,
+    "endFrameExclusive": 171509,
+    "durationSeconds": 8.533
+  },
+  {
+    "number": 806,
+    "file": "clips/0806.mp4",
+    "startFrame": 171518,
+    "endFrameExclusive": 171761,
+    "durationSeconds": 8.1
+  },
+  {
+    "number": 807,
+    "file": "clips/0807.mp4",
+    "startFrame": 171769,
+    "endFrameExclusive": 172013,
+    "durationSeconds": 8.133
+  },
+  {
+    "number": 808,
+    "file": "clips/0808.mp4",
+    "startFrame": 172021,
+    "endFrameExclusive": 172244,
+    "durationSeconds": 7.433
+  },
+  {
+    "number": 809,
+    "file": "clips/0809.mp4",
+    "startFrame": 172252,
+    "endFrameExclusive": 172412,
+    "durationSeconds": 5.333
+  },
+  {
+    "number": 810,
+    "file": "clips/0810.mp4",
+    "startFrame": 172420,
+    "endFrameExclusive": 172607,
+    "durationSeconds": 6.233
+  },
+  {
+    "number": 811,
+    "file": "clips/0811.mp4",
+    "startFrame": 172616,
+    "endFrameExclusive": 172794,
+    "durationSeconds": 5.933
+  },
+  {
+    "number": 812,
+    "file": "clips/0812.mp4",
+    "startFrame": 172803,
+    "endFrameExclusive": 173005,
+    "durationSeconds": 6.733
+  },
+  {
+    "number": 813,
+    "file": "clips/0813.mp4",
+    "startFrame": 173014,
+    "endFrameExclusive": 173149,
+    "durationSeconds": 4.5
+  },
+  {
+    "number": 814,
+    "file": "clips/0814.mp4",
+    "startFrame": 173157,
+    "endFrameExclusive": 173329,
+    "durationSeconds": 5.733
+  },
+  {
+    "number": 815,
+    "file": "clips/0815.mp4",
+    "startFrame": 173337,
+    "endFrameExclusive": 173511,
+    "durationSeconds": 5.8
+  },
+  {
+    "number": 816,
+    "file": "clips/0816.mp4",
+    "startFrame": 173519,
+    "endFrameExclusive": 173657,
+    "durationSeconds": 4.6
+  },
+  {
+    "number": 817,
+    "file": "clips/0817.mp4",
+    "startFrame": 173666,
+    "endFrameExclusive": 173944,
+    "durationSeconds": 9.267
+  },
+  {
+    "number": 818,
+    "file": "clips/0818.mp4",
+    "startFrame": 173952,
+    "endFrameExclusive": 174290,
+    "durationSeconds": 11.267
+  },
+  {
+    "number": 819,
+    "file": "clips/0819.mp4",
+    "startFrame": 174298,
+    "endFrameExclusive": 174434,
+    "durationSeconds": 4.533
+  },
+  {
+    "number": 820,
+    "file": "clips/0820.mp4",
+    "startFrame": 174442,
+    "endFrameExclusive": 174590,
+    "durationSeconds": 4.933
+  },
+  {
+    "number": 821,
+    "file": "clips/0821.mp4",
+    "startFrame": 174598,
+    "endFrameExclusive": 174852,
+    "durationSeconds": 8.467
+  },
+  {
+    "number": 822,
+    "file": "clips/0822.mp4",
+    "startFrame": 174861,
+    "endFrameExclusive": 175154,
+    "durationSeconds": 9.767
+  },
+  {
+    "number": 823,
+    "file": "clips/0823.mp4",
+    "startFrame": 175163,
+    "endFrameExclusive": 175309,
+    "durationSeconds": 4.867
+  },
+  {
+    "number": 824,
+    "file": "clips/0824.mp4",
+    "startFrame": 175317,
+    "endFrameExclusive": 175623,
+    "durationSeconds": 10.2
+  },
+  {
+    "number": 825,
+    "file": "clips/0825.mp4",
+    "startFrame": 175631,
+    "endFrameExclusive": 175788,
+    "durationSeconds": 5.233
+  },
+  {
+    "number": 826,
+    "file": "clips/0826.mp4",
+    "startFrame": 175797,
+    "endFrameExclusive": 176057,
+    "durationSeconds": 8.667
+  },
+  {
+    "number": 827,
+    "file": "clips/0827.mp4",
+    "startFrame": 176065,
+    "endFrameExclusive": 176240,
+    "durationSeconds": 5.833
+  },
+  {
+    "number": 828,
+    "file": "clips/0828.mp4",
+    "startFrame": 176248,
+    "endFrameExclusive": 176419,
+    "durationSeconds": 5.7
+  },
+  {
+    "number": 829,
+    "file": "clips/0829.mp4",
+    "startFrame": 176427,
+    "endFrameExclusive": 176549,
+    "durationSeconds": 4.067
+  },
+  {
+    "number": 830,
+    "file": "clips/0830.mp4",
+    "startFrame": 176558,
+    "endFrameExclusive": 176692,
+    "durationSeconds": 4.467
+  },
+  {
+    "number": 831,
+    "file": "clips/0831.mp4",
+    "startFrame": 176700,
+    "endFrameExclusive": 176959,
+    "durationSeconds": 8.633
+  },
+  {
+    "number": 832,
+    "file": "clips/0832.mp4",
+    "startFrame": 176968,
+    "endFrameExclusive": 177319,
+    "durationSeconds": 11.7
+  },
+  {
+    "number": 833,
+    "file": "clips/0833.mp4",
+    "startFrame": 177327,
+    "endFrameExclusive": 177471,
+    "durationSeconds": 4.8
+  },
+  {
+    "number": 834,
+    "file": "clips/0834.mp4",
+    "startFrame": 177479,
+    "endFrameExclusive": 177777,
+    "durationSeconds": 9.933
+  },
+  {
+    "number": 835,
+    "file": "clips/0835.mp4",
+    "startFrame": 177785,
+    "endFrameExclusive": 178008,
+    "durationSeconds": 7.433
+  },
+  {
+    "number": 836,
+    "file": "clips/0836.mp4",
+    "startFrame": 178016,
+    "endFrameExclusive": 178187,
+    "durationSeconds": 5.7
+  },
+  {
+    "number": 837,
+    "file": "clips/0837.mp4",
+    "startFrame": 178195,
+    "endFrameExclusive": 178425,
+    "durationSeconds": 7.667
+  },
+  {
+    "number": 838,
+    "file": "clips/0838.mp4",
+    "startFrame": 178433,
+    "endFrameExclusive": 178664,
+    "durationSeconds": 7.7
+  },
+  {
+    "number": 839,
+    "file": "clips/0839.mp4",
+    "startFrame": 178672,
+    "endFrameExclusive": 178857,
+    "durationSeconds": 6.167
+  },
+  {
+    "number": 840,
+    "file": "clips/0840.mp4",
+    "startFrame": 178865,
+    "endFrameExclusive": 179126,
+    "durationSeconds": 8.7
+  },
+  {
+    "number": 841,
+    "file": "clips/0841.mp4",
+    "startFrame": 179135,
+    "endFrameExclusive": 179365,
+    "durationSeconds": 7.667
+  },
+  {
+    "number": 842,
+    "file": "clips/0842.mp4",
+    "startFrame": 179373,
+    "endFrameExclusive": 179539,
+    "durationSeconds": 5.533
+  },
+  {
+    "number": 843,
+    "file": "clips/0843.mp4",
+    "startFrame": 179547,
+    "endFrameExclusive": 179708,
+    "durationSeconds": 5.367
+  },
+  {
+    "number": 844,
+    "file": "clips/0844.mp4",
+    "startFrame": 179716,
+    "endFrameExclusive": 179950,
+    "durationSeconds": 7.8
+  },
+  {
+    "number": 845,
+    "file": "clips/0845.mp4",
+    "startFrame": 179958,
+    "endFrameExclusive": 180164,
+    "durationSeconds": 6.867
+  },
+  {
+    "number": 846,
+    "file": "clips/0846.mp4",
+    "startFrame": 180173,
+    "endFrameExclusive": 180457,
+    "durationSeconds": 9.467
+  },
+  {
+    "number": 847,
+    "file": "clips/0847.mp4",
+    "startFrame": 180465,
+    "endFrameExclusive": 180671,
+    "durationSeconds": 6.867
+  },
+  {
+    "number": 848,
+    "file": "clips/0848.mp4",
+    "startFrame": 180680,
+    "endFrameExclusive": 180837,
+    "durationSeconds": 5.233
+  },
+  {
+    "number": 849,
+    "file": "clips/0849.mp4",
+    "startFrame": 180845,
+    "endFrameExclusive": 180987,
+    "durationSeconds": 4.733
+  },
+  {
+    "number": 850,
+    "file": "clips/0850.mp4",
+    "startFrame": 180995,
+    "endFrameExclusive": 181279,
+    "durationSeconds": 9.467
+  },
+  {
+    "number": 851,
+    "file": "clips/0851.mp4",
+    "startFrame": 181287,
+    "endFrameExclusive": 181541,
+    "durationSeconds": 8.467
+  },
+  {
+    "number": 852,
+    "file": "clips/0852.mp4",
+    "startFrame": 181550,
+    "endFrameExclusive": 181782,
+    "durationSeconds": 7.733
+  },
+  {
+    "number": 853,
+    "file": "clips/0853.mp4",
+    "startFrame": 181791,
+    "endFrameExclusive": 182079,
+    "durationSeconds": 9.6
+  },
+  {
+    "number": 854,
+    "file": "clips/0854.mp4",
+    "startFrame": 182087,
+    "endFrameExclusive": 182184,
+    "durationSeconds": 3.233
+  },
+  {
+    "number": 855,
+    "file": "clips/0855.mp4",
+    "startFrame": 182192,
+    "endFrameExclusive": 182433,
+    "durationSeconds": 8.033
+  },
+  {
+    "number": 856,
+    "file": "clips/0856.mp4",
+    "startFrame": 182441,
+    "endFrameExclusive": 182573,
+    "durationSeconds": 4.4
+  },
+  {
+    "number": 857,
+    "file": "clips/0857.mp4",
+    "startFrame": 182582,
+    "endFrameExclusive": 182716,
+    "durationSeconds": 4.467
+  },
+  {
+    "number": 858,
+    "file": "clips/0858.mp4",
+    "startFrame": 182724,
+    "endFrameExclusive": 182825,
+    "durationSeconds": 3.367
+  },
+  {
+    "number": 859,
+    "file": "clips/0859.mp4",
+    "startFrame": 182833,
+    "endFrameExclusive": 183042,
+    "durationSeconds": 6.967
+  },
+  {
+    "number": 860,
+    "file": "clips/0860.mp4",
+    "startFrame": 183050,
+    "endFrameExclusive": 183242,
+    "durationSeconds": 6.4
+  },
+  {
+    "number": 861,
+    "file": "clips/0861.mp4",
+    "startFrame": 183250,
+    "endFrameExclusive": 183469,
+    "durationSeconds": 7.3
+  },
+  {
+    "number": 862,
+    "file": "clips/0862.mp4",
+    "startFrame": 183477,
+    "endFrameExclusive": 183671,
+    "durationSeconds": 6.467
+  },
+  {
+    "number": 863,
+    "file": "clips/0863.mp4",
+    "startFrame": 183680,
+    "endFrameExclusive": 183973,
+    "durationSeconds": 9.767
+  },
+  {
+    "number": 864,
+    "file": "clips/0864.mp4",
+    "startFrame": 183982,
+    "endFrameExclusive": 184237,
+    "durationSeconds": 8.5
+  },
+  {
+    "number": 865,
+    "file": "clips/0865.mp4",
+    "startFrame": 184245,
+    "endFrameExclusive": 184478,
+    "durationSeconds": 7.767
+  },
+  {
+    "number": 866,
+    "file": "clips/0866.mp4",
+    "startFrame": 184486,
+    "endFrameExclusive": 184736,
+    "durationSeconds": 8.333
+  },
+  {
+    "number": 867,
+    "file": "clips/0867.mp4",
+    "startFrame": 184744,
+    "endFrameExclusive": 185228,
+    "durationSeconds": 16.133
+  },
+  {
+    "number": 868,
+    "file": "clips/0868.mp4",
+    "startFrame": 185236,
+    "endFrameExclusive": 185425,
+    "durationSeconds": 6.3
+  },
+  {
+    "number": 869,
+    "file": "clips/0869.mp4",
+    "startFrame": 185433,
+    "endFrameExclusive": 185643,
+    "durationSeconds": 7.0
+  },
+  {
+    "number": 870,
+    "file": "clips/0870.mp4",
+    "startFrame": 185651,
+    "endFrameExclusive": 185795,
+    "durationSeconds": 4.8
+  },
+  {
+    "number": 871,
+    "file": "clips/0871.mp4",
+    "startFrame": 185803,
+    "endFrameExclusive": 185994,
+    "durationSeconds": 6.367
+  },
+  {
+    "number": 872,
+    "file": "clips/0872.mp4",
+    "startFrame": 186002,
+    "endFrameExclusive": 186150,
+    "durationSeconds": 4.933
+  },
+  {
+    "number": 873,
+    "file": "clips/0873.mp4",
+    "startFrame": 186158,
+    "endFrameExclusive": 186412,
+    "durationSeconds": 8.467
+  },
+  {
+    "number": 874,
+    "file": "clips/0874.mp4",
+    "startFrame": 186421,
+    "endFrameExclusive": 186652,
+    "durationSeconds": 7.7
+  },
+  {
+    "number": 875,
+    "file": "clips/0875.mp4",
+    "startFrame": 186660,
+    "endFrameExclusive": 186858,
+    "durationSeconds": 6.6
+  },
+  {
+    "number": 876,
+    "file": "clips/0876.mp4",
+    "startFrame": 186867,
+    "endFrameExclusive": 187170,
+    "durationSeconds": 10.1
+  },
+  {
+    "number": 877,
+    "file": "clips/0877.mp4",
+    "startFrame": 187178,
+    "endFrameExclusive": 187316,
+    "durationSeconds": 4.6
+  },
+  {
+    "number": 878,
+    "file": "clips/0878.mp4",
+    "startFrame": 187324,
+    "endFrameExclusive": 187454,
+    "durationSeconds": 4.333
+  },
+  {
+    "number": 879,
+    "file": "clips/0879.mp4",
+    "startFrame": 187462,
+    "endFrameExclusive": 187589,
+    "durationSeconds": 4.233
+  },
+  {
+    "number": 880,
+    "file": "clips/0880.mp4",
+    "startFrame": 187598,
+    "endFrameExclusive": 187792,
+    "durationSeconds": 6.467
+  },
+  {
+    "number": 881,
+    "file": "clips/0881.mp4",
+    "startFrame": 187800,
+    "endFrameExclusive": 188043,
+    "durationSeconds": 8.1
+  },
+  {
+    "number": 882,
+    "file": "clips/0882.mp4",
+    "startFrame": 188051,
+    "endFrameExclusive": 188267,
+    "durationSeconds": 7.2
+  },
+  {
+    "number": 883,
+    "file": "clips/0883.mp4",
+    "startFrame": 188275,
+    "endFrameExclusive": 188468,
+    "durationSeconds": 6.433
+  },
+  {
+    "number": 884,
+    "file": "clips/0884.mp4",
+    "startFrame": 188476,
+    "endFrameExclusive": 188722,
+    "durationSeconds": 8.2
+  },
+  {
+    "number": 885,
+    "file": "clips/0885.mp4",
+    "startFrame": 188730,
+    "endFrameExclusive": 188940,
+    "durationSeconds": 7.0
+  },
+  {
+    "number": 886,
+    "file": "clips/0886.mp4",
+    "startFrame": 188948,
+    "endFrameExclusive": 189213,
+    "durationSeconds": 8.833
+  },
+  {
+    "number": 887,
+    "file": "clips/0887.mp4",
+    "startFrame": 189222,
+    "endFrameExclusive": 189484,
+    "durationSeconds": 8.733
+  },
+  {
+    "number": 888,
+    "file": "clips/0888.mp4",
+    "startFrame": 189492,
+    "endFrameExclusive": 189729,
+    "durationSeconds": 7.9
+  },
+  {
+    "number": 889,
+    "file": "clips/0889.mp4",
+    "startFrame": 189737,
+    "endFrameExclusive": 189922,
+    "durationSeconds": 6.167
+  },
+  {
+    "number": 890,
+    "file": "clips/0890.mp4",
+    "startFrame": 189930,
+    "endFrameExclusive": 190165,
+    "durationSeconds": 7.833
+  },
+  {
+    "number": 891,
+    "file": "clips/0891.mp4",
+    "startFrame": 190173,
+    "endFrameExclusive": 190324,
+    "durationSeconds": 5.033
+  },
+  {
+    "number": 892,
+    "file": "clips/0892.mp4",
+    "startFrame": 190333,
+    "endFrameExclusive": 190583,
+    "durationSeconds": 8.333
+  },
+  {
+    "number": 893,
+    "file": "clips/0893.mp4",
+    "startFrame": 190592,
+    "endFrameExclusive": 190844,
+    "durationSeconds": 8.4
+  },
+  {
+    "number": 894,
+    "file": "clips/0894.mp4",
+    "startFrame": 190852,
+    "endFrameExclusive": 191135,
+    "durationSeconds": 9.433
+  },
+  {
+    "number": 895,
+    "file": "clips/0895.mp4",
+    "startFrame": 191143,
+    "endFrameExclusive": 191308,
+    "durationSeconds": 5.5
+  },
+  {
+    "number": 896,
+    "file": "clips/0896.mp4",
+    "startFrame": 191317,
+    "endFrameExclusive": 191506,
+    "durationSeconds": 6.3
+  },
+  {
+    "number": 897,
+    "file": "clips/0897.mp4",
+    "startFrame": 191514,
+    "endFrameExclusive": 191729,
+    "durationSeconds": 7.167
+  },
+  {
+    "number": 898,
+    "file": "clips/0898.mp4",
+    "startFrame": 191737,
+    "endFrameExclusive": 191914,
+    "durationSeconds": 5.9
+  },
+  {
+    "number": 899,
+    "file": "clips/0899.mp4",
+    "startFrame": 191922,
+    "endFrameExclusive": 192108,
+    "durationSeconds": 6.2
+  },
+  {
+    "number": 900,
+    "file": "clips/0900.mp4",
+    "startFrame": 192116,
+    "endFrameExclusive": 192687,
+    "durationSeconds": 19.033
+  },
+  {
+    "number": 901,
+    "file": "clips/0901.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 52726,
+    "endFrameExclusive": 52942,
+    "durationSeconds": 7.2
+  },
+  {
+    "number": 902,
+    "file": "clips/0902.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 52942,
+    "endFrameExclusive": 53062,
+    "durationSeconds": 4.0
+  },
+  {
+    "number": 903,
+    "file": "clips/0903.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 53062,
+    "endFrameExclusive": 53235,
+    "durationSeconds": 5.767
+  },
+  {
+    "number": 904,
+    "file": "clips/0904.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 53235,
+    "endFrameExclusive": 53382,
+    "durationSeconds": 4.9
+  },
+  {
+    "number": 905,
+    "file": "clips/0905.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 53382,
+    "endFrameExclusive": 53546,
+    "durationSeconds": 5.467
+  },
+  {
+    "number": 906,
+    "file": "clips/0906.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 53546,
+    "endFrameExclusive": 53691,
+    "durationSeconds": 4.833
+  },
+  {
+    "number": 907,
+    "file": "clips/0907.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 53691,
+    "endFrameExclusive": 53776,
+    "durationSeconds": 2.833
+  },
+  {
+    "number": 908,
+    "file": "clips/0908.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 53776,
+    "endFrameExclusive": 53945,
+    "durationSeconds": 5.633
+  },
+  {
+    "number": 909,
+    "file": "clips/0909.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 53945,
+    "endFrameExclusive": 54122,
+    "durationSeconds": 5.9
+  },
+  {
+    "number": 910,
+    "file": "clips/0910.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 54122,
+    "endFrameExclusive": 54302,
+    "durationSeconds": 6.0
+  },
+  {
+    "number": 911,
+    "file": "clips/0911.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 54302,
+    "endFrameExclusive": 54559,
+    "durationSeconds": 8.567
+  },
+  {
+    "number": 912,
+    "file": "clips/0912.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 54559,
+    "endFrameExclusive": 54704,
+    "durationSeconds": 4.833
+  },
+  {
+    "number": 913,
+    "file": "clips/0913.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 54704,
+    "endFrameExclusive": 54932,
+    "durationSeconds": 7.6
+  },
+  {
+    "number": 914,
+    "file": "clips/0914.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 54932,
+    "endFrameExclusive": 55047,
+    "durationSeconds": 3.833
+  },
+  {
+    "number": 915,
+    "file": "clips/0915.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 55047,
+    "endFrameExclusive": 55177,
+    "durationSeconds": 4.333
+  },
+  {
+    "number": 916,
+    "file": "clips/0916.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 55177,
+    "endFrameExclusive": 55320,
+    "durationSeconds": 4.767
+  },
+  {
+    "number": 917,
+    "file": "clips/0917.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 55320,
+    "endFrameExclusive": 55448,
+    "durationSeconds": 4.267
+  },
+  {
+    "number": 918,
+    "file": "clips/0918.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 55448,
+    "endFrameExclusive": 55682,
+    "durationSeconds": 7.8
+  },
+  {
+    "number": 919,
+    "file": "clips/0919.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 55682,
+    "endFrameExclusive": 55808,
+    "durationSeconds": 4.2
+  },
+  {
+    "number": 920,
+    "file": "clips/0920.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 55808,
+    "endFrameExclusive": 55940,
+    "durationSeconds": 4.4
+  },
+  {
+    "number": 921,
+    "file": "clips/0921.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 55940,
+    "endFrameExclusive": 56104,
+    "durationSeconds": 5.467
+  },
+  {
+    "number": 922,
+    "file": "clips/0922.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 56104,
+    "endFrameExclusive": 56250,
+    "durationSeconds": 4.867
+  },
+  {
+    "number": 923,
+    "file": "clips/0923.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 56250,
+    "endFrameExclusive": 56441,
+    "durationSeconds": 6.367
+  },
+  {
+    "number": 924,
+    "file": "clips/0924.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 56441,
+    "endFrameExclusive": 56618,
+    "durationSeconds": 5.9
+  },
+  {
+    "number": 925,
+    "file": "clips/0925.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 56618,
+    "endFrameExclusive": 56774,
+    "durationSeconds": 5.2
+  },
+  {
+    "number": 926,
+    "file": "clips/0926.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 56774,
+    "endFrameExclusive": 56967,
+    "durationSeconds": 6.433
+  },
+  {
+    "number": 927,
+    "file": "clips/0927.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 56967,
+    "endFrameExclusive": 57130,
+    "durationSeconds": 5.433
+  },
+  {
+    "number": 928,
+    "file": "clips/0928.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 57130,
+    "endFrameExclusive": 57302,
+    "durationSeconds": 5.733
+  },
+  {
+    "number": 929,
+    "file": "clips/0929.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 57302,
+    "endFrameExclusive": 57489,
+    "durationSeconds": 6.233
+  },
+  {
+    "number": 930,
+    "file": "clips/0930.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 57489,
+    "endFrameExclusive": 57670,
+    "durationSeconds": 6.033
+  },
+  {
+    "number": 931,
+    "file": "clips/0931.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 57670,
+    "endFrameExclusive": 57824,
+    "durationSeconds": 5.133
+  },
+  {
+    "number": 932,
+    "file": "clips/0932.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 57824,
+    "endFrameExclusive": 57963,
+    "durationSeconds": 4.633
+  },
+  {
+    "number": 933,
+    "file": "clips/0933.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 57963,
+    "endFrameExclusive": 58223,
+    "durationSeconds": 8.667
+  },
+  {
+    "number": 934,
+    "file": "clips/0934.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 58223,
+    "endFrameExclusive": 58371,
+    "durationSeconds": 4.933
+  },
+  {
+    "number": 935,
+    "file": "clips/0935.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 58371,
+    "endFrameExclusive": 58577,
+    "durationSeconds": 6.867
+  },
+  {
+    "number": 936,
+    "file": "clips/0936.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 58577,
+    "endFrameExclusive": 58757,
+    "durationSeconds": 6.0
+  },
+  {
+    "number": 937,
+    "file": "clips/0937.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 58757,
+    "endFrameExclusive": 58922,
+    "durationSeconds": 5.5
+  },
+  {
+    "number": 938,
+    "file": "clips/0938.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 58922,
+    "endFrameExclusive": 59076,
+    "durationSeconds": 5.133
+  },
+  {
+    "number": 939,
+    "file": "clips/0939.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 59076,
+    "endFrameExclusive": 59180,
+    "durationSeconds": 3.467
+  },
+  {
+    "number": 940,
+    "file": "clips/0940.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 59180,
+    "endFrameExclusive": 59330,
+    "durationSeconds": 5.0
+  },
+  {
+    "number": 941,
+    "file": "clips/0941.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 59330,
+    "endFrameExclusive": 59530,
+    "durationSeconds": 6.667
+  },
+  {
+    "number": 942,
+    "file": "clips/0942.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 59530,
+    "endFrameExclusive": 59678,
+    "durationSeconds": 4.933
+  },
+  {
+    "number": 943,
+    "file": "clips/0943.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 59678,
+    "endFrameExclusive": 59900,
+    "durationSeconds": 7.4
+  },
+  {
+    "number": 944,
+    "file": "clips/0944.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 59900,
+    "endFrameExclusive": 60055,
+    "durationSeconds": 5.167
+  },
+  {
+    "number": 945,
+    "file": "clips/0945.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 60055,
+    "endFrameExclusive": 60256,
+    "durationSeconds": 6.7
+  },
+  {
+    "number": 946,
+    "file": "clips/0946.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 60256,
+    "endFrameExclusive": 60411,
+    "durationSeconds": 5.167
+  },
+  {
+    "number": 947,
+    "file": "clips/0947.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 60411,
+    "endFrameExclusive": 60554,
+    "durationSeconds": 4.767
+  },
+  {
+    "number": 948,
+    "file": "clips/0948.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 60554,
+    "endFrameExclusive": 60709,
+    "durationSeconds": 5.167
+  },
+  {
+    "number": 949,
+    "file": "clips/0949.mp4",
+    "source": "Cristiano Ronaldo - All 950 Career Goals with Commentary.mp4",
+    "startFrame": 60709,
+    "endFrameExclusive": 60938,
+    "durationSeconds": 7.633
+  },
+  {
+    "number": 950,
+    "file": "clips/0950.mp4",
+    "source": "work/goal950-vsports.mp4",
+    "startFrame": 400,
+    "endFrameExclusive": 775,
+    "durationSeconds": 15,
+    "sourceUrl": "https://www.record.pt/multimedia/videos/detalhe/cristiano-ronaldo-estava-no-sitio-certo-e-finalizou-de-pe-esquerdo-assim-foi-o-950-da-sua-carreira",
+    "fps": 25,
+    "revision": 2
+  },
+  {
+    "number": 951,
+    "file": "clips/0951.mp4",
+    "source": "work/tail/951.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-cristiano-ronaldo-37-al-nassr-1-1-al-fayha-115211",
+    "fps": 25.0,
+    "startFrame": 100,
+    "endFrameExclusive": 475,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 952,
+    "file": "clips/0952.mp4",
+    "source": "work/tail/952.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-cristiano-ronaldo-90-14-al-nassr-2-1-al-fayha-115212",
+    "fps": 25.0,
+    "startFrame": 500,
+    "endFrameExclusive": 875,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 953,
+    "file": "clips/0953.mp4",
+    "source": "work/tail/953.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-cristiano-ronaldo-65-neom-0-2-al-nassr-115467",
+    "fps": 25.0,
+    "startFrame": 75,
+    "endFrameExclusive": 450,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 954,
+    "file": "clips/0954.mp4",
+    "source": "work/tail/954.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-cristiano-ronaldo-90-6-al-nassr-4-1-al-khaleej-116029",
+    "fps": 25.0,
+    "startFrame": 62,
+    "endFrameExclusive": 438,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 955,
+    "file": "clips/0955.mp4",
+    "source": "work/tail/955.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-cristiano-ronaldo-31-al-nassr-1-0-al-okhdood-118054",
+    "fps": 25.0,
+    "startFrame": 440,
+    "endFrameExclusive": 815,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 956,
+    "file": "clips/0956.mp4",
+    "source": "work/tail/956.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-cristiano-ronaldo-45-3-al-nassr-2-0-al-okhdood-118058",
+    "fps": 25.0,
+    "startFrame": 862,
+    "endFrameExclusive": 1238,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 957,
+    "file": "clips/0957.mp4",
+    "source": "work/tail/957.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-cristiano-ronaldo-67-al-ettifaq-1-2-al-nassr-118384",
+    "fps": 50.0,
+    "startFrame": 300,
+    "endFrameExclusive": 1050,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 958,
+    "file": "clips/0958.mp4",
+    "source": "work/tail/958yt.mp4",
+    "sourceUrl": "https://www.youtube.com/watch?v=Sx8O-BinKn4",
+    "fps": 25.0,
+    "startFrame": 11775,
+    "endFrameExclusive": 12150,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 959,
+    "file": "clips/0959.mp4",
+    "source": "work/tail/959.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-cristiano-ronaldo-42-al-hilal-0-1-al-nassr-119078",
+    "fps": 50.0,
+    "startFrame": 400,
+    "endFrameExclusive": 1150,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 960,
+    "file": "clips/0960.mp4",
+    "source": "work/tail/960.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-cristiano-ronaldo-50-damac-0-2-al-nassr-119662",
+    "fps": 50.0,
+    "startFrame": 0,
+    "endFrameExclusive": 750,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 961,
+    "file": "clips/0961.mp4",
+    "source": "work/tail/961.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-cristiano-ronaldo-47-al-kholood-0-1-al-nassr-120261",
+    "fps": 50.0,
+    "startFrame": 50,
+    "endFrameExclusive": 800,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 962,
+    "file": "clips/0962.mp4",
+    "source": "work/tail/962.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-cristiano-ronaldo-18-al-fateh-0-1-al-nassr-121353",
+    "fps": 50.0,
+    "startFrame": 1425,
+    "endFrameExclusive": 2175,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 963,
+    "file": "clips/0963.mp4",
+    "source": "work/tail/963.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-cristiano-ronaldo-13-al-nassr-1-0-al-hazem-121838",
+    "fps": 25.0,
+    "startFrame": 250,
+    "endFrameExclusive": 625,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 964,
+    "file": "clips/0964.mp4",
+    "source": "work/tail/964a.mp4",
+    "sourceUrl": "https://www.foxsports.com/watch/fmc-wzknlclxt91awqqk",
+    "fps": 59.9401,
+    "startFrame": 32697,
+    "endFrameExclusive": 33596,
+    "durationSeconds": 15.015
+  },
+  {
+    "number": 965,
+    "file": "clips/0965.mp4",
+    "source": "work/tail/965.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-cristiano-ronaldo-7-al-najma-0-1-al-nassr-122170",
+    "fps": 50.0,
+    "startFrame": 225,
+    "endFrameExclusive": 975,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 966,
+    "file": "clips/0966.mp4",
+    "source": "work/tail/966.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-cristiano-ronaldo-56-al-nassr-3-2-al-najma-124084",
+    "fps": 25.0,
+    "startFrame": 175,
+    "endFrameExclusive": 550,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 967,
+    "file": "clips/0967.mp4",
+    "source": "work/tail/967.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-cristiano-ronaldo-73-al-nassr-4-2-al-najma-124087",
+    "fps": 25.0,
+    "startFrame": 1075,
+    "endFrameExclusive": 1450,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 968,
+    "file": "clips/0968.mp4",
+    "source": "work/tail/968.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-cristiano-ronaldo-15-al-okhdood-0-1-al-nassr-124631",
+    "fps": 25.0,
+    "startFrame": 0,
+    "endFrameExclusive": 375,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 969,
+    "file": "clips/0969.mp4",
+    "source": "work/tail/969yt.mp4",
+    "sourceUrl": "https://www.youtube.com/watch?v=i3rDB3HzLYA",
+    "fps": 25.0,
+    "startFrame": 375,
+    "endFrameExclusive": 750,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 970,
+    "file": "clips/0970.mp4",
+    "source": "work/tail/970.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-cristiano-ronaldo-76-al-nassr-1-0-al-ahli-125989",
+    "fps": 25.0,
+    "startFrame": 0,
+    "endFrameExclusive": 375,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 971,
+    "file": "clips/0971.mp4",
+    "source": "work/tail/971.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-cristiano-ronaldo-75-al-shabab-1-3-al-nassr-126569",
+    "fps": 50.0,
+    "startFrame": 250,
+    "endFrameExclusive": 1000,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 972,
+    "file": "clips/0972.mp4",
+    "source": "work/tail/972yt.mp4",
+    "sourceUrl": "https://www.youtube.com/watch?v=yuK9TrOqR1E",
+    "fps": 25.0,
+    "startFrame": 6760,
+    "endFrameExclusive": 7135,
+    "durationSeconds": 15.0,
+    "revision": 2
+  },
+  {
+    "number": 973,
+    "file": "clips/0973.mp4",
+    "source": "work/tail/972yt.mp4",
+    "sourceUrl": "https://www.youtube.com/watch?v=yuK9TrOqR1E",
+    "fps": 25.0,
+    "startFrame": 8610,
+    "endFrameExclusive": 8985,
+    "durationSeconds": 15.0,
+    "revision": 2
+  },
+  {
+    "number": 974,
+    "file": "clips/0974.mp4",
+    "source": "work/tail/974f.mp4",
+    "sourceUrl": "https://www.foxsports.com/watch/fmc-4qpnr6dns8330xff",
+    "fps": 59.9401,
+    "startFrame": 911,
+    "endFrameExclusive": 1810,
+    "durationSeconds": 15.015
+  },
+  {
+    "number": 975,
+    "file": "clips/0975.mp4",
+    "source": "work/tail/974f.mp4",
+    "sourceUrl": "https://www.foxsports.com/watch/fmc-4qpnr6dns8330xff",
+    "fps": 59.9401,
+    "startFrame": 9171,
+    "endFrameExclusive": 10070,
+    "durationSeconds": 15.015
+  },
+  {
+    "number": 976,
+    "file": "clips/0976.mp4",
+    "source": "work/tail/976f.mp4",
+    "sourceUrl": "https://www.foxsports.com/watch/fmc-x99r4kh8ji7fb7t5",
+    "fps": 59.9401,
+    "startFrame": 10669,
+    "endFrameExclusive": 11568,
+    "durationSeconds": 15.015
+  },
+  {
+    "number": 977,
+    "file": "clips/0977.mp4",
+    "source": "work/tail/977.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-cristiano-ronaldo-83-al-riyadh-0-4-al-nassr-128964",
+    "fps": 50.0,
+    "startFrame": 1600,
+    "endFrameExclusive": 2350,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 978,
+    "file": "clips/0978.mp4",
+    "source": "work/tail/978.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-cristiano-ronaldo-50-al-nassr-2-1-al-taawoun-129371",
+    "fps": 25.0,
+    "startFrame": 0,
+    "endFrameExclusive": 375,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 979,
+    "file": "clips/0979.mp4",
+    "source": "work/tail/979.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-cristiano-ronaldo-22-al-nassr-1-0-abha-130300",
+    "fps": 50.0,
+    "startFrame": 150,
+    "endFrameExclusive": 900,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 980,
+    "file": "clips/0980.mp4",
+    "source": "work/tail/980yt.mp4",
+    "sourceUrl": "https://www.youtube.com/watch?v=WaCeChWKwW8",
+    "fps": 25.0,
+    "startFrame": 3285,
+    "endFrameExclusive": 3660,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 981,
+    "file": "clips/0981.mp4",
+    "source": "work/tail/981yt.mp4",
+    "sourceUrl": "https://www.youtube.com/watch?v=zf_I3Jy99G4",
+    "fps": 25.0,
+    "startFrame": 2250,
+    "endFrameExclusive": 2625,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 982,
+    "file": "clips/0982.mp4",
+    "source": "work/tail/982.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-cristiano-ronaldo-49-al-faisaly-0-2-al-nassr-131922",
+    "fps": 50.0,
+    "startFrame": 1350,
+    "endFrameExclusive": 2100,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 983,
+    "file": "clips/0983.mp4",
+    "source": "work/tail/983.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-cristiano-ronaldo-66-al-nassr-3-2-al-kholood-132523",
+    "fps": 25.0,
+    "startFrame": 200,
+    "endFrameExclusive": 575,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 984,
+    "file": "clips/0984.mp4",
+    "source": "work/tail/984.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-cristiano-ronaldo-72-al-nassr-4-2-al-kholood-132525",
+    "fps": 25.0,
+    "startFrame": 162,
+    "endFrameExclusive": 538,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 985,
+    "file": "clips/0985.mp4",
+    "source": "work/tail/985.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-cristiano-ronaldo-81-al-nassr-5-2-al-kholood-132526",
+    "fps": 25.0,
+    "startFrame": 25,
+    "endFrameExclusive": 400,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 986,
+    "file": "clips/0986.mp4",
+    "source": "work/tail/986.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-cristiano-ronaldo-14-al-ahli-0-1-al-nassr-133541",
+    "fps": 50.0,
+    "startFrame": 150,
+    "endFrameExclusive": 900,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 987,
+    "file": "clips/0987.mp4",
+    "source": "work/tail/987yt.mp4",
+    "sourceUrl": "https://www.youtube.com/watch?v=EDmkXqJYzKk",
+    "fps": 25.0,
+    "startFrame": 1120,
+    "endFrameExclusive": 1495,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 988,
+    "file": "clips/0988.mp4",
+    "source": "work/tail/988.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-cristiano-ronaldo-61-al-nassr-1-0-al-qadsiah-134283",
+    "fps": 50.0,
+    "startFrame": 350,
+    "endFrameExclusive": 1100,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 989,
+    "file": "clips/0989.mp4",
+    "source": "work/tail/989.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-cristiano-ronaldo-58-al-nassr-1-1-al-shabab-134888",
+    "fps": 50.0,
+    "startFrame": 250,
+    "endFrameExclusive": 1000,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 990,
+    "file": "clips/0990.mp4",
+    "source": "work/tail/990.mp4",
+    "sourceUrl": "https://vsports.pt/vsports/vod/golo-al-nassr-nawaf-boushal-66-al-fayha-1-3-al-nassr-135252",
+    "fps": 50.0,
+    "startFrame": 750,
+    "endFrameExclusive": 1500,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 991,
+    "file": "clips/0991.mp4",
+    "source": "work/tail/991yt.mp4",
+    "sourceUrl": "https://www.youtube.com/watch?v=06gbKbveDcI",
+    "fps": 25.0,
+    "startFrame": 13338,
+    "endFrameExclusive": 13712,
+    "durationSeconds": 15.0
+  },
+  {
+    "number": 992,
+    "file": "clips/0992.mp4",
+    "source": "work/tail/992yt.mp4",
+    "sourceUrl": "https://www.youtube.com/watch?v=5ssIZy4RusM",
+    "fps": 29.97,
+    "startFrame": 14158,
+    "endFrameExclusive": 14607,
+    "durationSeconds": 15.015
+  }
+]

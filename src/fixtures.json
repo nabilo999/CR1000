@@ -1,0 +1,216 @@
+{
+  "source": "https://www.fotmob.com/teams/101918/fixtures/al-nassr-fc",
+  "updated": "2026-12-28T19:00:41.048Z",
+  "games": [
+    {
+      "id": 1000021509,
+      "opponent": "Al Hilal",
+      "badge": 2529,
+      "home": true,
+      "competition": "Saudi Pro League",
+      "date": "2027-01-01",
+      "kickoff": "2027-01-01T16:30:00.000Z",
+      "provisional": false
+    },
+    {
+      "id": 1000021514,
+      "opponent": "Al Fateh",
+      "badge": 177356,
+      "home": false,
+      "competition": "Saudi Pro League",
+      "date": "2027-01-07",
+      "kickoff": "2027-01-07T16:30:00.000Z",
+      "provisional": false
+    },
+    {
+      "id": 6125929,
+      "opponent": "Al Kholood",
+      "badge": 1523706,
+      "home": true,
+      "competition": "King's Cup",
+      "date": "2027-01-11",
+      "kickoff": "2027-01-11T17:00:00.000Z",
+      "provisional": false
+    },
+    {
+      "id": 1000021526,
+      "opponent": "Al Riyadh",
+      "badge": 582739,
+      "home": true,
+      "competition": "Saudi Pro League",
+      "date": "2027-01-15",
+      "kickoff": "2027-01-15T15:05:00.000Z",
+      "provisional": false
+    },
+    {
+      "id": 1000021537,
+      "opponent": "Al-Ettifaq",
+      "badge": 101915,
+      "home": true,
+      "competition": "Saudi Pro League",
+      "date": "2027-01-21",
+      "kickoff": "2027-01-21T16:30:00.000Z",
+      "provisional": false
+    },
+    {
+      "id": 1000021546,
+      "opponent": "Al-Taawoun",
+      "badge": 205686,
+      "home": false,
+      "competition": "Saudi Pro League",
+      "date": "2027-01-29",
+      "kickoff": "2027-01-29T12:40:00.000Z",
+      "provisional": false
+    },
+    {
+      "id": 6050116,
+      "opponent": "Al-Shamal",
+      "badge": 101904,
+      "home": true,
+      "competition": "AFC Champions League Elite",
+      "date": "2027-02-08",
+      "kickoff": "2027-02-08T18:15:00.000Z",
+      "provisional": false
+    },
+    {
+      "id": 6050126,
+      "opponent": "Shabab Al Ahli",
+      "badge": 102119,
+      "home": false,
+      "competition": "AFC Champions League Elite",
+      "date": "2027-02-15",
+      "kickoff": "2027-02-15T18:15:00.000Z",
+      "provisional": false
+    },
+    {
+      "id": 1000021555,
+      "opponent": "Al Ittihad",
+      "badge": 8577,
+      "home": true,
+      "competition": "Saudi Pro League",
+      "date": "2027-03-11",
+      "kickoff": null,
+      "provisional": true
+    },
+    {
+      "id": 1000021559,
+      "opponent": "Abha",
+      "badge": 150414,
+      "home": false,
+      "competition": "Saudi Pro League",
+      "date": "2027-03-18",
+      "kickoff": null,
+      "provisional": true
+    },
+    {
+      "id": 1000021575,
+      "opponent": "Al Khaleej",
+      "badge": 550433,
+      "home": true,
+      "competition": "Saudi Pro League",
+      "date": "2027-04-02",
+      "kickoff": null,
+      "provisional": true
+    },
+    {
+      "id": 1000021583,
+      "opponent": "Al Diriyah",
+      "badge": 1787233,
+      "home": false,
+      "competition": "Saudi Pro League",
+      "date": "2027-04-08",
+      "kickoff": null,
+      "provisional": true
+    },
+    {
+      "id": 1000021591,
+      "opponent": "Al Ahli",
+      "badge": 2530,
+      "home": true,
+      "competition": "Saudi Pro League",
+      "date": "2027-04-15",
+      "kickoff": null,
+      "provisional": true
+    },
+    {
+      "id": 1000021602,
+      "opponent": "Neom SC",
+      "badge": 1699505,
+      "home": false,
+      "competition": "Saudi Pro League",
+      "date": "2027-04-18",
+      "kickoff": null,
+      "provisional": true
+    },
+    {
+      "id": 1000021608,
+      "opponent": "Al-Faisaly",
+      "badge": 205687,
+      "home": true,
+      "competition": "Saudi Pro League",
+      "date": "2027-04-22",
+      "kickoff": null,
+      "provisional": true
+    },
+    {
+      "id": 1000021617,
+      "opponent": "Al Kholood",
+      "badge": 1523706,
+      "home": false,
+      "competition": "Saudi Pro League",
+      "date": "2027-04-29",
+      "kickoff": null,
+      "provisional": true
+    },
+    {
+      "id": 1000021624,
+      "opponent": "Al Hazem",
+      "badge": 101911,
+      "home": true,
+      "competition": "Saudi Pro League",
+      "date": "2027-05-06",
+      "kickoff": null,
+      "provisional": true
+    },
+    {
+      "id": 1000021637,
+      "opponent": "Al Qadsiah",
+      "badge": 101919,
+      "home": false,
+      "competition": "Saudi Pro League",
+      "date": "2027-05-12",
+      "kickoff": null,
+      "provisional": true
+    },
+    {
+      "id": 1000021646,
+      "opponent": "Al Shabab",
+      "badge": 101916,
+      "home": false,
+      "competition": "Saudi Pro League",
+      "date": "2027-05-20",
+      "kickoff": null,
+      "provisional": true
+    },
+    {
+      "id": 1000021653,
+      "opponent": "Al-Fayha",
+      "badge": 582749,
+      "home": true,
+      "competition": "Saudi Pro League",
+      "date": "2027-05-24",
+      "kickoff": null,
+      "provisional": true
+    },
+    {
+      "id": 1000021661,
+      "opponent": "Al Hilal",
+      "badge": 2529,
+      "home": false,
+      "competition": "Saudi Pro League",
+      "date": "2027-05-28",
+      "kickoff": null,
+      "provisional": true
+    }
+  ]
+}

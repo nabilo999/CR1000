@@ -1,0 +1,16 @@
+{
+  "name": "cr1000",
+  "private": true,
+  "engines": { "node": ">=22.19.0" },
+  "scripts": {
+    "start": "node serve.cjs",
+    "build": "node scripts/hosting.cjs build",
+    "test": "node --test scripts/hosting.test.cjs",
+    "login": "node --use-system-ca node_modules/firebase-tools/lib/bin/firebase.js login",
+    "check-plan": "node --use-system-ca scripts/hosting.cjs check",
+    "deploy": "node --use-system-ca scripts/hosting.cjs deploy"
+  },
+  "devDependencies": {
+    "firebase-tools": "16.0.1"
+  }
+}

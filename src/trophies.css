@@ -1,0 +1,110 @@
+#museum{width:var(--content);margin:auto;padding-block:clamp(32px,3.8vw,65px) 60px;overflow-wrap:anywhere}
+.museum-title{text-align:center;margin-bottom:clamp(32px,3.6vw,56px);text-transform:uppercase}
+.museum-title p{font:700 clamp(11px,1vw,16px)/1.4 var(--heavy);letter-spacing:.43em;color:var(--yellow);padding-left:.43em;width:fit-content;margin:auto}
+.museum-title p::before{inset:-1.35em -24%}
+.museum-title h1{font:700 clamp(34px,4.3vw,70px)/1.13 var(--heavy);letter-spacing:-.045em;width:fit-content;margin:6px auto 0;position:relative}
+@media(prefers-reduced-motion:no-preference) and (forced-colors:none){
+ @supports(background-clip:text){
+  .museum-title h1{
+   background:linear-gradient(110deg,#f4f4f4 40%,#ffda76 47%,#fff 49%,#fff 51%,#ffda76 53%,#f4f4f4 60%) 100% 0/300% 100%;
+   background-clip:text;color:transparent;animation:cabinet-glint 6s ease-in-out infinite;
+  }
+ }
+}
+@keyframes cabinet-glint{0%,30%{background-position:100% 0}65%,100%{background-position:0 0}}
+.gallery+.gallery{margin-top:clamp(56px,6vw,96px)}
+.gallery-heading{display:flex;align-items:baseline;gap:16px;margin-bottom:clamp(26px,2.6vw,44px)}
+.gallery-heading h2{font:780 clamp(21px,1.85vw,30px)/1.18 Inter,sans-serif;text-transform:none;letter-spacing:-.045em}
+.gallery-heading span{color:#aaa;font:700 14px var(--heavy);letter-spacing:.07em;text-transform:uppercase}
+#museum ul{padding:0;margin:0;list-style:none}
+.shelf{display:flex;flex-wrap:wrap;justify-content:center;row-gap:clamp(36px,4vw,65px)}
+#museum .shelf+.shelf{margin-top:clamp(38px,4vw,65px)}
+.exhibit{width:20%;text-align:center;position:relative;padding:0 .4%;display:flex;flex-direction:column;align-items:center}
+.shoes .exhibit,.country .exhibit{width:24%}
+.artifact{display:block;position:relative;isolation:isolate;flex:none;height:clamp(95px,9vw,135px);width:93%;margin:0 auto 16px}
+.prestige .artifact{height:clamp(124px,12.8vw,202px);margin-bottom:20px}
+.shoes .artifact{height:clamp(104px,10vw,155px);margin-bottom:8px}
+.artifact::before{content:'';position:absolute;inset:-17% -12%;z-index:-1;background:radial-gradient(ellipse closest-side,#ffbd3840,#ffb12117 53%,transparent);opacity:0;transition:opacity .38s}
+.prestige .artifact::before{opacity:.78}
+.shoes .artifact::before{opacity:.45}
+.cutout,.cutout::after{position:absolute;inset:0;display:block}
+.cutout{background:var(--piece) center/contain no-repeat;transition:transform .36s cubic-bezier(.22,.7,.28,1),filter .36s}
+.cutout::after{content:'';mask:var(--piece) center/contain no-repeat;background:linear-gradient(114deg,transparent 41%,#fff3 46%,#fff9 49%,#fff2 54%,transparent 60%) 100% 0/350% 100% no-repeat;opacity:0}
+@media(hover:hover){
+ #museum li:hover>.artifact::before{opacity:1}
+ #museum li:hover>.artifact .cutout{transform:translateY(-4px) scale(1.055);filter:brightness(1.1)}
+ #museum li:hover>.artifact .cutout::after{animation:polish .86s ease-in-out}
+}
+@keyframes polish{0%{opacity:0;background-position:100% 0}25%,75%{opacity:1}100%{opacity:0;background-position:0 0}}
+@media(prefers-reduced-motion:reduce){
+ #museum .cutout,#museum .artifact::before{transition:none}
+ #museum li:hover>.artifact .cutout{transform:none}
+ #museum li:hover>.artifact .cutout::after{animation:none}
+}
+.inscription{font:700 clamp(14px,1.2vw,19px)/1.2 var(--heavy);letter-spacing:.055em;color:var(--yellow);margin-bottom:5px}
+#museum h3{font:720 clamp(14px,1.15vw,18px)/1.24 Inter,sans-serif;letter-spacing:-.032em;text-wrap:balance}
+#museum .prestige h3{font-size:clamp(16px,1.45vw,23px)}
+.affiliation,.exhibit time,.exhibit small{font-size:clamp(12px,1vw,15px);line-height:1.5}
+.affiliation{color:#ddd;margin-top:7px}
+.exhibit time,.exhibit small{color:#aaa}
+.exhibit small{font-size:12px;margin-top:2px}
+.collection,.ledger{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 4%}
+.entry{border-left:1px solid #373737;padding-left:16px}
+.minor .artifact{height:clamp(80px,7vw,108px)}
+#museum .minor h3{font-size:clamp(14px,1.1vw,16px)}
+.minor .inscription{font-size:14px}
+.match-shelf .art-arab23 .cutout{inset:17% 0 0}
+.entry p,.ledger p{color:#c5c5c5;font-size:13px;line-height:1.55;margin-top:5px}
+.entry p span,.ledger p span{color:#aaa}
+#museum .collection h3,#museum .ledger h3{font-size:15px}
+#museum .ledger{gap:18px 4%;margin-block:24px}
+.ledger li{border-top:1px solid #282828;padding-top:15px}
+.ledger time{display:block;color:var(--yellow);font:700 14px var(--heavy);margin-bottom:5px}
+#museum .match-shelf .artifact{height:clamp(88px,8vw,128px)}
+#museum .match-shelf .exhibit{justify-content:flex-start}
+#museum .match-shelf h3{font-size:16px}
+.museum-note,#museum details{font-size:14px;color:#bcbcbc;line-height:1.65;max-width:78ch}
+#museum details{margin-top:52px}
+#museum details p{margin-top:12px}
+#museum summary{cursor:pointer;color:#eee;font-weight:650}
+#museum a{color:#ddd;text-underline-offset:3px}
+#museum a:hover{color:var(--yellow)}
+@media(max-width:1080px){
+ #museum{width:91%}
+ .collection,.ledger{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+ .exhibit,.country .exhibit{width:33.333%}
+ .shoes .exhibit{width:50%}
+ .gallery-heading{gap:10px;flex-wrap:wrap}
+ .prestige .artifact{height:clamp(96px,22vw,142px)}
+ #museum .prestige h3{font-size:15px}
+ .artifact{height:85px}
+}
+@media(max-width:560px){
+ .exhibit,.country .exhibit{width:50%;padding-inline:8px}
+ .exhibit h3{text-wrap:balance}
+ .collection,.ledger{grid-template-columns:1fr}
+ #museum .collection{gap:24px}
+ .gallery-heading span{font-size:12px}
+ .gallery-heading h2{font-size:20px}
+ .artifact{margin-bottom:12px}
+ .prestige .artifact{height:115px;margin-bottom:14px}
+}
+#museum .rating-history{max-width:none}
+.match-shelf .inscription{font-size:13px;letter-spacing:0}
+.art-cwSilver .cutout{filter:saturate(.15)}
+#museum .museum-note+.collection{margin-top:24px}
+#museum .honour-group{max-width:none;margin-top:0;border-bottom:1px solid #292929}
+#museum .museum-note+.honour-group{margin-top:20px}
+.honour-group summary{display:flex;align-items:center;gap:16px;list-style:none;padding:18px 0;font-size:16px}
+.honour-group summary::-webkit-details-marker{display:none}
+.honour-group summary::after{content:'';width:8px;height:8px;flex:none;margin:0 6px 4px 0;border:solid var(--yellow);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.honour-group[open] summary::after{transform:rotate(225deg);margin-block:4px 0}
+#museum .honour-group summary:hover,#museum .honour-group summary:focus-visible{color:var(--yellow)}
+.honour-count{flex:none;margin-left:auto;color:#aaa;font:700 16px var(--heavy);font-variant-numeric:tabular-nums}
+#museum .honour-group .collection{margin-block:10px 26px}
+#museum .honour-group .entry p{margin-top:5px}
+#museum .honour-group .ledger{margin-top:0}
+.art-iccMvp .cutout{inset:14% 0 0}
+.art-cnid18 .cutout{filter:drop-shadow(0 0 3px #ffffff42)}
