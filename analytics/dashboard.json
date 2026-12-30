@@ -1,0 +1,450 @@
+{
+  "title": "CR1000 | Audience and availability",
+  "description": "CR1000 production traffic. Totals include today in UTC. Returning means a new visit after at least 30 minutes away. No browser replay.",
+  "layout_type": "ordered",
+  "reflow_type": "fixed",
+  "widgets": [
+    {
+      "definition": {
+        "type": "note",
+        "background_color": "gray",
+        "font_size": "14",
+        "content": "**CR1000**  ·  External checks every 15 minutes  ·  Audience counts cover opted-in browsers only. Use the past hour for the latest snapshot."
+      },
+      "layout": {
+        "x": 0,
+        "y": 0,
+        "width": 12,
+        "height": 1
+      }
+    },
+    {
+      "definition": {
+        "type": "timeseries",
+        "title": "External HTTP response time by test",
+        "requests": [
+          {
+            "q": "avg:synthetics.http.response.time{*} by {test_name}",
+            "display_type": "line",
+            "style": {
+              "palette": "dog_classic",
+              "line_type": "solid",
+              "line_width": "normal"
+            }
+          }
+        ]
+      },
+      "layout": {
+        "x": 0,
+        "y": 1,
+        "width": 6,
+        "height": 3
+      }
+    },
+    {
+      "definition": {
+        "type": "timeseries",
+        "title": "External runs by test",
+        "requests": [
+          {
+            "q": "sum:synthetics.test_runs{*} by {test_name}.as_count()",
+            "display_type": "line",
+            "style": {
+              "palette": "cool",
+              "line_type": "solid",
+              "line_width": "normal"
+            }
+          }
+        ]
+      },
+      "layout": {
+        "x": 6,
+        "y": 1,
+        "width": 6,
+        "height": 3
+      }
+    },
+    {
+      "definition": {
+        "type": "query_value",
+        "title": "Unique browsers today · UTC",
+        "autoscale": true,
+        "precision": 0,
+        "requests": [
+          {
+            "response_format": "scalar",
+            "queries": [
+              {
+                "name": "a",
+                "data_source": "metrics",
+                "aggregator": "last",
+                "query": "max:cr1000.visitors.d1{env:prod}"
+              }
+            ],
+            "formulas": [
+              {
+                "formula": "a"
+              }
+            ]
+          }
+        ]
+      },
+      "layout": {
+        "x": 0,
+        "y": 4,
+        "width": 3,
+        "height": 2
+      }
+    },
+    {
+      "definition": {
+        "type": "query_value",
+        "title": "Unique browsers · 7 days",
+        "autoscale": true,
+        "precision": 0,
+        "requests": [
+          {
+            "response_format": "scalar",
+            "queries": [
+              {
+                "name": "a",
+                "data_source": "metrics",
+                "aggregator": "last",
+                "query": "max:cr1000.visitors.d7{env:prod}"
+              }
+            ],
+            "formulas": [
+              {
+                "formula": "a"
+              }
+            ]
+          }
+        ]
+      },
+      "layout": {
+        "x": 3,
+        "y": 4,
+        "width": 3,
+        "height": 2
+      }
+    },
+    {
+      "definition": {
+        "type": "query_value",
+        "title": "Unique browsers · 30 days",
+        "autoscale": true,
+        "precision": 0,
+        "requests": [
+          {
+            "response_format": "scalar",
+            "queries": [
+              {
+                "name": "a",
+                "data_source": "metrics",
+                "aggregator": "last",
+                "query": "max:cr1000.visitors.d30{env:prod}"
+              }
+            ],
+            "formulas": [
+              {
+                "formula": "a"
+              }
+            ]
+          }
+        ]
+      },
+      "layout": {
+        "x": 6,
+        "y": 4,
+        "width": 3,
+        "height": 2
+      }
+    },
+    {
+      "definition": {
+        "type": "query_value",
+        "title": "Returning browsers · 30 days",
+        "autoscale": true,
+        "precision": 0,
+        "requests": [
+          {
+            "response_format": "scalar",
+            "queries": [
+              {
+                "name": "a",
+                "data_source": "metrics",
+                "aggregator": "last",
+                "query": "max:cr1000.returning.d30{env:prod}"
+              }
+            ],
+            "formulas": [
+              {
+                "formula": "a"
+              }
+            ]
+          }
+        ]
+      },
+      "layout": {
+        "x": 9,
+        "y": 4,
+        "width": 3,
+        "height": 2
+      }
+    },
+    {
+      "definition": {
+        "type": "query_table",
+        "title": "Tab popularity · 30 days",
+        "has_search_bar": "never",
+        "requests": [
+          {
+            "queries": [
+              {
+                "name": "q0",
+                "data_source": "metrics",
+                "aggregator": "last",
+                "query": "max:cr1000.tab.visitors.d30{env:prod} by {tab}"
+              },
+              {
+                "name": "q1",
+                "data_source": "metrics",
+                "aggregator": "last",
+                "query": "max:cr1000.tab.engaged.d30{env:prod} by {tab}"
+              },
+              {
+                "name": "q2",
+                "data_source": "metrics",
+                "aggregator": "last",
+                "query": "max:cr1000.tab.seconds.d30{env:prod} by {tab}"
+              },
+              {
+                "name": "q3",
+                "data_source": "metrics",
+                "aggregator": "last",
+                "query": "max:cr1000.tab.average.d30{env:prod} by {tab}"
+              }
+            ],
+            "formulas": [
+              {
+                "formula": "q0",
+                "alias": "Unique browsers"
+              },
+              {
+                "formula": "q1",
+                "alias": "Interacted"
+              },
+              {
+                "formula": "q2",
+                "alias": "Active seconds"
+              },
+              {
+                "formula": "q3",
+                "alias": "Seconds per browser"
+              }
+            ],
+            "response_format": "scalar"
+          }
+        ]
+      },
+      "layout": {
+        "x": 0,
+        "y": 6,
+        "width": 12,
+        "height": 3
+      }
+    },
+    {
+      "definition": {
+        "type": "query_value",
+        "title": "New browsers · 30 days",
+        "autoscale": true,
+        "precision": 0,
+        "requests": [
+          {
+            "response_format": "scalar",
+            "queries": [
+              {
+                "name": "a",
+                "data_source": "metrics",
+                "aggregator": "last",
+                "query": "max:cr1000.new.d30{env:prod}"
+              }
+            ],
+            "formulas": [
+              {
+                "formula": "a"
+              }
+            ]
+          }
+        ]
+      },
+      "layout": {
+        "x": 0,
+        "y": 9,
+        "width": 3,
+        "height": 2
+      }
+    },
+    {
+      "definition": {
+        "type": "query_value",
+        "title": "Visits · 30 days",
+        "autoscale": true,
+        "precision": 0,
+        "requests": [
+          {
+            "response_format": "scalar",
+            "queries": [
+              {
+                "name": "a",
+                "data_source": "metrics",
+                "aggregator": "last",
+                "query": "max:cr1000.visits.d30{env:prod}"
+              }
+            ],
+            "formulas": [
+              {
+                "formula": "a"
+              }
+            ]
+          }
+        ]
+      },
+      "layout": {
+        "x": 3,
+        "y": 9,
+        "width": 3,
+        "height": 2
+      }
+    },
+    {
+      "definition": {
+        "type": "query_value",
+        "title": "Video starts · 30 days",
+        "autoscale": true,
+        "precision": 0,
+        "requests": [
+          {
+            "response_format": "scalar",
+            "queries": [
+              {
+                "name": "a",
+                "data_source": "metrics",
+                "aggregator": "last",
+                "query": "max:cr1000.plays.d30{env:prod}"
+              }
+            ],
+            "formulas": [
+              {
+                "formula": "a"
+              }
+            ]
+          }
+        ]
+      },
+      "layout": {
+        "x": 6,
+        "y": 9,
+        "width": 3,
+        "height": 2
+      }
+    },
+    {
+      "definition": {
+        "type": "query_value",
+        "title": "Failed starts · 30 days",
+        "autoscale": true,
+        "precision": 2,
+        "custom_unit": "%",
+        "requests": [
+          {
+            "response_format": "scalar",
+            "queries": [
+              {
+                "name": "a",
+                "data_source": "metrics",
+                "aggregator": "last",
+                "query": "max:cr1000.failure_pct.d30{env:prod}"
+              }
+            ],
+            "formulas": [
+              {
+                "formula": "a"
+              }
+            ]
+          }
+        ]
+      },
+      "layout": {
+        "x": 9,
+        "y": 9,
+        "width": 3,
+        "height": 2
+      }
+    },
+    {
+      "definition": {
+        "type": "query_table",
+        "title": "Oracle checks · 30 days · outages of the VM itself may be missed",
+        "has_search_bar": "never",
+        "requests": [
+          {
+            "queries": [
+              {
+                "name": "q0",
+                "data_source": "metrics",
+                "aggregator": "last",
+                "query": "max:cr1000.probe.uptime.d30{env:prod} by {target}"
+              },
+              {
+                "name": "q1",
+                "data_source": "metrics",
+                "aggregator": "last",
+                "query": "max:cr1000.probe.incidents.d30{env:prod} by {target}"
+              },
+              {
+                "name": "q2",
+                "data_source": "metrics",
+                "aggregator": "last",
+                "query": "max:cr1000.probe.minutes.d30{env:prod} by {target}"
+              },
+              {
+                "name": "q3",
+                "data_source": "metrics",
+                "aggregator": "last",
+                "query": "max:cr1000.probe.ms.d30{env:prod} by {target}"
+              }
+            ],
+            "formulas": [
+              {
+                "formula": "q0",
+                "alias": "Passed (%)"
+              },
+              {
+                "formula": "q1",
+                "alias": "Outages"
+              },
+              {
+                "formula": "q2",
+                "alias": "Est. minutes down"
+              },
+              {
+                "formula": "q3",
+                "alias": "Mean response (ms)"
+              }
+            ],
+            "response_format": "scalar"
+          }
+        ]
+      },
+      "layout": {
+        "x": 0,
+        "y": 11,
+        "width": 12,
+        "height": 3
+      }
+    }
+  ],
+  "template_variables": []
+}

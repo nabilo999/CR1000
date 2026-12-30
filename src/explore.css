@@ -38,7 +38,7 @@ body:has(#dayDialog[open]){overflow:hidden}
 /* Statistics */
 .teamLabel{min-width:0;display:flex;align-items:center;gap:10px}
 .teamLabel span{overflow-wrap:anywhere}
-.crest{flex:none;width:24px;height:24px;background:center/contain no-repeat}
+.crest{flex:none;width:24px;height:24px;object-fit:contain}
 .crest-juventus,.crest-derbycounty,.crest-tottenhamhotspur{filter:brightness(0) invert(1)}
 .picker{position:relative}
 .pickerButton{min-width:0;justify-content:space-between;font-weight:530;text-align:left;letter-spacing:0}

@@ -35,3 +35,10 @@
  #aboutPage p{font-size:14px}
  .author{font-size:13px;gap:14px}
 }
+#usageChoice{display:flex;gap:8px 18px;flex-wrap:wrap;align-items:center;justify-content:center;background:#131313;padding:12px 16px;color:#ddd;font-size:13px;text-align:center;line-height:1.45}
+#usageChoice a{color:var(--yellow)}
+#usageChoice button,#usageToggle{padding:7px 14px;border:1px solid #666;border-radius:5px;margin:0 4px;color:white}
+#usageChoice button:hover,#usageToggle:hover{border-color:var(--yellow)}
+#usageInfo{margin-top:32px}
+#usageInfo p{margin:12px 0}
+#usageToggle{margin:0}

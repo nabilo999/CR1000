@@ -1,5 +1,7 @@
 # CR1000 launch checklist
 
+This is the standalone Firebase release. The separate [Cloudflare and Oracle deployment](MIGRATION.md) can be prepared without replacing it. Keep the Firebase release on Spark while testing.
+
 Use classic **Firebase Hosting** on the **Spark** plan. The free address is `https://PROJECT_ID.web.app`. GitHub is optional for source backup. A clone alone cannot deploy because the MP4s stay on this computer.
 
 ## What the owner needs to do

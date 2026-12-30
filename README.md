@@ -15,6 +15,8 @@ node serve.cjs
 
 The local server needs no package installation. For the static release and Firebase tooling, see [Deployment and the zero-cost limit](DEPLOY.md).
 
+The initial page loads the archive and fixture data. Stats, Trophies, Arcade and About load separate generated modules on first use. Keep `features/` alongside the generated archive files. For the optional Cloudflare Pages and Oracle video setup see [Hosting migration](MIGRATION.md).
+
 Open [the local archive](http://127.0.0.1:4992/). To start it again on Windows, double-click **Open CR1000.cmd** and leave the server window open. Alternatively, run `node serve.cjs` from this folder. Node.js is the only runtime dependency. All fonts and media are local.
 
 ## About and credits

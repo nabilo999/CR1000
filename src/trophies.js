@@ -20,9 +20,18 @@ function buildMuseum(){
   gallery.append(heading);
   room.append(gallery);
  }
+ const images='IntersectionObserver' in window?new IntersectionObserver(entries=>{
+  for(const {target,isIntersecting} of entries)if(isIntersecting){
+   images.unobserve(target);
+   target.style.setProperty('--piece',target.dataset.art);
+  }
+ },{rootMargin:'450px'}):null;
  function picture(id){
   const image=element('span','artifact art-'+id);
   image.setAttribute('aria-hidden','true');
+  image.dataset.art='url("/trophies/'+id+'.webp")';
+  if(images)images.observe(image);
+  else image.style.setProperty('--piece',image.dataset.art);
   image.append(element('span','cutout'));
   return image;
  }

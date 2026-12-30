@@ -77,6 +77,10 @@
   </nav>
  </div>
 </header>
+<aside id="usageChoice" aria-label="Optional analytics" hidden>
+ <span>Allow a random browser ID to count visits, time by tab and clip plays? <a href="#about">Details</a></span>
+ <div><button id="usageYes">Allow</button><button id="usageNo">No thanks</button></div>
+</aside>
 <main>
 <section id="archive" aria-label="Goal archive">
  <div class="hero">
@@ -159,6 +163,11 @@
     <img src="/digits/7.png" alt="" width="900" height="768">
    </div>
   </div>
+  <section id="usageInfo" hidden>
+   <h2>Optional analytics</h2>
+   <p>With your permission, CR1000 saves a random ID in this browser for 90 days to estimate new and returning visitors. The archive server keeps visits, tab use, active time and playback counts for up to 90 days. Goal popularity is tallied separately. The analytics database stores no IP addresses, birthdays or search terms. Only totals go to Datadog. You can use every feature with analytics off.</p>
+   <button id="usageToggle"></button>
+  </section>
   <section aria-labelledby="sourceHeading">
    <h2 id="sourceHeading">Sources &amp; credits</h2>
    <div id="sourceGroups"></div>

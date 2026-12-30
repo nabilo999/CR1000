@@ -1,16 +1,27 @@
 {
   "name": "cr1000",
   "private": true,
-  "engines": { "node": ">=22.19.0" },
+  "engines": {
+    "node": ">=22.19.0"
+  },
   "scripts": {
     "start": "node serve.cjs",
     "build": "node scripts/hosting.cjs build",
-    "test": "node --test scripts/hosting.test.cjs",
+    "test": "node --test scripts/hosting.test.cjs media/server.test.cjs analytics/browser.test.cjs",
+    "pages:build": "node scripts/pages.cjs",
+    "pages:deploy": "node --use-system-ca scripts/pages.cjs --deploy",
+    "media:prepare": "node media/prepare.cjs",
+    "media:optimize": "node media/optimize.cjs",
+    "media:verify": "node media/verify.cjs",
+    "media:stage": "npm run media:verify && node media/prepare.cjs --optimized",
+    "media:capacity": "node media/capacity.cjs --optimized",
+    "media:check": "node media/check.cjs",
     "login": "node --use-system-ca node_modules/firebase-tools/lib/bin/firebase.js login",
     "check-plan": "node --use-system-ca scripts/hosting.cjs check",
     "deploy": "node --use-system-ca scripts/hosting.cjs deploy"
   },
   "devDependencies": {
-    "firebase-tools": "16.0.1"
+    "firebase-tools": "16.0.1",
+    "wrangler": "4.177.0"
   }
 }

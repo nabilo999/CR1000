@@ -2,6 +2,12 @@ const $=id=>document.getElementById(id);
 const dialog=$('player'), video=document.querySelector('video'), grid=$('grid');
 const milestones=n=>n===1||n%100===0;
 const available=new Set(allNumbers);
+function setClip(player,n,manual=false){
+ usage.clip(player,manual?n:0);
+ if(mediaOrigin)player.crossOrigin='anonymous';
+ const version=[mediaOrigin?'opt1':'',revisions[n]].filter(Boolean).join('-');
+ player.src=mediaOrigin+'/clips/'+String(n).padStart(4,'0')+'.mp4'+(version?'?v='+encodeURIComponent(version):'');
+}
 let active=0, serial=0, loadingTimer, view='all', queue=allNumbers, choices=allNumbers;
 const byNumber=new Map();
 const icon=(id,symbol,label)=>{
@@ -45,7 +51,7 @@ function start(){
   if(video.error)failure();else controls();
  });
 }
-function openClip(n,sequence=allNumbers){
+function openClip(n,sequence=allNumbers,manual=true){
  if(!Number.isInteger(n)||n<1||!available.has(n)||!sequence.includes(n))return;
  selectGoal(n);queue=sequence;
  serial++;active=n;
@@ -56,7 +62,7 @@ function openClip(n,sequence=allNumbers){
  $('failure').hidden=true;$('resume').hidden=true;
  if(!dialog.open){dialog.showModal();document.body.classList.add('watching')}
  busy(true);
- video.src='/clips/'+String(n).padStart(4,'0')+'.mp4'+(revisions[n]?'?v='+revisions[n]:'');
+ setClip(video,n,manual);
  start();
  time();
 }
@@ -73,7 +79,7 @@ dialog.onclick=e=>{
  const r=dialog.getBoundingClientRect();
  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeClip();
 };
-function advance(step){openClip(queue[queue.indexOf(active)+step],queue)}
+function advance(step,manual=true){openClip(queue[queue.indexOf(active)+step],queue,manual)}
 function toggle(){
  if(video.error)openClip(active,queue);
  else if(video.paused){if(video.ended)video.currentTime=0;start()}
@@ -96,7 +102,7 @@ video.onpause=()=>{if(video.paused){busy(false);controls()}};
 video.ontimeupdate=video.onloadedmetadata=time;
 video.onerror=failure;
 video.onended=()=>{
- if($('continuous').checked&&!$('next').disabled)advance(1);
+ if($('continuous').checked&&!$('next').disabled)advance(1,false);
  else controls();
 };
 document.addEventListener('keydown',e=>{

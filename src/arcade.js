@@ -313,7 +313,7 @@ const arcadeView=(()=>{
   submit.disabled=true;
   foot.append(submit);
   clip.muted=true;
-  clip.src='/clips/'+String(n).padStart(4,'0')+'.mp4'+(revisions[n]?'?v='+revisions[n]:'');
+  setClip(clip,n);
   play();
  }
  return show=>{

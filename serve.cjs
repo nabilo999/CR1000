@@ -16,6 +16,8 @@ const files = new Map([
   ['/roboto-condensed.woff2',['roboto-condensed.woff2','font/woff2']],
 ]);
 for(let n=0;n<10;n++)files.set('/digits/'+n+'.png',['digits/'+n+'.png','image/png']);
+for(const name of ['arcade','about','trophies','stats'])
+  files.set('/features/'+name+'.js',['features/'+name+'.js','text/javascript; charset=utf-8']);
 // Only refresh when someone uses the archive. Failed checks keep the last good copy.
 let checkAfter=Date.parse(require('./src/fixtures.json').updated)+6*3600000;
 function refreshIfDue(){
@@ -32,7 +34,9 @@ const server = http.createServer((req,res)=>{
   const clip = /^\/clips\/(\d{4})\.mp4$/.exec(url);
   if(url==='/fixtures.json')refreshIfDue();
   const badge=/^\/badges\/(\d+)\.png$/.exec(url);
-  const record = clip ? [url.slice(1),'video/mp4'] : badge ? ['assets/fixtures/'+badge[1]+'.png','image/png'] : files.get(url);
+  const art=/^\/trophies\/[\w-]+\.webp$/.test(url)?'image/webp':/^\/crests\/[a-z0-9]+\.png$/.test(url)?'image/png':null;
+  const record = clip ? [url.slice(1),'video/mp4'] : badge ? ['assets/fixtures/'+badge[1]+'.png','image/png'] :
+    art ? ['assets'+url,art] : files.get(url);
   if(!record) return res.writeHead(404).end();
   const file=path.join(__dirname,record[0]);
   fs.stat(file,(err,stat)=>{

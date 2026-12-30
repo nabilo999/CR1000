@@ -9,6 +9,36 @@
 !/serve.cjs
 !/Open CR1000.cmd
 !/Sign in to Firebase.cmd
+!/Sign in to Cloudflare.cmd
+!/MIGRATION.md
+!/media/
+/media/*
+!/media/capacity.cjs
+!/media/check.cjs
+!/media/install.sh
+!/media/nginx.conf
+!/media/optimize.cjs
+!/media/prepare.cjs
+!/media/server.cjs
+!/media/server.test.cjs
+!/media/verify.cjs
+!/analytics/
+/analytics/*
+!/analytics/browser.test.cjs
+!/analytics/collector.py
+!/analytics/configure.py
+!/analytics/connect.py
+!/analytics/dashboard.cjs
+!/analytics/dashboard.json
+!/analytics/install.sh
+!/analytics/README.md
+!/analytics/report.html
+!/analytics/report.py
+!/analytics/test_usage.py
+!/analytics/usage.conf
+!/analytics/view.cjs
+!/CR1000 Report.cmd
+!/Connect Datadog.cmd
 !/index.html
 !/goals.json
 !/clips.json
@@ -47,10 +77,16 @@
 !/scripts/fixtures.cjs
 !/scripts/hosting.cjs
 !/scripts/hosting.test.cjs
+!/scripts/pages.cjs
 
 # Local media, generated output and tool state stay out of Git.
 /clips/
 /dist/
+/features/
+/pages-dist/
+/media-upload/
+/media-optimized/
+/.wrangler/
 /archive.js
 /archive.css
 /work/

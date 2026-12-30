@@ -3,39 +3,51 @@ const fs = require('node:fs');
 const path = require('node:path');
 const {execFileSync} = require('node:child_process');
 const root = path.resolve(__dirname, '..');
-const output = path.join(root, 'dist');
 const readJSON = file => JSON.parse(fs.readFileSync(path.join(root, file), 'utf8'));
 
 // Only the files that serve.cjs exposes, plus the font licences.
-function build() {
-  execFileSync(process.execPath, ['scripts/build.cjs'], {cwd: root, stdio: 'inherit'});
+function build(mediaOrigin='') {
+  if(mediaOrigin && (!/^https:\/\/[a-z0-9.-]+\.[a-z]{2,}$/.test(mediaOrigin) || new URL(mediaOrigin).origin!==mediaOrigin))
+    throw Error('Use a bare HTTPS media origin.');
+  const output=path.join(root,mediaOrigin?'pages-dist':'dist');
+  execFileSync(process.execPath, ['scripts/build.cjs',...(mediaOrigin?['--frontend-only']:[])], {cwd: root, stdio: 'inherit'});
   const files = new Map();
   const add = (dest, src = dest) => files.set(dest, src);
   for (const file of ['index.html','archive.css','archive.js','cover.png',
     'anton.woff2','inter.woff2','chakra-petch.woff2','roboto-condensed.woff2',
     'Anton-LICENSE.txt','Inter-LICENSE.txt','chakra-petch-LICENSE.txt','roboto-condensed-LICENSE.txt']) add(file);
   for (let i = 0; i < 10; i++) add('digits/' + i + '.png');
+  for(const name of ['stats','arcade','about','trophies']) add('features/'+name+'.js');
+  for(const [dir,pattern] of [['crests',/^[a-z0-9]+\.png$/],['trophies',/^[\w-]+\.webp$/]]) {
+    for(const file of fs.readdirSync(path.join(root,'assets',dir)))
+      if(pattern.test(file)) add(dir+'/'+file,'assets/'+dir+'/'+file);
+  }
   add('fixtures.json', 'src/fixtures.json');
   for (const {badge} of readJSON('src/fixtures.json').games) {
     if (!/^\d+$/.test(badge)) throw Error('Invalid badge ID');
     add('badges/' + badge + '.png', 'assets/fixtures/' + badge + '.png');
   }
-  const clips = readJSON('clips.json');
+  const clips = mediaOrigin ? [] : readJSON('clips.json');
   for (const {file} of clips) {
     if (!/^clips\/\d{4}\.mp4$/.test(file)) throw Error('Unexpected clip path');
     add(file);
   }
   const bundle = fs.readFileSync(path.join(root, 'archive.js'), 'utf8');
   if (!bundle.includes('const archivePreview=false;')) throw Error('Disable the full preview before release.');
+  const player = bundle.replace('const mediaOrigin="";','const mediaOrigin='+JSON.stringify(mediaOrigin)+';');
+  const version = require('node:crypto').createHash('sha256').update(player).digest('hex').slice(0,16);
   // Refuse to follow links or publish extra files left over from a prior build.
-  for (const dir of ['', 'badges', 'digits', 'clips']) {
+  const dirs=['badges','digits','features','crests','trophies'];
+  if(!mediaOrigin)dirs.push('clips');
+  for (const dir of ['', ...dirs]) {
     const folder = path.join(output, dir);
     if (!fs.existsSync(folder)) fs.mkdirSync(folder);
     if (!fs.lstatSync(folder).isDirectory()) throw Error('Expected a real directory: ' + folder);
     for (const item of fs.readdirSync(folder, {withFileTypes:true})) {
-      if (!dir && item.isDirectory() && ['badges','digits','clips'].includes(item.name)) continue;
+      if (!dir && item.isDirectory() && dirs.includes(item.name)) continue;
       const dest = path.posix.join(dir,item.name);
-      if (!item.isFile() || !files.has(dest)) throw Error('Unexpected release file. Review dist/' + dest);
+      if (!dir && mediaOrigin && item.isFile() && ['_headers','404.html'].includes(dest)) continue;
+      if (!item.isFile() || !files.has(dest)) throw Error('Unexpected release file. Review ' + path.join(output,dest));
     }
   }
   let bytes = 0;
@@ -46,11 +58,33 @@ function build() {
     bytes += stat.size;
     // Never write through an existing link. Hard links avoid a second 3.5 GB copy.
     if (fs.existsSync(to)) fs.unlinkSync(to);
-    if (dest.startsWith('clips/')) fs.linkSync(from,to);
+    if(mediaOrigin && dest==='archive.js'){
+      if(!bundle.includes('const mediaOrigin="";')) throw Error('Missing player configuration');
+      fs.writeFileSync(to,player,{flag:'wx'});
+    }else if(mediaOrigin && dest==='index.html'){
+      const html=fs.readFileSync(from,'utf8');
+      if(!html.includes('src="/archive.js"')) throw Error('Missing player script');
+      fs.writeFileSync(to,html.replace('src="/archive.js"','src="/archive.js?v='+version+'"'),{flag:'wx'});
+    }else if (dest.startsWith('clips/')) fs.linkSync(from,to);
     else fs.copyFileSync(from,to,fs.constants.COPYFILE_EXCL);
   }
   if (bytes >= 10e9) throw Error('This release alone reaches the free Hosting storage limit.');
-  console.log('Ready in dist/ — ' + files.size + ' files, ' + clips.length + ' clips, ' + bytes + ' bytes.');
+  if(mediaOrigin){
+    const headers=securityHeaders(mediaOrigin);
+    const rules=['/*',...headers.map(h=>'  '+h.key+': '+h.value)];
+    for(const dir of ['crests','trophies','digits','badges'])rules.push('/'+dir+'/*','  Cache-Control: public, max-age=604800');
+    rules.push('/fixtures.json','  Cache-Control: no-cache');
+    fs.writeFileSync(path.join(output,'_headers'),rules.join('\n')+'\n');
+    fs.writeFileSync(path.join(output,'404.html'),'<!doctype html><a href="/">Return to CR1000</a>');
+  }
+  console.log('Ready in '+path.basename(output)+'/ — ' + files.size + ' assets, ' + clips.length + ' local clips, ' + bytes + ' bytes.');
+}
+function securityHeaders(origin=''){
+  return [
+    {key:'X-Content-Type-Options',value:'nosniff'},
+    {key:'Referrer-Policy',value:'strict-origin-when-cross-origin'},
+    {key:'Content-Security-Policy',value:"default-src 'self'; media-src 'self'"+(origin?' '+origin:'')+(origin==='https://media.cr1000.me'?"; connect-src 'self' https://media.cr1000.me/usage":"")+"; img-src 'self' data:; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'; object-src 'none'; base-uri 'none'"}
+  ];
 }
 
 function validateProject(id) {
@@ -77,9 +111,9 @@ async function billingInfo(id) {
   auth.setActiveAccount(options,account);
   await requireAuth(options);
   const client = new Client({urlPrefix:'https://cloudbilling.googleapis.com',apiVersion:'v1'});
-  const res = await client.get('/projects/' + id + '/billingInfo', {
-    headers:{'x-goog-user-project':id}, timeout:20000
-  });
+  // Use the signed-in CLI's API quota. The target Spark project need not
+  // enable Cloud Billing API just to verify its own billing status.
+  const res = await client.get('/projects/' + id + '/billingInfo', {timeout:20000});
   return res.body;
 }
 
@@ -89,12 +123,12 @@ function publish(id) {
   const hosting = {
     site:id, public:'dist',
     headers:[
-      {source:'**',headers:[
-        {key:'X-Content-Type-Options',value:'nosniff'},
-        {key:'Referrer-Policy',value:'strict-origin-when-cross-origin'},
-        {key:'Content-Security-Policy',value:"default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'; object-src 'none'; base-uri 'none'"}
+      {source:'**',headers:securityHeaders()},
+      {source:'/@(crests|trophies|digits|badges)/**',headers:[{key:'Cache-Control',value:'public, max-age=604800'}]},
+      {source:'/clips/**',headers:[
+        {key:'Cache-Control',value:'public, max-age=2592000'},
+        {key:'Cross-Origin-Resource-Policy',value:'same-origin'}
       ]},
-      {source:'/clips/**',headers:[{key:'Cache-Control',value:'public, max-age=604800'}]},
       {source:'**/*.@(js|css|html|json)',headers:[{key:'Cache-Control',value:'no-cache'}]}
     ]
   };
@@ -118,7 +152,7 @@ async function run(action,id,ops={build,billingInfo,publish}) {
   if (action === 'deploy') return ops.publish(id);
 }
 
-module.exports = {run};
+module.exports = {run,build};
 if (require.main === module) run(process.argv[2],process.argv[3]).catch(error => {
   console.error('Stopped: ' + error.message);
   process.exitCode = 1;

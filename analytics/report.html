@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CR1000 · Audience & availability</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0d1014;color:#f5f6fa;font:15px/1.5 system-ui, sans-serif;font-variant-numeric:tabular-nums}main{width:min(1120px,94%);margin:32px auto}
+header,nav,.pair,.row,footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+header{border-bottom:1px solid #353941;padding-bottom:18px}b{font-weight:800;color:#ffe500;font-style:italic;letter-spacing:-1px;font-size:24px}
+small,p,footer{color:#acb5c1;font-size:14px}h1{letter-spacing:-1.6px;font-size:clamp(26px,4vw,42px);line-height:1.1}h2{font-size:20px;letter-spacing:-.35px;margin:0 0 16px}
+button{color:#eee;border:1px solid #444a54;background:none;border-radius:7px;padding:9px 13px;font:inherit;cursor:pointer}button[aria-pressed=true]{background:#ffe500;color:#101116;border-color:#ffe500}
+section,.tile{background:#171b21;border:1px solid #2d333c;padding:22px;border-radius:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}strong{display:block;font-size:30px;letter-spacing:-1px}
+section,.pair,.cards{margin:12px 0}section{overflow:auto}.pair section{flex:1 1 320px;align-self:stretch;margin:0}p{margin:8px 0 0}
+table{border-collapse:collapse;width:100%;white-space:nowrap}th,td{text-align:right;padding:11px 9px;border-bottom:1px solid #30343b}th{color:#b6beca;font-size:13px;font-weight:500}td:first-child,th:first-child{text-align:left;padding-left:0}
+progress{accent-color:#ffe500;width:clamp(60px,14vw,200px);height:10px;margin-right:14px}em{font-style:normal;color:#83e7bc}.bad{color:#ff988e}footer{margin:22px 0}nav{gap:5px}#daily{display:flex;gap:3px;height:85px;align-items:end}#daily div{flex:1;background:#ffe500;border-radius:3px 3px 0 0;min-height:2px}#daily .missing{background:#525762}
+@media(max-width:620px){section,.tile{padding:14px}button{padding:7px 10px}.cards{grid-template-columns:1fr 1fr}strong{font-size:24px}}
+</style>
+<main>
+<header><b>CR1000</b><small id="asof"></small><button id="save">Export daily CSV</button></header>
+<div class="row"><h1>Audience & availability</h1><nav id="period"><button value="1">Today</button><button value="7">7 days</button><button value="30">30 days</button><button value="90">90 days</button></nav></div>
+<div class="cards" id="cards"></div>
+<section><h2>Tab popularity</h2><table><thead><tr><th>Tab</th><th>Unique browsers</th><th>Interacted</th><th>Active time</th><th>Avg. per browser</th></tr></thead><tbody id="tabs"></tbody></table>
+<p>The archive opens by default. Interacted counts browsers that used controls, scrolled or played a clip. Active time pauses after 30 seconds idle unless video is playing.</p></section>
+<section><h2>Daily unique browsers</h2><div id="daily"></div><div class="row"><small id="first"></small><small>Today · UTC</small></div></section>
+<div class="pair" id="checks"></div>
+<div class="pair"><section><h2>Most played goals</h2><div id="popular"></div><p>Manual playback starts, including random picks. Autoplay and mystery clips are excluded.</p></section>
+<section><h2>Video starts</h2><div id="video"></div><p>Counts one playback start or error per clip load. Canceled loads are excluded.</p></section></div>
+<footer>Only opted-in browsers are counted. A visitor can be new and return in the same period after 30 minutes away. Counts span UTC calendar days, including today. Probes run from Oracle every five minutes. Outages between samples and periods when the server is offline may be missed. Run CR1000 Report again to refresh.</footer>
+</main>
+<script>
+const data=/*SNAPSHOT*/null;
+const $=id=>document.getElementById(id),today=Math.floor(data.generated/86400),date=d=>new Date(d*86400000).toISOString().slice(0,10);
+const fmt=n=>n.toLocaleString('en-US'),time=n=>n>=3600?Math.floor(n/3600)+'h '+Math.floor(n%3600/60)+'m':Math.floor(n/60)+'m '+Math.floor(n%60)+'s';
+const names={all:'Goal Archive',birthday:'Goal Calendar',stats:'Stats',arcade:'Arcade',trophies:'Trophies',about:'About'};
+$('asof').textContent='Private snapshot · '+new Date(data.generated*1000).toLocaleString();
+data.history[today]=data.periods[1];
+function show(n){
+ for(const b of $('period').children)b.setAttribute('aria-pressed',Number(b.value)===n);
+ const r=data.periods[n];
+ $('cards').innerHTML=Object.entries({'Unique browsers':fmt(r.visitors),'New':fmt(r.new),'Returning':fmt(r.returning),'Visits':fmt(r.visits),'Active time':time(r.seconds),'Avg. per visit':r.visits?time(r.seconds/r.visits):'—'}).map(([k,v])=>'<div class="tile"><small>'+k+'</small><strong>'+v+'</strong></div>').join('');
+ $('tabs').innerHTML=Object.entries(r.tabs).sort((a,b)=>b[1].visitors-a[1].visitors||b[1].seconds-a[1].seconds).map(([k,v])=>'<tr><td>'+names[k]+'</td><td><progress value="'+v.visitors+'" max="'+(r.visitors||1)+'"></progress>'+fmt(v.visitors)+'</td><td>'+fmt(v.engaged)+'</td><td>'+time(v.seconds)+'</td><td>'+(v.visitors?time(v.average):'—')+'</td></tr>').join('');
+ const days=Array.from({length:n},(_,i)=>today-n+1+i),max=Math.max(1,...days.map(d=>data.history[d]?.visitors||0));
+ $('first').textContent=date(days[0]);
+ $('daily').innerHTML=days.map(d=>{let count=data.history[d]?.visitors;return '<div class="'+(count==null?'missing':'')+'" title="'+date(d)+' · '+(count??'No sample')+'" style="height:'+100*(count||0)/max+'%"></div>'}).join('');
+ $('checks').innerHTML=['site','video'].map(k=>{const v=r.health[k],fresh=v&&data.generated-v.latest<660;return '<section><h2>'+(k==='site'?'Website':'Video server')+'</h2>'+(v?'<div class="row"><strong>'+v.uptime+'%</strong><em class="'+(fresh&&v.ok?'':'bad')+'">'+(fresh?(v.ok?'Last check passed':'Last check failed'):'No recent check')+'</em></div><p>'+fmt(v.samples)+' checks since '+date(Math.floor(v.first/86400))+' · '+(v.ms??'—')+' ms average</p><p>'+v.incidents+' outage intervals · ~'+v.minutes+' min down</p>':'Awaiting first sample')+'</section>'}).join('');
+ $('popular').innerHTML=r.goals.map(([g,p])=>'<div class="row"><span>Goal #'+g+'</span><span>'+fmt(p)+'</span></div>').join('')||'<p>No manual plays recorded yet.</p>';
+ $('video').innerHTML='<strong>'+fmt(r.plays)+'</strong><p>'+fmt(r.failures)+' failed · '+(r.failure_pct==null?'No attempts yet':r.failure_pct+'% failure rate')+'</p>';
+}
+$('period').onclick=e=>{if(e.target.value)show(+e.target.value)};
+$('save').onclick=()=>{
+ const lines=['day_utc,visitors,new,returning,visits,active_seconds,starts,failures,site_uptime,video_uptime,'+Object.keys(names).flatMap(k=>['visitors','engaged','seconds'].map(f=>k+'_'+f)).join(',')];
+ for(const [d,r] of Object.entries(data.history))lines.push([date(+d),r.visitors,r.new,r.returning,r.visits,r.seconds,r.plays,r.failures,r.health.site?.uptime,r.health.video?.uptime,...Object.values(r.tabs).flatMap(t=>[t.visitors,t.engaged,t.seconds])].join(','));
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([lines.join('\n')],{type:'text/csv'}));a.download='CR1000-'+date(today)+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+show(30);
+</script></html>
