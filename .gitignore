@@ -75,6 +75,11 @@
 !/scripts/digits.cjs
 !/scripts/*.py
 !/scripts/fixtures.cjs
+!/scripts/fixture-feed.cjs
+!/scripts/fixtures.test.cjs
+!/functions/
+/functions/*
+!/functions/fixtures.json.js
 !/scripts/hosting.cjs
 !/scripts/hosting.test.cjs
 !/scripts/pages.cjs

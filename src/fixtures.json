@@ -1,17 +1,7 @@
 {
   "source": "https://www.fotmob.com/teams/101918/fixtures/al-nassr-fc",
-  "updated": "2026-12-29T01:11:04.450Z",
+  "updated": "2027-01-01T21:53:28.556Z",
   "games": [
-    {
-      "id": 1000021509,
-      "opponent": "Al Hilal",
-      "badge": 2529,
-      "home": true,
-      "competition": "Saudi Pro League",
-      "date": "2027-01-01",
-      "kickoff": "2027-01-01T16:30:00.000Z",
-      "provisional": false
-    },
     {
       "id": 1000021514,
       "opponent": "Al Fateh",

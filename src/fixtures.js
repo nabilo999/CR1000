@@ -1,3 +1,14 @@
+// Finished matches are removed by the feed. Use a bounded estimate when offline.
+function fixtureState(g,updated,now){
+ const start=Date.parse(g.kickoff);
+ const recent=now-updated<4*60000;
+ if(recent&&g.started)return 'live';
+ if(!g.kickoff)return now<Date.parse(g.date+'T23:59:59+03:00')?'upcoming':'ended';
+ if(now<start)return 'upcoming';
+ if(recent&&updated>=start&&g.started===false)return 'upcoming';
+ return now-start<120*60000?'live':'ended';
+}
+
 // The calendar only follows Al-Nassr. A fixture does not guarantee selection.
 function initFixtures(snapshot,matchPages){
  const list=$('fixtureList'),prev=$('previousFixtures'),next=$('moreFixtures');
@@ -28,6 +39,7 @@ function initFixtures(snapshot,matchPages){
   const when=document.createElement('time'),time=document.createElement('small');
   img.src='/badges/'+g.badge+'.png';
   img.alt='';
+  img.onerror=()=>img.hidden=true;
   team.textContent=(g.home?'vs ':'at ')+g.opponent;
   const date=new Date(g.kickoff||g.date);
   when.dateTime=g.kickoff||g.date;
@@ -40,12 +52,11 @@ function initFixtures(snapshot,matchPages){
   when.append(time);
   const details=g.kickoff?full.format(date)+' ET':g.date+(g.provisional?' (provisional date, kickoff TBC)':' (kickoff TBC)');
   li.title=[g.competition,g.home?'Home':'Away',details].join(' · ');
-  // A visual preview on the home derby only.
-  if(archivePreview&&g.id===1000021509){
+  if(g.live){
    const live=document.createElement('span');
    live.className='liveBadge';live.textContent='LIVE';
    team.append(live);
-   li.title='LIVE preview · '+li.title;
+   li.title='LIVE · '+li.title;
   }
   const url=matchPages[g.id];
   const target=url?document.createElement('a'):li;
@@ -67,12 +78,9 @@ function initFixtures(snapshot,matchPages){
    if(g.id===1000021661&&g.provisional&&!g.kickoff&&g.date==='2027-05-28')
     return {...g,date:'2027-05-29'};
    return g;
-  }).filter(g=>{
-   if(!g.kickoff)return Date.parse(g.date+'T23:59:59+03:00')>now;
-   // Keep a verified match card reachable through play, including extra time.
-   // A refreshed schedule removes finished games, even inside this window.
-   const grace=matchPages[g.id]?3*3600000:0;
-   return Date.parse(g.kickoff)+grace>now;
+  }).flatMap(g=>{
+   const state=fixtureState(g,Date.parse(schedule.updated),now);
+   return state==='ended'?[]:[{...g,live:state==='live'}];
   });
   const key=JSON.stringify(games);
   if(key===rendered)return;
@@ -89,7 +97,13 @@ function initFixtures(snapshot,matchPages){
   list.scrollTop=0;
   direction();
  }
+ let lastCheck=0;
  async function refresh(){
+  const now=Date.now();
+  const nearMatch=schedule.games.some(g=>g.started||
+   (g.kickoff&&Math.abs(Date.parse(g.kickoff)-now)<3*3600000));
+  if(document.hidden||now-lastCheck<(nearMatch?2:15)*60000)return;
+  lastCheck=now;
   try{
    const res=await fetch('/fixtures.json',{cache:'no-store'});
    if(!res.ok)return;
@@ -107,7 +121,7 @@ function initFixtures(snapshot,matchPages){
    direction();
   }
  }).observe(list);
- setInterval(render,60000);
- setInterval(refresh,15*60000);
- document.addEventListener('visibilitychange',()=>{if(!document.hidden)render()});
+ function tick(){if(!document.hidden){render();refresh()}}
+ setInterval(tick,30000);
+ document.addEventListener('visibilitychange',tick);
 }
